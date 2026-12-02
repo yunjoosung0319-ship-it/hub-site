@@ -391,13 +391,16 @@ function wxTip(cur, daily, pm25){
   if (pm25 != null && pm25 > 35) tips.push("초미세먼지가 나빠요. 마스크를 챙기세요 😷");
   return tips.length ? tips.join(" ") : "외출하기 무난한 날씨예요.";
 }
+let wxReq = 0;
 async function loadWeather(lat, lon, placeHint){
+  const my = ++wxReq;
   const body = $("#wx-body");
   body.className = "skeleton"; body.textContent = "날씨를 불러오는 중이에요…";
   try {
     const u = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m&hourly=temperature_2m,weather_code,precipitation_probability&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max,sunrise,sunset&timezone=Asia%2FSeoul&forecast_days=2&wind_speed_unit=ms`;
     const a = `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=pm10,pm2_5&timezone=Asia%2FSeoul`;
     const [w, q] = await Promise.all([fetch(u).then(r => r.json()), fetch(a).then(r => r.json()).catch(() => null)]);
+    if (my !== wxReq) return; // 더 최근 요청(예: GPS 위치)이 있으면 무시
     const cur = w.current, dl = w.daily;
     const [ic, desc] = WMO[cur.weather_code] || ["🌡️","-"];
     const pm10 = q && q.current ? q.current.pm10 : null, pm25 = q && q.current ? q.current.pm2_5 : null;
@@ -441,11 +444,12 @@ function startWeather(){
   const saved = store.get("loc", null);
   if (saved && saved.city != null){ sel.value = saved.city; const c = CITIES[saved.city]; loadWeather(c[1], c[2], c[0]); return; }
   if (saved && saved.lat){ loadWeather(saved.lat, saved.lon, null); }
+  else loadWeather(CITIES[0][1], CITIES[0][2], "서울 · 위치를 허용하면 내 동네로 바뀌어요"); // 위치 허용을 기다리는 동안 빈 화면 대신 서울 날씨부터
   if (navigator.geolocation){
     navigator.geolocation.getCurrentPosition(p => {
       const lat = +p.coords.latitude.toFixed(3), lon = +p.coords.longitude.toFixed(3);
       store.set("loc", {lat, lon}); loadWeather(lat, lon, null);
-    }, () => { if (!saved) loadWeather(CITIES[0][1], CITIES[0][2], "서울 (위치 허용 안 함)"); }, {timeout: 8000, maximumAge: 1800000});
+    }, () => { if (!saved){ const el = $("#wx-place"); if (el) el.textContent = "서울 (위치 허용 안 함 · 지역 바꾸기로 선택)"; } }, {timeout: 8000, maximumAge: 1800000});
   } else if (!saved) loadWeather(CITIES[0][1], CITIES[0][2], "서울");
 }
 $("#wx-change").onclick = () => $("#wx-picker").classList.toggle("hide");
