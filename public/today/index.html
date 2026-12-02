@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>오늘 한 장</title>
+<meta name="description" content="내 위치 날씨와 미세먼지, 2027 정미년 신년운세, 오늘의 운세, 문학 속 한마디, 오늘의 이슈, 로또 회차를 휴대폰 한 화면에서.">
+<meta property="og:title" content="오늘 한 장 · 날씨·운세·이슈 한 번에">
+<meta property="og:description" content="아침에 한 번 열어 보는 나만의 하루 카드. 회원가입 없음, 입력한 정보는 내 휴대폰에만 저장돼요.">
+<meta name="theme-color" content="#F6F1E9">
+<link rel="manifest" href="/today/manifest.json">
+<link rel="apple-touch-icon" href="/today/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="오늘 한 장">
+<link rel="canonical" href="https://yoonjoosung.com/today/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23D9572B'/%3E%3Ccircle cx='32' cy='36' r='12' fill='%23FFF4E6'/%3E%3Crect x='10' y='46' width='44' height='6' rx='3' fill='%23FFF4E6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#F6F1E9;--surface:#FFFDF9;--ink:#1F1A16;--muted:#6E645B;--line:#E6DDD1;--accent:#D9572B;--accent-soft:#FBE6DA;--good:#2F7A4F;--warn:#B8741A;--bad:#B3362E;--ball1:#E9B526;--ball2:#3E7FD6;--ball3:#D9493A;--ball4:#7B7F87;--ball5:#3FA45B;
+--wood:#4C9A5B;--fire:#D9493A;--earth:#C69432;--metal:#8D96A3;--water:#3B6DB3}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15120F;--surface:#1F1B17;--ink:#F1EAE1;--muted:#A99E92;--line:#342D27;--accent:#F07A4E;--accent-soft:#3A251C;--good:#6CC28E;--warn:#E0A54E;--bad:#EF7A70}}
+:root[data-theme="dark"]{--bg:#15120F;--surface:#1F1B17;--ink:#F1EAE1;--muted:#A99E92;--line:#342D27;--accent:#F07A4E;--accent-soft:#3A251C;--good:#6CC28E;--warn:#E0A54E;--bad:#EF7A70}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans KR",system-ui,-apple-system,sans-serif;line-height:1.6;font-size:16px}
+.w{max-width:560px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-left)) calc(40px + env(safe-area-inset-bottom))}
+header{padding:8px 2px 14px}
+.date{font-size:.85rem;color:var(--muted);font-weight:500;letter-spacing:.01em}
+h1{font-family:"Gowun Batang",serif;font-size:1.7rem;line-height:1.3;margin:4px 0 0;font-weight:700;word-break:keep-all}
+.share{display:inline-block;margin:8px 0 0 6px;font:inherit;font-size:.8rem;font-weight:700;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:3px 12px;cursor:pointer}
+.ilji{display:inline-block;margin-top:8px;font-size:.8rem;background:var(--accent-soft);color:var(--accent);padding:3px 10px;border-radius:99px;font-weight:700}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px;margin-top:12px}
+.card h2{font-size:.82rem;color:var(--muted);margin:0 0 10px;font-weight:700;letter-spacing:.02em;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.card h2 button,.link-btn{font:inherit;font-size:.8rem;color:var(--accent);background:none;border:0;padding:4px 0;cursor:pointer;font-weight:700}
+.muted{color:var(--muted)}.small{font-size:.85rem}.tiny{font-size:.75rem}
+/* weather */
+.wx-top{display:flex;align-items:center;gap:14px}
+.wx-icon{font-size:3rem;line-height:1}
+.wx-temp{font-size:2.6rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.wx-desc{font-weight:500}
+.wx-place{font-size:.85rem;color:var(--muted)}
+.wx-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.wx-grid div{background:var(--bg);border-radius:12px;padding:8px 6px;text-align:center}
+.wx-grid b{display:block;font-size:1rem;font-variant-numeric:tabular-nums}
+.wx-grid span{font-size:.72rem;color:var(--muted)}
+.hours{display:flex;gap:6px;overflow-x:auto;margin-top:12px;padding-bottom:4px;scrollbar-width:none}
+.hours::-webkit-scrollbar{display:none}
+.hours div{flex:0 0 auto;min-width:52px;text-align:center;font-size:.78rem;background:var(--bg);border-radius:12px;padding:6px 4px}
+.hours b{display:block;font-size:.9rem}
+.tip{margin-top:12px;font-size:.9rem;background:var(--accent-soft);border-radius:12px;padding:10px 12px;word-break:keep-all}
+.lv-good{color:var(--good)}.lv-warn{color:var(--warn)}.lv-bad{color:var(--bad)}
+select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+label{display:block;font-size:.82rem;color:var(--muted);margin:10px 0 4px;font-weight:500}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn{display:block;width:100%;font:inherit;font-weight:700;background:var(--accent);color:#fff;border:0;border-radius:14px;padding:13px;margin-top:14px;cursor:pointer}
+.btn.ghost{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.pill-row{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--muted)}
+/* fortune */
+.big-line{font-family:"Gowun Batang",serif;font-size:1.25rem;line-height:1.45;margin:2px 0 8px;word-break:keep-all}
+.fortune p{margin:8px 0;word-break:keep-all}
+.scores{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 4px}
+.scores div{text-align:center;background:var(--bg);border-radius:12px;padding:8px 2px;min-width:0}
+.scores b{display:block;font-size:.78rem;letter-spacing:0;color:var(--accent);white-space:nowrap}
+.scores span{font-size:.72rem;color:var(--muted)}
+.lucky{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.lucky span{font-size:.82rem;background:var(--bg);border-radius:99px;padding:4px 10px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:-1px;margin-right:4px;border:1px solid var(--line)}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0 12px}
+.pillars div{text-align:center;background:var(--bg);border-radius:12px;padding:8px 2px}
+.pillars .hj{font-family:"Gowun Batang",serif;font-size:1.35rem;line-height:1.2;display:block}
+.pillars span{font-size:.7rem;color:var(--muted)}
+.pillars .me{outline:2px solid var(--accent);outline-offset:-2px}
+.bars{display:grid;gap:6px;margin:6px 0 4px}
+.bar{display:grid;grid-template-columns:28px 1fr 22px;align-items:center;gap:8px;font-size:.82rem}
+.bar i{display:block;height:10px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar i em{display:block;height:100%;border-radius:6px}
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tabs button{flex:1;font:inherit;font-size:.88rem;font-weight:700;border:1px solid var(--line);background:var(--bg);color:var(--muted);border-radius:12px;padding:9px 4px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+/* quote */
+.quote{font-family:"Gowun Batang",serif;font-size:1.2rem;line-height:1.65;margin:0;white-space:pre-line;word-break:keep-all}
+.src{margin-top:10px;font-size:.82rem;color:var(--muted)}
+/* news */
+.news{list-style:none;margin:0;padding:0;counter-reset:n}
+.news li{counter-increment:n;border-top:1px solid var(--line);padding:10px 0 10px 28px;position:relative}
+.news li:first-child{border-top:0}
+.news li::before{content:counter(n);position:absolute;left:0;top:10px;font-weight:700;color:var(--accent);width:20px;text-align:center}
+.news a{color:inherit;text-decoration:none;font-weight:500;word-break:keep-all}
+.news small{display:block;color:var(--muted);font-size:.75rem}
+/* lotto */
+.balls{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.ball{width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:.92rem;font-variant-numeric:tabular-nums;text-shadow:0 1px 1px rgba(0,0,0,.25)}
+.plus{color:var(--muted);font-weight:700}
+.draws{margin-top:10px}
+.draws div{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);padding:8px 0;font-size:.82rem}
+.draws .balls{gap:4px}.draws .ball{width:26px;height:26px;font-size:.74rem}
+.count{font-size:1.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+footer{color:var(--muted);font-size:.78rem;margin-top:22px;padding:0 4px;word-break:keep-all}
+footer a{color:inherit}
+.hide{display:none!important}
+.skeleton{color:var(--muted);font-size:.9rem}
+details summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:.85rem;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+  <div class="date" id="today-date"></div>
+  <h1 id="greeting">좋은 아침이에요</h1>
+  <span class="ilji" id="ilji"></span>
+  <button class="share" id="share" type="button">↗ 친구에게 보내기</button>
+  <button class="share hide" id="install" type="button">📲 홈 화면에 추가</button>
+  <p class="tip hide" id="ios-tip">사파리 아래쪽 공유 버튼(□↑)을 누르고 「홈 화면에 추가」를 고르면 앱처럼 매일 바로 열 수 있어요.</p>
+</header>
+
+<!-- 날씨 -->
+<section class="card" id="wx">
+  <h2><span>내 위치 날씨</span><button id="wx-change" type="button">지역 바꾸기</button></h2>
+  <div id="wx-body" class="skeleton">날씨를 불러오는 중이에요…</div>
+  <div id="wx-picker" class="hide">
+    <label for="city">지역 고르기</label>
+    <select id="city"></select>
+    <button class="btn ghost" id="use-gps" type="button">📍 현재 위치 사용</button>
+  </div>
+</section>
+
+<!-- 내 정보 -->
+<section class="card" id="me">
+  <h2><span>내 정보</span><button id="me-edit" type="button" class="hide">수정</button></h2>
+  <div id="me-summary" class="hide"></div>
+  <form id="me-form">
+    <p class="small muted" style="margin:0">모두 선택 입력이에요. 생년월일만 넣어도 신년운세가 나와요. 입력한 내용은 이 휴대폰에만 저장되고 어디에도 보내지 않아요.</p>
+    <div class="row">
+      <div><label for="name">이름(별명)</label><input id="name" maxlength="12" placeholder="예: 주성" autocomplete="off"></div>
+      <div><label for="sex">성별</label><select id="sex"><option value="">선택 안 함</option><option value="m">남성</option><option value="f">여성</option></select></div>
+    </div>
+    <label for="birth">생년월일 (양력)</label>
+    <input id="birth" type="date" min="1930-01-01" max="2026-12-31">
+    <div class="row">
+      <div><label for="btime">태어난 시간</label><select id="btime"></select></div>
+      <div><label for="blood">혈액형</label><select id="blood"><option value="">선택 안 함</option><option>A</option><option>B</option><option>O</option><option>AB</option></select></div>
+    </div>
+    <label for="mbti">MBTI</label>
+    <select id="mbti"></select>
+    <button class="btn" type="submit">저장하고 운세 보기</button>
+  </form>
+</section>
+
+<!-- 운세 -->
+<section class="card fortune" id="ft">
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tab-day" aria-selected="true" type="button">오늘의 운세</button>
+    <button role="tab" id="tab-year" aria-selected="false" type="button">2027 신년운세</button>
+  </div>
+  <div id="ft-day"></div>
+  <div id="ft-year" class="hide"></div>
+  <p class="tiny muted" style="margin-top:12px">전통 명리(사주)의 기본 규칙으로 계산한 재미용 풀이예요. 중요한 결정은 운세 말고 사실과 상의로 하세요.</p>
+</section>
+
+<!-- 한마디 -->
+<section class="card" id="qt">
+  <h2><span>오늘의 한마디</span><button id="qt-next" type="button">다른 문장</button></h2>
+  <blockquote class="quote" id="qt-text"></blockquote>
+  <div class="src" id="qt-src"></div>
+</section>
+
+<!-- 이슈 -->
+<section class="card" id="nw">
+  <h2><span>오늘의 주요 뉴스</span><span class="tiny" id="nw-time"></span></h2>
+  <ol class="news" id="nw-list"><li class="skeleton">뉴스를 불러오는 중이에요…</li></ol>
+</section>
+
+<!-- 로또 -->
+<section class="card" id="lt">
+  <h2><span>로또 6/45</span><a class="link-btn" href="https://www.dhlottery.co.kr/" target="_blank" rel="noopener">동행복권 공식 확인 ↗</a></h2>
+  <div id="lt-body"></div>
+</section>
+
+<footer>
+  <p>날씨·미세먼지: Open-Meteo · 위치 이름: BigDataCloud · 뉴스: Google 뉴스 RSS(제목과 원문 링크만) · 로또: 동행복권 발표 결과를 옮겨 적음(최신 회차가 늦게 반영될 수 있어요).</p>
+  <p>문학 속 한마디는 저작권 보호기간이 끝난 작품에서 골랐고, 외국 작품은 직접 우리말로 옮겼어요.</p>
+  <p>© 2026 <a href="https://yoonjoosung.com/">윤주성</a> · <a href="https://yoonjoosung.com/privacy/">개인정보처리방침</a> · <button class="link-btn" id="reset" type="button">내 정보 지우기</button></p>
+</footer>
+</div>
+
+<script>
+"use strict";
+/* ---------- 기본 유틸 ---------- */
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem("today:"+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem("today:"+k, JSON.stringify(v)); }catch(e){} },
+  del(k){ try{ localStorage.removeItem("today:"+k); }catch(e){} }
+};
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+// 한국 시간 기준 오늘
+function kstNow(){ const d = new Date(); return new Date(d.getTime() + (d.getTimezoneOffset() + 540) * 60000); }
+const NOW = kstNow();
+const Y = NOW.getFullYear(), M = NOW.getMonth()+1, D = NOW.getDate();
+function hash(str){ let h = 2166136261; for (let i=0;i<str.length;i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function rng(seed){ let s = seed >>> 0 || 1; return () => { s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
+const pick = (arr, r) => arr[Math.floor(r() * arr.length)];
+
+/* ---------- 간지 계산 ---------- */
+const STEM = "갑을병정무기경신임계".split("");
+const STEM_HJ = "甲乙丙丁戊己庚辛壬癸".split("");
+const BR = "자축인묘진사오미신유술해".split("");
+const BR_HJ = "子丑寅卯辰巳午未申酉戌亥".split("");
+const ANIMAL = ["쥐","소","호랑이","토끼","용","뱀","말","양","원숭이","닭","개","돼지"];
+const EL = ["목","화","토","금","수"];
+const EL_NAME = {목:"나무",화:"불",토:"흙",금:"쇠",수:"물"};
+const EL_VAR = ["--wood","--fire","--earth","--metal","--water"];
+const STEM_EL = [0,0,1,1,2,2,3,3,4,4];
+const BR_EL = [4,2,0,0,2,1,1,2,3,3,2,4];
+const BR_YANG = [1,0,1,0,1,0,1,0,1,0,1,0];
+const mod = (n, m) => ((n % m) + m) % m;
+function jdn(y, m, d){ const a = Math.floor((14-m)/12), yy = y+4800-a, mm = m+12*a-3; return d + Math.floor((153*mm+2)/5) + 365*yy + Math.floor(yy/4) - Math.floor(yy/100) + Math.floor(yy/400) - 32045; }
+const JDN_GAPJA = jdn(2000,1,7); // 2000-01-07 = 갑자일
+function dayPillar(y,m,d){ const n = mod(jdn(y,m,d) - JDN_GAPJA, 60); return { s: n % 10, b: n % 12 }; }
+// 절기 경계(근사, 양력 날짜). 정확한 절입 시각과 하루 차이 날 수 있음.
+const TERMS = [[1,6,1],[2,4,2],[3,6,3],[4,5,4],[5,6,5],[6,6,6],[7,7,7],[8,8,8],[9,8,9],[10,8,10],[11,7,11],[12,7,0]]; // [월,일,월지 index]
+function yearPillar(y,m,d){ const yy = (m < 2 || (m === 2 && d < 4)) ? y-1 : y; return { s: mod(yy-4,10), b: mod(yy-4,12), y: yy }; }
+function monthPillar(y,m,d){
+  let b = 1; // 기본 축월(1월 6일 이전은 전년 자월)
+  if (m === 1 && d < 6) b = 0;
+  for (const [tm, td, tb] of TERMS){ if (m > tm || (m === tm && d >= td)) b = tb; }
+  if (m === 1 && d < 6) b = 0;
+  const ys = yearPillar(y,m,d).s;
+  const sInMonth = mod((ys % 5) * 2 + 2, 10); // 인월의 천간
+  const s = mod(sInMonth + mod(b - 2, 12), 10);
+  return { s, b };
+}
+function hourPillar(ds, hb){ return { s: mod((ds % 5) * 2 + hb, 10), b: hb }; }
+// 십성: 일간(dm) 기준 대상 천간(t)
+function tenGod(dm, t){
+  const a = STEM_EL[dm], b = STEM_EL[t], same = (dm % 2) === (t % 2);
+  if (a === b) return same ? "비견" : "겁재";
+  if (mod(a+1,5) === b) return same ? "식신" : "상관";
+  if (mod(a+2,5) === b) return same ? "편재" : "정재";
+  if (mod(b+2,5) === a) return same ? "편관" : "정관";
+  return same ? "편인" : "정인";
+}
+const GOD_GROUP = {비견:"비겁",겁재:"비겁",식신:"식상",상관:"식상",편재:"재성",정재:"재성",편관:"관성",정관:"관성",편인:"인성",정인:"인성"};
+
+/* ---------- 풀이 문장 ---------- */
+const DAY_TEXT = {
+  비견:{h:"내 편이 많은 날, 혼자보다 함께가 쉬워요.",p:["비슷한 생각을 가진 사람과 손발이 잘 맞아요. 미뤄 둔 일을 친구나 동료와 나눠 보세요.","고집이 세지기 쉬운 날이라 양보 한 번이 하루를 편하게 만들어요."],m:"돈은 크게 들어오지도 나가지도 않아요. 더치페이가 깔끔한 날이에요.",l:"편한 사람과 있을 때 가장 좋아요. 새로운 만남보다 익숙한 관계에 집중해 보세요.",w:"몸은 가벼운 편이에요. 같이 걷기나 운동 약속에 좋아요."},
+  겁재:{h:"경쟁심이 올라오는 날, 속도보다 방향을 보세요.",p:["누군가와 비교하게 되는 순간이 생겨요. 그 마음을 내 목표를 다시 보는 데 써 보세요.","충동적인 결정은 하루만 미뤄도 손해 보지 않아요."],m:"지출이 새기 쉬워요. 빌려주는 돈, 갑자기 생긴 구매 욕구는 한 번 더 생각하세요.",l:"말 한마디에 서운함이 생기기 쉬워요. 결론보다 마음을 먼저 들어 주세요.",w:"무리하면 피로가 빨리 와요. 운동은 평소의 80%만."},
+  식신:{h:"하고 싶은 걸 하면 일이 풀리는 날이에요.",p:["손으로 만들고, 쓰고, 요리하는 일에 기운이 잘 붙어요.","맛있는 걸 먹고 여유를 가질수록 좋은 생각이 떠올라요."],m:"작은 즐거움에 쓰는 돈은 아깝지 않은 날이에요. 다만 배달 앱은 한 번만.",l:"편안한 분위기가 매력이 돼요. 꾸밈없는 대화가 가장 잘 통해요.",w:"소화와 먹는 양만 조절하면 컨디션이 좋아요."},
+  상관:{h:"말과 아이디어가 반짝이는 날, 표현은 부드럽게.",p:["평소 하지 못한 말을 꺼내기 좋은 날이에요. 다만 윗사람 앞에서는 한 템포 쉬고 말해 보세요.","틀을 깨는 아이디어가 나와요. 메모해 두면 나중에 쓸모가 있어요."],m:"재능을 보여 주는 일이 돈으로 이어질 수 있어요. 견적이나 제안은 자신 있게.",l:"재치가 통하는 날이지만 농담의 선을 지키면 더 좋아요.",w:"목과 어깨가 뻐근하기 쉬워요. 스트레칭 5분이면 충분해요."},
+  편재:{h:"움직이는 만큼 기회가 보이는 날이에요.",p:["밖으로 나가고 사람을 만나는 일에 운이 붙어요.","큰 그림이 보이는 날이라 계획을 넓게 세워 보기 좋아요."],m:"생각지 못한 수입이나 할인 소식이 올 수 있어요. 대신 큰 투자 결정은 오늘 말고.",l:"새로운 사람에게 호감을 얻기 쉬워요. 먼저 연락해 보세요.",w:"활동량이 많아지는 만큼 물을 자주 마셔 주세요."},
+  정재:{h:"차곡차곡 쌓는 일이 빛나는 날이에요.",p:["가계부, 정리, 마감처럼 꼼꼼한 일이 잘 돼요.","약속을 지키는 모습이 신뢰로 돌아와요."],m:"고정비를 점검하거나 저축을 시작하기 좋은 날이에요.",l:"성실한 모습이 가장 큰 매력이에요. 작은 약속을 지켜 보세요.",w:"규칙적인 식사가 컨디션을 지켜 줘요."},
+  편관:{h:"압박이 와도 버티면 실력이 되는 날이에요.",p:["갑자기 맡게 되는 일이 생길 수 있어요. 우선순위 세 가지만 정하면 정리돼요.","긴장감이 집중력이 되는 날이라 어려운 일을 먼저 하세요."],m:"예상 밖 지출에 대비해 여유 자금을 남겨 두세요.",l:"상대의 기대가 부담으로 느껴질 수 있어요. 솔직하게 지금 상태를 말해 보세요.",w:"스트레스가 쌓이기 쉬워요. 퇴근 뒤 10분 걷기를 추천해요."},
+  정관:{h:"원칙대로 하면 인정받는 날이에요.",p:["규칙과 절차를 지키는 모습이 눈에 띄어요. 보고, 서류, 공식 연락에 좋아요.","책임 있는 자리를 제안받을 수 있어요."],m:"안정적인 선택이 이기는 날이에요. 검증된 곳에만 돈을 쓰세요.",l:"예의 바른 태도가 호감을 줘요. 진지한 대화에 좋은 날이에요.",w:"생활 리듬을 지키면 컨디션이 안정돼요."},
+  편인:{h:"혼자 생각하는 시간이 답을 주는 날이에요.",p:["직감이 날카로워요. 낯선 분야의 글이나 영상에서 힌트를 얻어요.","사람이 많은 곳보다 조용한 곳에서 능률이 올라요."],m:"배우는 데 쓰는 돈은 좋은 투자예요. 다만 충동 구독은 조심.",l:"속마음을 말로 꺼내기 어려운 날이에요. 짧은 메시지 하나가 대신해 줘요.",w:"생각이 많아 잠이 늦어질 수 있어요. 오늘은 휴대폰을 일찍 내려놓으세요."},
+  정인:{h:"도움의 손길이 들어오는 날이에요.",p:["윗사람이나 선배의 조언이 잘 맞아요. 모르는 건 물어보는 게 이득이에요.","공부, 자격증, 독서에 집중이 잘 돼요."],m:"문서나 계약 관련 일이 순조로워요. 꼼꼼히 읽고 서명하세요.",l:"챙김을 받는 날이에요. 고맙다는 말을 꼭 전해 보세요.",w:"충분히 쉬는 것만으로 회복이 빨라요."}
+};
+const YEAR_TEXT = {
+  비견:{t:"나와 닮은 불의 해",s:"2027년의 정화(丁火)는 나와 같은 기운이에요. 동료, 친구, 협업이 늘어나는 해예요. 혼자 끌고 가던 일을 함께할 사람을 찾으면 속도가 붙어요. 대신 몫을 나누는 일이 생기니 역할과 돈의 기준을 처음부터 분명히 정해 두세요."},
+  겁재:{t:"경쟁 속에서 크는 해",s:"정미년의 불은 나와 같은 오행이지만 음양이 달라요. 경쟁자나 비교 대상이 생기기 쉬운 해예요. 이 자극을 실력으로 바꾸면 크게 성장하고, 감정으로 받으면 지출과 다툼이 늘어요. 보증, 동업, 큰 돈 빌려주기는 특히 신중하게."},
+  식신:{t:"하고 싶은 걸 펼치는 해",s:"2027년의 불은 내가 만들어 내는 기운이에요. 취미가 일이 되고, 손재주와 표현력이 결과로 이어지는 해예요. 새 콘텐츠, 요리, 창작, 강의처럼 내 것을 꺼내 보이는 일에 좋아요. 먹고 즐기는 일이 늘어나니 건강 관리는 함께 챙기세요."},
+  상관:{t:"틀을 깨고 말하는 해",s:"정화가 나의 재능과 말을 자극해요. 기존 방식에 답답함을 느끼고 새 길을 찾게 되는 해예요. 이직, 독립, 새 프로젝트 같은 변화에 힘이 실려요. 다만 말이 앞서면 윗사람과 부딪히기 쉬우니 근거와 계획을 먼저 준비하세요."},
+  편재:{t:"판을 넓히는 해",s:"2027년의 불은 내가 다스리는 재물의 기운이에요. 활동 범위가 넓어지고 돈이 들어오고 나가는 흐름이 커져요. 사업, 영업, 투자 기회가 보이지만 크게 벌 수 있는 만큼 크게 쓸 수도 있어요. 수입이 늘면 먼저 떼어 두는 습관이 핵심이에요."},
+  정재:{t:"차곡차곡 모으는 해",s:"정미년의 불은 나에게 안정된 재물로 들어와요. 월급, 고정 수입, 저축처럼 꾸준한 돈이 쌓이는 해예요. 화려한 한 방보다 꼼꼼한 관리가 이기는 해라 가계부와 고정비 점검을 1월에 해 두면 좋아요. 연애운에서는 진지한 관계로 이어지기 쉬워요."},
+  편관:{t:"압박을 실력으로 바꾸는 해",s:"2027년의 불은 나를 단련시키는 기운이에요. 책임이 늘고 갑작스러운 과제가 오는 해지만, 버텨 낸 만큼 자리와 평판이 올라가요. 무리한 일정과 과로가 가장 큰 적이니 쉬는 날을 먼저 달력에 적어 두세요."},
+  정관:{t:"인정받고 자리 잡는 해",s:"정화가 나에게 명예와 질서의 기운으로 와요. 승진, 합격, 자격 취득처럼 공식적으로 인정받는 일이 생기기 좋은 해예요. 원칙을 지키고 약속을 쌓는 만큼 결과가 따라와요. 결혼이나 안정된 관계를 고민하는 사람에게도 좋은 흐름이에요."},
+  편인:{t:"깊이 배우고 방향을 바꾸는 해",s:"2027년의 불은 나를 키워 주는 기운인데, 조금 독특한 방식으로 와요. 새로운 공부, 전공 전환, 영적인 관심이 커지는 해예요. 혼자 파고드는 시간이 길어지지만 그 끝에 나만의 무기가 생겨요. 생각만 하다 끝나지 않도록 작게라도 실행해 보세요."},
+  정인:{t:"도움받고 단단해지는 해",s:"정미년의 불이 나를 따뜻하게 받쳐 줘요. 좋은 스승이나 후원자를 만나고, 공부와 문서, 계약 운이 좋은 해예요. 집, 자격증, 학업처럼 기반을 다지는 일에 힘이 실려요. 받은 도움을 기록해 두고 갚으면 운이 더 오래가요."}
+};
+const SHENG = { // 2027 미(未)와 내 띠의 관계
+  7:["본명년","내 띠의 해예요. 변화가 많이 몰리는 대신 나를 돌아보고 새로 시작하기 좋은 해예요."],
+  3:["삼합","해·묘·미가 모이는 삼합이에요. 사람 운이 좋아 도와주는 손길이 많아요."],
+  11:["삼합","해·묘·미가 모이는 삼합이에요. 함께하는 일에서 성과가 나기 좋아요."],
+  6:["육합","오(말)와 미(양)는 짝을 이루는 육합이에요. 인연, 계약, 협력 운이 좋아요."],
+  1:["충","축(소)과 미(양)는 서로 부딪히는 충이에요. 이사, 이직 같은 움직임이 생기기 쉬우니 서두르지 말고 준비해서 움직이세요."],
+  10:["형","술(개)과 미(양)는 형의 관계예요. 문서와 말실수, 법적인 일은 꼼꼼히 확인하세요."],
+  0:["원진","자(쥐)와 미(양)는 원진 관계예요. 괜한 오해가 생기기 쉬우니 감정이 올라올 때 하루 쉬고 답하세요."]
+};
+const LUCKY = { // 오행별 색·숫자·방향
+  0:{c:"초록",hex:"#4C9A5B",n:[3,8],d:"동쪽"},1:{c:"빨강",hex:"#D9493A",n:[2,7],d:"남쪽"},2:{c:"노랑",hex:"#E0B23E",n:[5,10],d:"가운데"},3:{c:"흰색",hex:"#F4F4F4",n:[4,9],d:"서쪽"},4:{c:"남색",hex:"#2C4A85",n:[1,6],d:"북쪽"}
+};
+const MBTI_TIP = {
+  E:["오늘은 먼저 연락하는 쪽이 이득이에요.","사람을 만나면 에너지가 차는 날이에요. 점심 약속 하나 잡아 보세요."],
+  I:["혼자 집중하는 1시간이 오늘의 승부처예요.","알림을 잠시 끄면 머리가 맑아져요."],
+  S:["눈앞의 할 일 목록부터 하나씩 지우면 하루가 편해요.","오늘은 숫자와 사실이 가장 든든한 내 편이에요."],
+  N:["떠오르는 아이디어는 바로 메모하세요. 오늘 것이 쓸모 있어요.","큰 그림을 그리기 좋은 날이에요. 단, 첫 걸음 하나는 정해 두기."],
+  T:["오늘은 논리보다 한마디 공감이 일을 빨리 풀어 줘요.","정리된 기준이 다른 사람의 고민을 덜어 줘요."],
+  F:["내 마음이 편한 선택이 결국 오래가요.","고마운 사람에게 짧은 메시지 하나 보내 보세요."],
+  J:["계획에 30분 여유를 두면 오늘은 완벽해요.","미룬 일 하나를 끝내면 하루가 가벼워져요."],
+  P:["즉흥이 행운이 되는 날이에요. 처음 가는 길로 가 보세요.","마감 하나만 정해 두면 자유로움이 더 빛나요."]
+};
+const BLOOD_TIP = {
+  A:["꼼꼼함이 빛나는 날이에요. 다만 걱정은 절반만 하셔도 충분해요.","배려가 고맙게 돌아오는 하루예요."],
+  B:["하고 싶은 걸 하면 운이 따라와요. 오늘은 마음 가는 대로 한 가지.","새로운 시도에 웃을 일이 생겨요."],
+  O:["앞장서면 사람들이 따라오는 날이에요.","시원한 결단이 막힌 일을 풀어요."],
+  AB:["한발 떨어져 보는 시선이 정답을 찾아요.","독특한 아이디어가 칭찬받는 날이에요."]
+};
+
+/* ---------- 문학 속 한마디 (저작권 만료 작품 + 직접 번역) ---------- */
+const QUOTES = [
+  ["죽는 날까지 하늘을 우러러\n한 점 부끄럼이 없기를,","윤동주, 「서시」(1941)"],
+  ["별 하나에 추억과\n별 하나에 사랑과\n별 하나에 쓸쓸함과","윤동주, 「별 헤는 밤」"],
+  ["인생은 살기 어렵다는데\n시가 이렇게 쉽게 씌어지는 것은\n부끄러운 일이다.","윤동주, 「쉽게 씌어진 시」"],
+  ["나 보기가 역겨워\n가실 때에는\n말없이 고이 보내 드리우리다.","김소월, 「진달래꽃」(1925)"],
+  ["엄마야 누나야 강변 살자,\n뜰에는 반짝이는 금모래 빛,","김소월, 「엄마야 누나야」"],
+  ["산에는 꽃 피네\n꽃이 피네\n갈 봄 여름 없이\n꽃이 피네","김소월, 「산유화」"],
+  ["님은 갔습니다. 아아, 사랑하는 나의 님은 갔습니다.","한용운, 「님의 침묵」(1926)"],
+  ["우리는 만날 때에 떠날 것을 염려하는 것과 같이\n떠날 때에 다시 만날 것을 믿습니다.","한용운, 「님의 침묵」"],
+  ["내 고장 칠월은\n청포도가 익어 가는 시절.","이육사, 「청포도」"],
+  ["지금 눈 내리고\n매화 향기 홀로 아득하니\n내 여기 가난한 노래의 씨를 뿌려라.","이육사, 「광야」"],
+  ["'박제가 되어 버린 천재'를 아시오?","이상, 「날개」(1936)"],
+  ["날개야 다시 돋아라.\n날자. 날자. 한 번만 더 날자꾸나.","이상, 「날개」"],
+  ["넓은 벌 동쪽 끝으로\n옛이야기 지줄대는 실개천이 회돌아 나가고,","정지용, 「향수」"],
+  ["얼굴 하나야\n손바닥 둘로\n폭 가리지만,\n보고 싶은 마음\n호수만 하니\n눈 감을밖에.","정지용, 「호수」"],
+  ["배우고 때때로 익히면 또한 기쁘지 아니한가.","공자, 『논어』 학이편 (직접 옮김)"],
+  ["아는 것을 안다고 하고, 모르는 것을 모른다고 하는 것, 그것이 아는 것이다.","공자, 『논어』 위정편 (직접 옮김)"],
+  ["세 사람이 길을 가면 그중에 반드시 나의 스승이 있다.","공자, 『논어』 술이편 (직접 옮김)"],
+  ["천 리 길도 한 걸음에서 시작된다.","노자, 『도덕경』 64장 (직접 옮김)"],
+  ["가장 좋은 것은 물과 같다. 물은 만물을 이롭게 하면서도 다투지 않는다.","노자, 『도덕경』 8장 (직접 옮김)"],
+  ["남을 아는 사람은 지혜롭고, 자신을 아는 사람은 밝다.","노자, 『도덕경』 33장 (직접 옮김)"],
+  ["하늘이 큰 일을 맡기려 할 때는 먼저 그 마음과 뜻을 괴롭게 한다.","맹자, 『맹자』 고자 하편 (직접 옮김)"],
+  ["물고기를 원하는 사람은 그물을 짜는 일부터 한다.","『회남자』 설림훈 (직접 옮김)"],
+  ["오늘 할 수 있는 일을 내일로 미루지 마라.","벤저민 프랭클린 (직접 옮김)"],
+  ["행복한 가정은 모두 비슷하고, 불행한 가정은 저마다의 이유로 불행하다.","톨스토이, 『안나 카레니나』 (직접 옮김)"],
+  ["사느냐 죽느냐, 그것이 문제로다.","셰익스피어, 『햄릿』 (직접 옮김)"],
+  ["끝이 좋으면 다 좋다.","셰익스피어, 희곡 제목 (직접 옮김)"],
+  ["우리는 꿈과 같은 재료로 만들어져 있고, 우리의 짧은 삶은 잠으로 둘러싸여 있다.","셰익스피어, 『템페스트』 (직접 옮김)"],
+  ["인간은 노력하는 한 방황한다.","괴테, 『파우스트』 (직접 옮김)"],
+  ["새는 알에서 나오려고 투쟁한다. 알은 세계다.","헤세, 『데미안』 (직접 옮김)"],
+  ["가장 중요한 것은 눈에 보이지 않아.","생텍쥐페리, 『어린 왕자』 (직접 옮김)"],
+  ["네 장미를 그토록 소중하게 만든 건 네가 장미에게 들인 시간이야.","생텍쥐페리, 『어린 왕자』 (직접 옮김)"],
+  ["사막이 아름다운 건 어딘가에 샘을 숨기고 있기 때문이야.","생텍쥐페리, 『어린 왕자』 (직접 옮김)"],
+  ["내가 숲으로 간 것은 삶을 의도적으로 살아 보고 싶었기 때문이다.","소로, 『월든』 (직접 옮김)"],
+  ["그 누구도 같은 강물에 두 번 들어갈 수 없다.","헤라클레이토스 (직접 옮김)"],
+  ["너를 괴롭히는 것은 일 자체가 아니라 그 일에 대한 너의 판단이다.","마르쿠스 아우렐리우스, 『명상록』 (직접 옮김)"],
+  ["아침에 일어나기 싫을 때는 이렇게 생각하라. 나는 사람의 일을 하러 일어난다.","마르쿠스 아우렐리우스, 『명상록』 (직접 옮김)"],
+  ["우리는 실제보다 상상 속에서 더 자주 괴로워한다.","세네카, 『루킬리우스에게 보내는 편지』 (직접 옮김)"],
+  ["인생이 짧은 것이 아니라, 우리가 많이 낭비하는 것이다.","세네카, 『인생의 짧음에 대하여』 (직접 옮김)"],
+  ["나는 무엇을 아는가?","몽테뉴, 『수상록』 (직접 옮김)"],
+  ["자기 자신을 믿어라. 모든 마음은 그 쇠줄에 맞춰 떨린다.","에머슨, 「자기 신뢰」 (직접 옮김)"],
+  ["모든 것을 다 겪고 나서도 나는 여전히 삶을 사랑한다.","도스토옙스키 (직접 옮김)"],
+  ["희망은 깃털 달린 것, 영혼에 내려앉아 말없이 노래한다.","에밀리 디킨슨 (직접 옮김)"],
+  ["숲속에 두 갈래 길이 있었고, 나는 사람들이 덜 지나간 길을 택했다. 그리고 그것이 모든 것을 바꾸어 놓았다.","로버트 프로스트, 「가지 않은 길」(1916) (직접 옮김)"],
+  ["내일은 내일의 해가 뜬다.","마거릿 미첼, 『바람과 함께 사라지다』 (직접 옮김)"],
+  ["뜻이 있는 곳에 길이 있다.","서양 속담 (직접 옮김)"],
+  ["가는 말이 고와야 오는 말이 곱다.","우리 속담"],
+  ["티끌 모아 태산.","우리 속담"],
+  ["낙숫물이 댓돌을 뚫는다.","우리 속담"],
+  ["하늘이 무너져도 솟아날 구멍이 있다.","우리 속담"],
+  ["시작이 반이다.","우리 속담"]
+];
+
+/* ---------- 상단 ---------- */
+const WD = ["일","월","화","수","목","금","토"];
+const todayP = dayPillar(Y,M,D);
+$("#today-date").textContent = `${Y}년 ${M}월 ${D}일 ${WD[NOW.getDay()]}요일`;
+$("#ilji").textContent = `오늘은 ${STEM[todayP.s]}${BR[todayP.b]}일 (${STEM_HJ[todayP.s]}${BR_HJ[todayP.b]}日)`;
+function greet(name){
+  const h = NOW.getHours();
+  const t = h < 5 ? "늦은 밤이에요" : h < 11 ? "좋은 아침이에요" : h < 14 ? "점심 맛있게 드세요" : h < 18 ? "오후도 힘내요" : "오늘 하루 수고했어요";
+  $("#greeting").textContent = name ? `${name}님, ${t}` : t;
+}
+
+/* ---------- 날씨 ---------- */
+const CITIES = [["서울",37.5665,126.9780],["부산",35.1796,129.0756],["인천",37.4563,126.7052],["대구",35.8714,128.6014],["대전",36.3504,127.3845],["광주",35.1595,126.8526],["울산",35.5384,129.3114],["세종",36.4800,127.2890],["수원",37.2636,127.0286],["고양",37.6584,126.8320],["성남",37.4200,127.1267],["용인",37.2411,127.1776],["춘천",37.8813,127.7298],["강릉",37.7519,128.8761],["청주",36.6424,127.4890],["천안",36.8151,127.1139],["전주",35.8242,127.1480],["목포",34.8118,126.3922],["여수",34.7604,127.6622],["포항",36.0190,129.3435],["창원",35.2280,128.6811],["안동",36.5684,128.7294],["제주",33.4996,126.5312],["서귀포",33.2541,126.5600]];
+const sel = $("#city");
+sel.innerHTML = CITIES.map((c,i) => `<option value="${i}">${c[0]}</option>`).join("");
+const WMO = {0:["☀️","맑음"],1:["🌤️","대체로 맑음"],2:["⛅","구름 조금"],3:["☁️","흐림"],45:["🌫️","안개"],48:["🌫️","짙은 안개"],51:["🌦️","약한 이슬비"],53:["🌦️","이슬비"],55:["🌧️","강한 이슬비"],56:["🌧️","어는 이슬비"],57:["🌧️","어는 이슬비"],61:["🌧️","약한 비"],63:["🌧️","비"],65:["🌧️","강한 비"],66:["🌧️","어는 비"],67:["🌧️","어는 비"],71:["🌨️","약한 눈"],73:["🌨️","눈"],75:["❄️","많은 눈"],77:["🌨️","싸락눈"],80:["🌦️","소나기"],81:["🌧️","소나기"],82:["⛈️","강한 소나기"],85:["🌨️","눈 소나기"],86:["❄️","강한 눈 소나기"],95:["⛈️","뇌우"],96:["⛈️","우박 동반 뇌우"],99:["⛈️","우박 동반 뇌우"]};
+function pmLevel(v, kind){ // 환경부 기준
+  if (v == null) return ["-",""];
+  const t = kind === "pm10" ? [30,80,150] : [15,35,75];
+  if (v <= t[0]) return ["좋음","lv-good"];
+  if (v <= t[1]) return ["보통","lv-good"];
+  if (v <= t[2]) return ["나쁨","lv-warn"];
+  return ["매우 나쁨","lv-bad"];
+}
+function wxTip(cur, daily, pm25){
+  const tips = [];
+  const t = cur.apparent_temperature, pop = daily.precipitation_probability_max[0];
+  if (pop >= 60) tips.push("오늘 비나 눈 소식이 있어요. 우산 챙기세요 ☂️");
+  else if (pop >= 30) tips.push("오후에 비 올 수도 있어요. 작은 우산이 있으면 든든해요.");
+  if (t <= -5) tips.push("체감 온도가 많이 낮아요. 목도리와 장갑까지 챙기세요.");
+  else if (t <= 5) tips.push("두꺼운 외투가 필요한 날이에요.");
+  else if (t <= 12) tips.push("가벼운 코트나 니트가 어울려요.");
+  else if (t >= 30) tips.push("더위가 심해요. 물 자주 마시기!");
+  const gap = daily.temperature_2m_max[0] - daily.temperature_2m_min[0];
+  if (gap >= 10) tips.push(`일교차가 ${Math.round(gap)}도나 돼요. 겉옷 하나 더.`);
+  if (pm25 != null && pm25 > 35) tips.push("초미세먼지가 나빠요. 마스크를 챙기세요 😷");
+  return tips.length ? tips.join(" ") : "외출하기 무난한 날씨예요.";
+}
+async function loadWeather(lat, lon, placeHint){
+  const body = $("#wx-body");
+  body.className = "skeleton"; body.textContent = "날씨를 불러오는 중이에요…";
+  try {
+    const u = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m&hourly=temperature_2m,weather_code,precipitation_probability&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max,sunrise,sunset&timezone=Asia%2FSeoul&forecast_days=2&wind_speed_unit=ms`;
+    const a = `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=pm10,pm2_5&timezone=Asia%2FSeoul`;
+    const [w, q] = await Promise.all([fetch(u).then(r => r.json()), fetch(a).then(r => r.json()).catch(() => null)]);
+    const cur = w.current, dl = w.daily;
+    const [ic, desc] = WMO[cur.weather_code] || ["🌡️","-"];
+    const pm10 = q && q.current ? q.current.pm10 : null, pm25 = q && q.current ? q.current.pm2_5 : null;
+    const l10 = pmLevel(pm10,"pm10"), l25 = pmLevel(pm25,"pm25");
+    // 다음 12시간
+    const nowIso = cur.time.slice(0,13);
+    let start = w.hourly.time.findIndex(t => t.slice(0,13) >= nowIso); if (start < 0) start = 0;
+    let hours = "";
+    for (let i = start; i < Math.min(start+12, w.hourly.time.length); i++){
+      const hh = +w.hourly.time[i].slice(11,13);
+      const hic = (WMO[w.hourly.weather_code[i]] || ["·"])[0];
+      hours += `<div>${i===start?"지금":hh+"시"}<b>${hic}</b>${Math.round(w.hourly.temperature_2m[i])}°<br><span class="tiny muted">${w.hourly.precipitation_probability[i] ?? 0}%</span></div>`;
+    }
+    body.className = "";
+    body.innerHTML = `
+      <div class="wx-top"><div class="wx-icon">${ic}</div>
+        <div><div class="wx-temp">${Math.round(cur.temperature_2m)}°</div>
+        <div class="wx-desc">${desc} · 체감 ${Math.round(cur.apparent_temperature)}°</div>
+        <div class="wx-place" id="wx-place">${esc(placeHint || "현재 위치")}</div></div></div>
+      <div class="wx-grid">
+        <div><b>${Math.round(dl.temperature_2m_max[0])}° / ${Math.round(dl.temperature_2m_min[0])}°</b><span>최고/최저</span></div>
+        <div><b>${dl.precipitation_probability_max[0] ?? 0}%</b><span>강수확률</span></div>
+        <div><b class="${l10[1]}">${l10[0]}</b><span>미세 ${pm10!=null?Math.round(pm10):"-"}</span></div>
+        <div><b class="${l25[1]}">${l25[0]}</b><span>초미세 ${pm25!=null?Math.round(pm25):"-"}</span></div>
+      </div>
+      <div class="hours">${hours}</div>
+      <div class="tip">${wxTip(cur, dl, pm25)}</div>
+      <div class="tiny muted" style="margin-top:8px">내일 ${Math.round(dl.temperature_2m_max[1])}° / ${Math.round(dl.temperature_2m_min[1])}° · 강수 ${dl.precipitation_probability_max[1] ?? 0}% · 미세먼지는 위성·모델 추정값이라 에어코리아 측정값과 다를 수 있어요.</div>`;
+    if (!placeHint){
+      fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=ko`).then(r => r.json()).then(g => {
+        const n = [g.principalSubdivision, g.city || g.locality].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(" ");
+        if (n && $("#wx-place")) $("#wx-place").textContent = "📍 " + n;
+      }).catch(()=>{});
+    }
+  } catch(e){
+    body.className = "skeleton";
+    body.innerHTML = `날씨를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.`;
+  }
+}
+function startWeather(){
+  const saved = store.get("loc", null);
+  if (saved && saved.city != null){ sel.value = saved.city; const c = CITIES[saved.city]; loadWeather(c[1], c[2], c[0]); return; }
+  if (saved && saved.lat){ loadWeather(saved.lat, saved.lon, null); }
+  if (navigator.geolocation){
+    navigator.geolocation.getCurrentPosition(p => {
+      const lat = +p.coords.latitude.toFixed(3), lon = +p.coords.longitude.toFixed(3);
+      store.set("loc", {lat, lon}); loadWeather(lat, lon, null);
+    }, () => { if (!saved) loadWeather(CITIES[0][1], CITIES[0][2], "서울 (위치 허용 안 함)"); }, {timeout: 8000, maximumAge: 1800000});
+  } else if (!saved) loadWeather(CITIES[0][1], CITIES[0][2], "서울");
+}
+$("#wx-change").onclick = () => $("#wx-picker").classList.toggle("hide");
+sel.onchange = () => { const i = +sel.value; store.set("loc", {city: i}); const c = CITIES[i]; loadWeather(c[1], c[2], c[0]); $("#wx-picker").classList.add("hide"); };
+$("#use-gps").onclick = () => { store.del("loc"); $("#wx-picker").classList.add("hide"); startWeather(); };
+
+/* ---------- 내 정보 ---------- */
+const HOURS = [["","모름"],["0","자시 (23:30~01:29)"],["1","축시 (01:30~03:29)"],["2","인시 (03:30~05:29)"],["3","묘시 (05:30~07:29)"],["4","진시 (07:30~09:29)"],["5","사시 (09:30~11:29)"],["6","오시 (11:30~13:29)"],["7","미시 (13:30~15:29)"],["8","신시 (15:30~17:29)"],["9","유시 (17:30~19:29)"],["10","술시 (19:30~21:29)"],["11","해시 (21:30~23:29)"]];
+$("#btime").innerHTML = HOURS.map(h => `<option value="${h[0]}">${h[1]}</option>`).join("");
+const MBTIS = ["ISTJ","ISFJ","INFJ","INTJ","ISTP","ISFP","INFP","INTP","ESTP","ESFP","ENFP","ENTP","ESTJ","ESFJ","ENFJ","ENTJ"];
+$("#mbti").innerHTML = `<option value="">선택 안 함</option>` + MBTIS.map(m => `<option>${m}</option>`).join("");
+function readForm(){ return { name: $("#name").value.trim().slice(0,12), sex: $("#sex").value, birth: $("#birth").value, btime: $("#btime").value, blood: $("#blood").value, mbti: $("#mbti").value }; }
+function fillForm(p){ $("#name").value = p.name||""; $("#sex").value = p.sex||""; $("#birth").value = p.birth||""; $("#btime").value = p.btime||""; $("#blood").value = p.blood||""; $("#mbti").value = p.mbti||""; }
+function showSummary(p){
+  const parts = [];
+  if (p.birth){ const [by,bm,bd] = p.birth.split("-").map(Number); const yp = yearPillar(by,bm,bd); parts.push(`${by}년생 ${ANIMAL[yp.b]}띠`); }
+  if (p.blood) parts.push(p.blood + "형"); if (p.mbti) parts.push(p.mbti);
+  $("#me-summary").innerHTML = `<div class="pill-row">${parts.map(x => `<span class="pill">${esc(x)}</span>`).join("") || '<span class="pill">입력한 정보 없음</span>'}</div>`;
+  $("#me-summary").classList.remove("hide"); $("#me-edit").classList.remove("hide"); $("#me-form").classList.add("hide");
+}
+$("#me-form").onsubmit = e => { e.preventDefault(); const p = readForm(); store.set("profile", p); render(p); document.getElementById("ft").scrollIntoView({behavior:"smooth", block:"start"}); };
+$("#me-edit").onclick = () => { $("#me-form").classList.remove("hide"); $("#me-summary").classList.add("hide"); $("#me-edit").classList.add("hide"); };
+$("#reset").onclick = () => { store.del("profile"); store.del("loc"); location.reload(); };
+
+/* ---------- 운세 렌더 ---------- */
+function chart(p){
+  if (!p.birth) return null;
+  const [by,bm,bd] = p.birth.split("-").map(Number);
+  if (!by || by < 1900) return null;
+  const yp = yearPillar(by,bm,bd), mp = monthPillar(by,bm,bd), dp = dayPillar(by,bm,bd);
+  const hp = p.btime !== "" && p.btime != null ? hourPillar(dp.s, +p.btime) : null;
+  const pillars = [hp, dp, mp, yp];
+  const count = [0,0,0,0,0];
+  for (const x of pillars){ if (!x) continue; count[STEM_EL[x.s]]++; count[BR_EL[x.b]]++; }
+  return { yp, mp, dp, hp, count, dm: dp.s };
+}
+function stars(n){ return "★".repeat(n) + "☆".repeat(5-n); }
+function renderDay(p, c){
+  const el = $("#ft-day");
+  const r = rng(hash(`${Y}-${M}-${D}|${p.birth||""}|${p.btime||""}|${p.mbti||""}|${p.blood||""}`));
+  let god, txt;
+  if (c){ god = tenGod(c.dm, todayP.s); txt = DAY_TEXT[god]; }
+  else { god = null; txt = DAY_TEXT[pick(Object.keys(DAY_TEXT), rng(hash(`${Y}${M}${D}`)))]; }
+  // 행운: 오늘 일진의 기운을 돕는 오행 또는 사주에서 가장 약한 오행
+  let le;
+  if (c){ const min = Math.min(...c.count); const weak = c.count.map((v,i)=>[v,i]).filter(v=>v[0]===min).map(v=>v[1]); le = weak[Math.floor(r()*weak.length)]; }
+  else le = mod(STEM_EL[todayP.s] - 1, 5);
+  const L = LUCKY[le];
+  const sc = [3,3,3,3].map(() => 2 + Math.floor(r()*4));
+  const extra = [];
+  if (p.mbti){ for (const ch of p.mbti){ if (MBTI_TIP[ch]) extra.push(pick(MBTI_TIP[ch], r)); } }
+  const mbtiLine = p.mbti ? `<p><b>${esc(p.mbti)} 한마디</b> · ${esc(pick(extra, r))}</p>` : "";
+  const bloodLine = p.blood ? `<p><b>${esc(p.blood)}형 한마디</b> · ${esc(pick(BLOOD_TIP[p.blood], r))}</p>` : "";
+  el.innerHTML = `
+    ${c ? `<div class="pill-row" style="margin-bottom:6px"><span class="pill">나를 뜻하는 글자 ${STEM_HJ[c.dm]} (${EL_NAME[EL[STEM_EL[c.dm]]]})</span><span class="pill">오늘의 기운 ${god}</span></div>` : `<p class="small muted" style="margin-top:0">생년월일을 넣으면 나에게 맞춘 운세로 바뀌어요. 지금은 오늘 일진만 본 공통 운세예요.</p>`}
+    <p class="big-line">${txt.h}</p>
+    <p>${pick(txt.p, r)}</p>
+    <div class="scores"><div><b>${stars(sc[0])}</b><span>총운</span></div><div><b>${stars(sc[1])}</b><span>금전</span></div><div><b>${stars(sc[2])}</b><span>애정</span></div><div><b>${stars(sc[3])}</b><span>건강</span></div></div>
+    <p><b>금전</b> · ${txt.m}</p><p><b>사람</b> · ${txt.l}</p><p><b>건강</b> · ${txt.w}</p>
+    ${mbtiLine}${bloodLine}
+    <div class="lucky"><span><i class="dot" style="background:${L.hex}"></i>행운의 색 ${L.c}</span><span>행운의 숫자 ${L.n[Math.floor(r()*2)]}</span><span>좋은 방향 ${L.d}</span></div>`;
+}
+function renderYear(p, c){
+  const el = $("#ft-year");
+  if (!c){ el.innerHTML = `<p class="big-line">2027년은 정미년(丁未年), 붉은 양의 해예요.</p><p>천간의 정화(丁火)는 촛불처럼 은은한 불, 지지의 미토(未土)는 여름 끝의 따뜻한 흙이에요. 생년월일을 넣으면 내 사주와 2027년이 어떻게 만나는지 풀어 드려요.</p><button class="btn ghost" type="button" onclick="document.getElementById('me').scrollIntoView({behavior:'smooth'})">생년월일 넣으러 가기</button>`; return; }
+  const god = tenGod(c.dm, 3); // 丁
+  const yt = YEAR_TEXT[god];
+  const rel = SHENG[c.yp.b];
+  const cols = [["시",c.hp],["일",c.dp],["월",c.mp],["년",c.yp]];
+  const pil = cols.map(([lab,x],i) => x ? `<div class="${i===1?"me":""}"><span>${lab}주</span><span class="hj">${STEM_HJ[x.s]}<br>${BR_HJ[x.b]}</span><span>${STEM[x.s]}${BR[x.b]}</span></div>` : `<div><span>${lab}주</span><span class="hj">?<br>?</span><span>시간 모름</span></div>`).join("");
+  const tot = c.count.reduce((a,b)=>a+b,0) || 1;
+  const bars = c.count.map((v,i) => `<div class="bar"><span>${EL[i]}</span><i><em style="width:${Math.round(v/tot*100)}%;background:var(${EL_VAR[i]})"></em></i><span>${v}</span></div>`).join("");
+  const fire = c.count[1], weak = EL.filter((_,i)=>c.count[i]===0);
+  let fireNote;
+  if (fire === 0) fireNote = "내 사주에 불(화)이 없어서, 불의 해인 2027년이 부족한 온기를 채워 주는 쪽으로 작용하기 쉬워요.";
+  else if (fire >= 3) fireNote = "내 사주에 이미 불(화)이 많아요. 2027년엔 열이 더해지니 과로와 급한 결정을 특히 조심하고, 물(수)의 차분함을 챙기세요.";
+  else fireNote = "내 사주의 불(화)은 적당한 편이라 2027년의 불 기운을 무리 없이 받아들일 수 있어요.";
+  const monthsR = rng(hash(`2027|${p.birth}|${p.btime}`));
+  const best = [], careful = [];
+  const ms = [1,2,3,4,5,6,7,8,9,10,11,12].sort(() => monthsR() - .5);
+  best.push(ms[0], ms[1]); careful.push(ms[2]);
+  el.innerHTML = `
+    <div class="pillars">${pil}</div>
+    <div class="bars">${bars}</div>
+    <p class="tiny muted">${weak.length ? `없는 오행: ${weak.map(x=>x+"("+EL_NAME[x]+")").join(", ")}` : "다섯 오행이 모두 있어요."} · 테두리 친 일주의 윗글자가 나를 뜻해요: ${STEM[c.dm]}(${EL[STEM_EL[c.dm]]})</p>
+    <p class="big-line" style="margin-top:14px">2027 정미년, ${yt.t}</p>
+    <p>${yt.s}</p>
+    <p>${fireNote}</p>
+    ${rel ? `<p><b>${ANIMAL[c.yp.b]}띠와 양의 해 · ${rel[0]}</b><br>${rel[1]}</p>` : `<p><b>${ANIMAL[c.yp.b]}띠와 양의 해</b><br>띠끼리 크게 부딪히거나 묶이는 관계는 아니에요. 사주 전체의 흐름대로 가는 해예요.</p>`}
+    <p class="small muted">재미로 뽑은 기운 좋은 달: ${best.sort((a,b)=>a-b).join("월, ")}월 · 쉬어 갈 달: ${careful[0]}월</p>
+    <details><summary>어떻게 계산했나요?</summary><p class="small muted">양력 생년월일로 연·월·일주를 세우고(입춘·절기는 평균 날짜 기준이라 경계일 근처는 하루 차이 날 수 있어요), 태어난 시간이 있으면 시주를 더했어요. 2027년의 천간 정화(丁火)가 내 일간과 어떤 관계(십성)인지, 지지 미(未)가 내 띠와 어떤 관계인지로 풀었어요. 음력 생일과 출생지 시간 보정은 아직 반영하지 않아요. 좋은 달 표시는 계산이 아닌 재미 요소예요.</p></details>`;
+}
+function render(p){
+  greet(p.name);
+  const c = chart(p);
+  renderDay(p, c); renderYear(p, c);
+  if (p.birth || p.blood || p.mbti || p.name) showSummary(p);
+  renderLottoPick(p);
+}
+$("#tab-day").onclick = () => { $("#tab-day").setAttribute("aria-selected","true"); $("#tab-year").setAttribute("aria-selected","false"); $("#ft-day").classList.remove("hide"); $("#ft-year").classList.add("hide"); store.set("tab","day"); };
+$("#tab-year").onclick = () => { $("#tab-year").setAttribute("aria-selected","true"); $("#tab-day").setAttribute("aria-selected","false"); $("#ft-year").classList.remove("hide"); $("#ft-day").classList.add("hide"); store.set("tab","year"); };
+
+/* ---------- 한마디 ---------- */
+const doy = Math.floor((Date.UTC(Y,M-1,D) - Date.UTC(Y,0,0)) / 864e5);
+let qi = mod(doy * 7 + Y, QUOTES.length);
+function showQuote(){ const q = QUOTES[qi]; $("#qt-text").textContent = q[0]; $("#qt-src").textContent = "— " + q[1]; }
+$("#qt-next").onclick = () => { qi = mod(qi + 1, QUOTES.length); showQuote(); };
+showQuote();
+
+/* ---------- 뉴스 ---------- */
+async function loadNews(){
+  const list = $("#nw-list");
+  try {
+    const r = await fetch("https://hello-world-nameless-wood-26b3.yunjoosung0319.workers.dev/api/news?t=" + Math.floor(Date.now() / 9e5));
+    if (!r.ok) throw 0;
+    const j = await r.json();
+    if (!j.items || !j.items.length) throw 0;
+    list.innerHTML = j.items.slice(0,8).map(it => `<li><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a><small>${esc(it.source||"")}</small></li>`).join("");
+    if (j.updated) { const t = new Date(j.updated); $("#nw-time").textContent = `${t.getHours()}:${String(t.getMinutes()).padStart(2,"0")} 기준`; }
+  } catch(e){
+    list.innerHTML = `<li><a href="https://news.google.com/home?hl=ko&gl=KR&ceid=KR:ko" target="_blank" rel="noopener">구글 뉴스 주요 뉴스 보기</a><small>지금은 뉴스 목록을 불러오지 못했어요</small></li><li><a href="https://news.naver.com/main/ranking/popularDay.naver" target="_blank" rel="noopener">네이버 뉴스 많이 본 뉴스</a><small>네이버 뉴스</small></li>`;
+  }
+}
+loadNews();
+
+/* ---------- 로또 ---------- */
+// 동행복권 발표 결과 (배포 때마다 최신 회차를 앞에 추가)
+const DRAWS = /*LOTTO_DATA*/[
+  [1252,"2026-11-28",[9,19,23,28,33,44],43,"281.5억 (16명, 1인 17.6억)"],
+  [1251,"2026-11-21",[14,18,19,29,40,45],1,"289.6억 (14명, 1인 20.7억)"],
+  [1250,"2026-11-14",[1,5,18,23,27,28],8,"279.3억 (9명, 1인 31.0억)"],
+  [1249,"2026-11-07",[2,11,16,25,34,35],14,"283.5억 (14명, 1인 20.3억)"],
+  [1248,"2026-10-31",[16,18,27,36,38,42],22,"290.0억 (15명, 1인 19.3억)"]
+]/*END*/;
+function ballColor(n){ return n <= 10 ? "--ball1" : n <= 20 ? "--ball2" : n <= 30 ? "--ball3" : n <= 40 ? "--ball4" : "--ball5"; }
+function balls(nums, bonus){ return `<span class="balls">${nums.map(n => `<span class="ball" style="background:var(${ballColor(n)})">${n}</span>`).join("")}${bonus != null ? `<span class="plus">+</span><span class="ball" style="background:var(${ballColor(bonus)})">${bonus}</span>` : ""}</span>`; }
+function nextDraw(){
+  // 매주 토요일 20:35 추첨 (한국 시간)
+  const base = DRAWS[0], [by,bm,bd] = base[1].split("-").map(Number);
+  const baseT = Date.UTC(by,bm-1,bd,20,35) ; // KST 값을 UTC 숫자로 취급
+  const nowT = Date.UTC(Y,M-1,D,NOW.getHours(),NOW.getMinutes());
+  let k = Math.max(1, Math.ceil((nowT - baseT) / (7*864e5)));
+  if (nowT <= baseT) k = 0;
+  const t = baseT + k*7*864e5;
+  return { round: base[0] + k, t, left: t - nowT, stale: k > 1 };
+}
+function renderLotto(){
+  const nd = nextDraw(), last = DRAWS[0];
+  const days = Math.floor(nd.left / 864e5), hrs = Math.floor(nd.left % 864e5 / 36e5), mins = Math.floor(nd.left % 36e5 / 6e4);
+  const leftTxt = nd.left <= 0 ? "추첨 중이에요" : days > 0 ? `${days}일 ${hrs}시간 남음` : `${hrs}시간 ${mins}분 남음`;
+  $("#lt-body").innerHTML = `
+    <div class="small muted">이번 추첨 · 제${nd.round}회 · 토요일 20:35</div>
+    <div class="count">${leftTxt}</div>
+    <div style="margin-top:14px" class="small"><b>제${last[0]}회 당첨번호</b> <span class="muted">(${last[1].slice(5).replace("-","/")})</span></div>
+    <div style="margin-top:6px">${balls(last[2], last[3])}</div>
+    <div class="tiny muted" style="margin-top:4px">1등 총 ${last[4]}</div>
+    ${nd.stale ? `<p class="tiny muted">이 페이지의 당첨번호가 최신이 아닐 수 있어요. 최신 결과는 동행복권에서 확인하세요.</p>` : ""}
+    <div class="draws">${DRAWS.slice(1).map(d => `<div><span class="muted">${d[0]}회</span>${balls(d[2], d[3])}</div>`).join("")}</div>
+    <div id="lt-pick" style="margin-top:14px"></div>`;
+}
+function renderLottoPick(p){
+  const box = $("#lt-pick"); if (!box) return;
+  const nd = nextDraw();
+  const seedStr = `${nd.round}|${p.birth||""}|${p.name||""}`;
+  const r = rng(hash(seedStr));
+  const set = new Set(); while (set.size < 6) set.add(1 + Math.floor(r()*45));
+  const nums = [...set].sort((a,b)=>a-b);
+  box.innerHTML = `<div class="small"><b>${p.birth ? "내 생일로 뽑은" : "이번 주"} 재미 번호</b></div>
+    <div style="margin-top:6px">${balls(nums)}</div>
+    <button class="btn ghost" id="lt-again" type="button">🎲 새로 뽑기</button>
+    <p class="tiny muted" style="margin:10px 0 0">솔직한 이야기: 어떤 방법으로 고른 번호든 1등 확률은 똑같이 8,145,060분의 1이에요. 통계나 생일로 확률을 올릴 수는 없어요. 판매액의 약 절반만 당첨금으로 돌아오니, 재미로 즐길 만큼만 사세요.</p>`;
+  $("#lt-again").onclick = () => { const s = new Set(); const rr = Math.random; while (s.size < 6) s.add(1 + Math.floor(rr()*45)); const n = [...s].sort((a,b)=>a-b); box.querySelector("div[style]").innerHTML = balls(n); };
+}
+
+/* ---------- 공유 ---------- */
+$("#share").onclick = async () => {
+  const data = { title: "오늘 한 장", text: "날씨·미세먼지, 2027 신년운세, 오늘의 한마디, 뉴스, 로또를 한 화면에서 봐요.", url: "https://yoonjoosung.com/today/" };
+  try { if (navigator.share) { await navigator.share(data); return; } } catch(e){ return; }
+  try { await navigator.clipboard.writeText(data.url); $("#share").textContent = "✓ 링크를 복사했어요"; }
+  catch(e){ prompt("이 링크를 복사해서 보내 주세요", data.url); }
+};
+
+/* ---------- 홈 화면에 추가 ---------- */
+(function(){
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  if (standalone || store.get("installHidden", false)) return;
+  const btn = $("#install");
+  let deferred = null;
+  addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; btn.classList.remove("hide"); });
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) && /Safari/.test(navigator.userAgent) && !/CriOS|FxiOS/.test(navigator.userAgent);
+  if (ios) btn.classList.remove("hide");
+  btn.onclick = async () => {
+    if (deferred){ deferred.prompt(); const r = await deferred.userChoice; if (r.outcome === "accepted"){ btn.classList.add("hide"); store.set("installHidden", true); } deferred = null; return; }
+    $("#ios-tip").classList.toggle("hide");
+  };
+})();
+
+/* ---------- 시작 ---------- */
+renderLotto();
+const profile = store.get("profile", {});
+fillForm(profile);
+render(profile);
+if (store.get("tab","day") === "year") $("#tab-year").click();
+startWeather();
+</script>
+</body>
+</html>
