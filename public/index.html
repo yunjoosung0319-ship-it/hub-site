@@ -7,14 +7,14 @@
 <meta name="description" content="인테리어 회사를 8년 운영하고, 지금은 음악과 AI로 만드는 사람 윤주성의 작업 모음. 음악교실, 인테리어 저장소, 오늘 한 장, 유튜브 주성AI, 블로그.">
 <link rel="canonical" href="https://yoonjoosung.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="윤주성 작업실 · 만든 것들을 한곳에">
-<meta property="og:description" content="음악교실, 인테리어 저장소, 오늘 한 장, 유튜브 주성AI. 코딩을 몰랐던 사람이 AI로 직접 만든 것들.">
+<meta property="og:title" content="윤주성 작업실">
+<meta property="og:description" content="인테리어 회사를 8년 운영하고, 지금은 음악과 AI로 만드는 사람 윤주성의 작업 모음. 음악교실, 인테리어 저장소, 오늘 한 장, 유튜브 주성AI, 블로그.">
 <meta property="og:image" content="https://yoonjoosung.com/og.png">
 <meta name="theme-color" content="#F5F2EA">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B2724'/%3E%3Ctext x='32' y='43' font-size='30' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='%23D97757'%3E%EC%A3%BC%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{--bg:#F5F2EA;--surface:#FFFDF8;--ink:#2B2724;--muted:#6F675F;--line:#E4DDD0;--accent:#D97757;--accent-ink:#B85A3B;--accent-soft:#F6E3D9;--sage:#8A9A7B;--sage-soft:#E5EADF;--shadow:0 1px 2px rgba(43,39,36,.04),0 8px 24px rgba(43,39,36,.06)}
+:root{--bg:#F5F2EA;--surface:#FFFDF8;--ink:#2B2724;--muted:#6F675F;--line:#E4DDD0;--accent:#D97757;--accent-ink:#B85A3B;--accent-soft:#F6E3D9;--sage:#8A9A7B;--sage-soft:#E5EADF;--shadow:0 1px 2px rgba(43,39,36,.05),0 6px 18px rgba(43,39,36,.07)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171513;--surface:#211E1B;--ink:#F2ECE3;--muted:#AAA096;--line:#36312C;--accent:#E58A6C;--accent-ink:#F0A387;--accent-soft:#3A2820;--sage:#A6B597;--sage-soft:#262C22;--shadow:none}}
 :root[data-theme="dark"]{--bg:#171513;--surface:#211E1B;--ink:#F2ECE3;--muted:#AAA096;--line:#36312C;--accent:#E58A6C;--accent-ink:#F0A387;--accent-soft:#3A2820;--sage:#A6B597;--sage-soft:#262C22;--shadow:none}
 *{box-sizing:border-box}
@@ -27,77 +27,59 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0
 .logo i{display:inline-flex;width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--accent);font-style:normal;align-items:center;justify-content:center;font-size:.9rem}
 nav .links{display:flex;gap:16px;font-size:.9rem;color:var(--muted)}
 nav .links a{text-decoration:none}nav .links a:hover{color:var(--ink)}
-/* hero */
-.hero{padding:40px 0 28px}
+.hero{padding:24px 0 8px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;color:var(--sage);background:var(--sage-soft);padding:4px 12px;border-radius:99px}
 .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sage)}
-h1{font-size:clamp(2.1rem,7.5vw,3.6rem);line-height:1.15;letter-spacing:-.035em;margin:18px 0 16px;font-weight:800;word-break:keep-all}
+h1{font-size:clamp(1.8rem,6vw,2.7rem);line-height:1.2;letter-spacing:-.035em;margin:14px 0 10px;font-weight:800;word-break:keep-all}
 h1 em{font-style:normal;color:var(--accent)}
-.lead{font-size:1.08rem;color:var(--muted);max-width:600px;margin:0;word-break:keep-all}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.stats span{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.88rem}
-.stats b{color:var(--accent-ink);margin-right:4px}
-/* section */
-section{margin-top:44px}
+.lead{font-size:1rem;color:var(--muted);max-width:600px;margin:0;word-break:keep-all}
+section{margin-top:36px}
 .sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
-h2{font-size:1.35rem;margin:0;letter-spacing:-.025em;font-weight:800}
-.sec-h p{margin:0;color:var(--muted);font-size:.88rem}
-/* work cards */
-.works{display:grid;gap:14px;grid-template-columns:1fr}
-@media (min-width:720px){.works{grid-template-columns:1fr 1fr}.works .feature{grid-column:1/-1}}
-.work{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none;box-shadow:var(--shadow);transition:transform .18s ease,border-color .18s ease}
-.work:hover{transform:translateY(-2px);border-color:var(--accent)}
-.art{height:150px;position:relative;overflow:hidden}
-.feature .art{height:190px}
-.body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
-.tags{display:flex;gap:6px;flex-wrap:wrap}
-.tag{font-size:.74rem;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--accent-soft);color:var(--accent-ink)}
-.tag.s{background:var(--sage-soft);color:var(--sage)}
-.work h3{font-size:1.2rem;margin:4px 0 0;letter-spacing:-.02em}
-.work p{margin:0;color:var(--muted);font-size:.93rem;word-break:keep-all}
-.go{margin-top:auto;padding-top:10px;font-weight:700;font-size:.9rem;color:var(--accent-ink)}
-/* card art (CSS only) */
-.art-music{background:linear-gradient(135deg,#2B2724,#4A3F37)}
-.art-music .staff{position:absolute;left:24px;right:24px;top:42px}
-.art-music .staff i{display:block;height:1.5px;background:rgba(245,242,234,.35);margin-bottom:11px}
-.art-music .note{position:absolute;width:16px;height:12px;border-radius:50%;background:#D97757;transform:rotate(-20deg)}
-.art-music .note::after{content:"";position:absolute;right:0;bottom:6px;width:2px;height:34px;background:#D97757}
-.art-interior{background:#E9E2D4}
-.art-interior .plan{position:absolute;inset:22px 28px;border:3px solid #2B2724;border-radius:2px}
-.art-interior .plan i{position:absolute;background:#2B2724}
-.art-interior .sun{position:absolute;right:20px;top:18px;width:46px;height:46px;border-radius:50%;background:#D97757;opacity:.9}
-.art-today{background:linear-gradient(180deg,#F6D9C8 0%,#F5F2EA 100%)}
-.art-today .sunrise{position:absolute;left:50%;bottom:-60px;width:150px;height:150px;margin-left:-75px;border-radius:50%;background:#D97757}
-.art-today .line{position:absolute;left:0;right:0;bottom:24px;height:2px;background:#2B2724;opacity:.25}
-.art-today .chips{position:absolute;left:18px;top:18px;display:flex;gap:6px;flex-wrap:wrap;max-width:85%}
-.art-today .chips span{background:rgba(255,253,248,.9);color:#2B2724;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:99px}
-.art-yt{background:#2B2724;display:flex;align-items:center;justify-content:center}
-.art-yt .play{width:64px;height:46px;border-radius:14px;background:#D97757;position:relative}
-.art-yt .play::after{content:"";position:absolute;left:26px;top:13px;border-left:16px solid #F5F2EA;border-top:10px solid transparent;border-bottom:10px solid transparent}
-.art-yt .lbl{position:absolute;left:18px;bottom:14px;color:#F5F2EA;font-weight:800;font-size:1.1rem;letter-spacing:-.02em}
-.art-blog{background:var(--sage-soft)}
-.art-blog .page{position:absolute;left:28px;top:24px;width:110px;height:140px;background:#FFFDF8;border-radius:6px;box-shadow:0 6px 18px rgba(43,39,36,.12);padding:14px 12px}
-.art-blog .page i{display:block;height:5px;border-radius:3px;background:#D8D0C2;margin-bottom:8px}
-.art-blog .page i:first-child{background:#8A9A7B;width:60%}
-.art-blog .page.b{left:120px;top:36px;transform:rotate(6deg)}
-/* how */
-.how{display:grid;gap:12px;grid-template-columns:1fr}
-@media (min-width:720px){.how{grid-template-columns:repeat(3,1fr)}}
-.how div{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px}
-.how b{display:block;font-size:1rem;margin-bottom:4px}
-.how span{color:var(--muted);font-size:.9rem;word-break:keep-all}
-.how .n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:.8rem;font-weight:800;align-items:center;justify-content:center;margin-bottom:10px}
-/* timeline */
+h2{font-size:1.2rem;margin:0;letter-spacing:-.025em;font-weight:800}
+.sec-h p{margin:0;color:var(--muted);font-size:.85rem}
+/* tile grid */
+.shelf{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:20px 12px 8px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 4px;list-style:none;margin:0;padding:0}
+@media (min-width:560px){.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (min-width:760px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.tile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:6px 2px 14px;text-decoration:none;border-radius:16px;-webkit-tap-highlight-color:transparent}
+.tile:hover .ic,.tile:focus-visible .ic{transform:translateY(-3px);box-shadow:0 10px 22px rgba(43,39,36,.16)}
+.tile:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ic{width:64px;height:64px;border-radius:18px;display:block;box-shadow:var(--shadow);transition:transform .16s ease,box-shadow .16s ease;flex:none}
+.ic svg{width:100%;height:100%;display:block;border-radius:inherit}
+.tile .nm{font-size:.8rem;font-weight:600;line-height:1.3;text-align:center;word-break:keep-all;max-width:88px}
+@media (min-width:560px){.ic{width:72px;height:72px;border-radius:20px}.tile .nm{font-size:.85rem}}
+/* timeline / about */
 .tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
-.tl li{position:relative;padding:0 0 18px 20px}
+.tl li{position:relative;padding:0 0 16px 20px}
 .tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
 .tl time{font-size:.8rem;color:var(--muted);font-weight:600}
-.tl p{margin:2px 0 0;word-break:keep-all}
-/* about */
-.about{background:var(--ink);color:var(--bg);border-radius:24px;padding:26px 24px}
+.tl p{margin:2px 0 0;word-break:keep-all;font-size:.95rem}
+.about{background:var(--ink);color:var(--bg);border-radius:24px;padding:24px}
 .about h2{color:var(--bg)}
 .about p{margin:10px 0 0;color:rgba(245,242,234,.82);word-break:keep-all}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .about{background:var(--surface);color:var(--ink);border:1px solid var(--line)}:root:not([data-theme="light"]) .about h2{color:var(--ink)}:root:not([data-theme="light"]) .about p{color:var(--muted)}}
+/* detail */
+.back{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;color:var(--muted);text-decoration:none;margin-top:4px}
+.back:hover{color:var(--ink)}
+.dh{display:flex;gap:18px;align-items:center;margin:22px 0 6px}
+.dh .ic{width:88px;height:88px;border-radius:24px}
+.kind{font-size:.8rem;font-weight:700;color:var(--accent-ink)}
+.dh h1{margin:2px 0 0;font-size:clamp(1.5rem,5.5vw,2.2rem)}
+.one{font-size:1.08rem;margin:14px 0 0;word-break:keep-all}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tag{font-size:.76rem;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--sage-soft);color:var(--sage)}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:22px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;border-radius:16px;padding:15px 20px;font-size:1rem}
+.cta:hover{background:var(--accent-ink)}
+.cta small{font-weight:500;opacity:.7;font-size:.8rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;margin-top:16px}
+.card h2{font-size:1rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);word-break:keep-all}
+.can{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.can li{display:flex;gap:10px;align-items:flex-start;word-break:keep-all}
+.can li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.6em}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.85rem;color:var(--muted);margin-top:14px}
+.meta b{color:var(--ink);font-weight:600;margin-left:4px}
 footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between}
 footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 </style>
@@ -106,75 +88,27 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 <div class="w">
 <nav>
   <a class="logo" href="/"><i>주</i>윤주성 작업실</a>
-  <div class="links"><a href="#works">만든 것</a><a href="#log">기록</a><a href="#about">소개</a></div>
+  <div class="links"><a href="/#works">만든 것</a><a href="/#log">기록</a><a href="/#about">소개</a></div>
 </nav>
 
 <header class="hero">
   <span class="eyebrow">지금도 만드는 중</span>
-  <h1>코딩을 몰랐던 사람이<br><em>AI와 함께</em> 만든 것들</h1>
-  <p class="lead">인테리어 회사를 8년 운영하다 음악 공부를 시작했어요. 필요한 도구가 없으면 AI와 직접 만들고, 누구나 무료로 쓸 수 있게 공개해요. 만드는 과정은 유튜브와 블로그에 그대로 남겨요.</p>
-  <div class="stats"><span><b>3</b>무료 웹 도구</span><span><b>0원</b>회원가입·이용료</span><span><b>매주</b>업데이트</span></div>
+  <h1>코딩을 몰랐던 사람이 <em>AI와 함께</em> 만든 것들</h1>
+  <p class="lead">필요한 도구가 없으면 AI와 직접 만들고, 누구나 무료로 쓸 수 있게 공개해요. 아이콘을 누르면 자세한 설명을 볼 수 있어요.</p>
 </header>
+<div id="works"></div>
 
-<section id="works">
-  <div class="sec-h"><h2>바로 쓸 수 있는 것</h2><p>회원가입 없이 무료</p></div>
-  <div class="works">
-    <a class="work feature" href="https://music.yoonjoosung.com/">
-      <div class="art art-music" aria-hidden="true"><div class="staff"><i></i><i></i><i></i><i></i><i></i></div><span class="note" style="left:22%;top:58px"></span><span class="note" style="left:38%;top:47px"></span><span class="note" style="left:54%;top:69px"></span><span class="note" style="left:70%;top:36px"></span></div>
-      <div class="body"><div class="tags"><span class="tag">음악</span><span class="tag s">청음 · 시창 · 리듬</span></div>
-        <h3>윤주성 음악교실</h3>
-        <p>음정·화음 청음, 리듬, 시창 800문제, 오선지 읽기, 메트로놈과 튜너까지. 제가 음대 입시를 준비하며 쓰고 싶었던 연습실을 그대로 만들었어요.</p>
-        <span class="go">음악교실 가기 →</span></div>
-    </a>
-    <a class="work" href="https://interior.yoonjoosung.com/">
-      <div class="art art-interior" aria-hidden="true"><div class="plan"><i style="left:45%;top:0;bottom:35%;width:3px"></i><i style="left:45%;right:0;top:55%;height:3px"></i></div><div class="sun"></div></div>
-      <div class="body"><div class="tags"><span class="tag">인테리어</span><span class="tag s">비용 계산 · 견적 진단</span></div>
-        <h3>윤주성 인테리어 저장소</h3>
-        <p>업체 만나기 전에 숫자부터 잡는 셀프 도구. 평수별 비용 계산, 견적서 셀프 진단, 업체 비교, 단계별 체크리스트.</p>
-        <span class="go">저장소 가기 →</span></div>
-    </a>
-    <a class="work" href="/today/">
-      <div class="art art-today" aria-hidden="true"><div class="sunrise"></div><div class="line"></div><div class="chips"><span>☀️ 5°</span><span>2027 신년운세</span><span>오늘의 한마디</span><span>로또</span></div></div>
-      <div class="body"><div class="tags"><span class="tag">생활</span><span class="tag s">매일 아침</span></div>
-        <h3>오늘 한 장</h3>
-        <p>내 위치 날씨와 미세먼지, 2027 신년운세와 오늘의 운세, 문학 속 한마디, 주요 뉴스, 로또 회차를 휴대폰 한 화면에.</p>
-        <span class="go">오늘 한 장 보기 →</span></div>
-    </a>
-  </div>
+<section aria-labelledby="g-all">
+  <div class="sec-h"><h2 id="g-all">만든 것 <span style="color:var(--muted);font-weight:600">5</span></h2><p>웹 도구는 회원가입 없이 무료</p></div>
+  <div class="shelf"><ul class="grid">
+    <li><a class="tile" href="/w/music/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#2B2724"/><path d="M38 14v26.5a7 7 0 1 1-4-6.3V20l-12 3v21.5a7 7 0 1 1-4-6.3V19.5L38 14z" fill="#F5F2EA"/></svg></span><span class="nm">음악교실</span></a></li><li><a class="tile" href="/w/interior/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#E9E2D4"/><path d="M14 30 32 15l18 15" fill="none" stroke="#2B2724" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="29" width="26" height="20" rx="2" fill="none" stroke="#2B2724" stroke-width="4"/><rect x="28" y="37" width="8" height="12" fill="#D97757"/></svg></span><span class="nm">인테리어 저장소</span></a></li><li><a class="tile" href="/w/today/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#F6E3D9"/><circle cx="32" cy="40" r="12" fill="#D97757"/><path d="M12 44h40" stroke="#2B2724" stroke-width="3.5" stroke-linecap="round"/><path d="M32 16v6M18 22l4 4M46 22l-4 4" stroke="#2B2724" stroke-width="3.5" stroke-linecap="round"/><rect x="8" y="44" width="48" height="12" fill="#F6D9C8"/></svg></span><span class="nm">오늘 한 장</span></a></li><li><a class="tile" href="/w/joosungai/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#2B2724"/><rect x="14" y="19" width="36" height="26" rx="8" fill="#D97757"/><path d="M29 26v12l10-6z" fill="#F5F2EA"/></svg></span><span class="nm">주성AI</span></a></li><li><a class="tile" href="/w/blog/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#E5EADF"/><rect x="18" y="13" width="28" height="38" rx="4" fill="#FFFDF8"/><path d="M24 22h16M24 29h16M24 36h10" stroke="#8A9A7B" stroke-width="3" stroke-linecap="round"/></svg></span><span class="nm">Joosung Life</span></a></li>
+  </ul></div>
 </section>
 
 <section id="log">
-  <div class="sec-h"><h2>만드는 과정 기록</h2><p>영상으로 보고, 글로 따라 하고</p></div>
-  <div class="works">
-    <a class="work" href="https://www.youtube.com/@joosungyoon0319" target="_blank" rel="noopener">
-      <div class="art art-yt" aria-hidden="true"><div class="play"></div><span class="lbl">주성AI</span></div>
-      <div class="body"><div class="tags"><span class="tag">유튜브</span><span class="tag s">제작기 · 라이브</span></div>
-        <h3>주성AI</h3>
-        <p>일반인이 Claude와 AI로 실제 서비스를 만드는 과정을 숨김없이 보여 줘요. 잘된 것도, 막힌 것도, 쓴 돈도.</p>
-        <span class="go">채널 보기 ↗</span></div>
-    </a>
-    <a class="work" href="https://joosunglife.com/" target="_blank" rel="noopener">
-      <div class="art art-blog" aria-hidden="true"><div class="page"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="page b"><i></i><i></i><i></i><i></i><i></i></div></div>
-      <div class="body"><div class="tags"><span class="tag">블로그</span><span class="tag s">한국어 · English · 日本語</span></div>
-        <h3>Joosung Life</h3>
-        <p>서울 사는 30대의 기록. 맛집, 한국 생활 가이드, AI와 음악 이야기. 영상이 빠르게 느껴지는 분들을 위한 따라 하기 글도 여기에 모아 갈게요.</p>
-        <span class="go">블로그 가기 ↗</span></div>
-    </a>
-  </div>
-</section>
-
-<section>
-  <div class="sec-h"><h2>이렇게 만들어요</h2></div>
-  <div class="how">
-    <div><span class="n">1</span><b>제가 불편했던 것부터</b><span>8년 인테리어 현장, 음악 입시 준비에서 직접 겪은 불편을 주제로 골라요.</span></div>
-    <div><span class="n">2</span><b>AI와 같이 만들고</b><span>코드는 AI와 대화하며 짜고, 판단과 경험은 제가 채워요. 과정은 영상으로 남겨요.</span></div>
-    <div><span class="n">3</span><b>써 보고 계속 고쳐요</b><span>공개한 뒤에도 정해진 주기로 고쳐요. 바꾼 내용은 아래 기록에 적어요.</span></div>
-  </div>
-</section>
-
-<section>
   <div class="sec-h"><h2>업데이트 기록</h2></div>
   <ol class="tl">
+    <li><time datetime="2026-12-02">2026.12.02</time><p>첫 화면을 아이콘 목록으로 바꾸고, 작업마다 설명 페이지를 만들었어요.</p></li>
     <li><time datetime="2026-12-02">2026.12.02</time><p>「오늘 한 장」을 휴대폰 홈 화면에 앱처럼 추가할 수 있게 했어요.</p></li>
     <li><time datetime="2026-12-01">2026.12.01</time><p>「오늘 한 장」에 친구에게 보내기 버튼을 달았어요. 카톡으로 바로 공유돼요.</p></li>
     <li><time datetime="2026-11-30">2026.11.30</time><p>작업실 첫 화면을 포트폴리오로 새로 꾸몄어요. 카톡·SNS 공유 미리보기 이미지도 새로 만들었어요.</p></li>
@@ -186,7 +120,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 <section id="about">
   <div class="about">
     <h2>윤주성</h2>
-    <p>인테리어 회사를 8년 운영하며 설계, 시공, 디자인을 총괄했어요. 경희대학교 아트퓨전디자인대학원을 졸업했고, 지금은 프리랜서로 일하면서 음악을 공부하고 있어요.</p>
+    <p>인테리어 회사를 8년 운영하며 설계, 시공, 디자인을 총괄했어요. 지금은 프리랜서로 일하면서 음악을 공부하고 있어요.</p>
     <p>코딩을 배운 적은 없어요. 대신 AI에게 잘 묻고, 잘 고르는 법을 매일 연습하고 있어요. 여기 있는 것들은 모두 그렇게 만들었어요.</p>
   </div>
 </section>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>윤주성 인테리어 저장소 · 윤주성 작업실</title>
+<meta name="description" content="업체 만나기 전에 숫자부터 잡는 인테리어 셀프 도구 모음.">
+<link rel="canonical" href="https://yoonjoosung.com/w/interior/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="윤주성 인테리어 저장소 · 윤주성 작업실">
+<meta property="og:description" content="업체 만나기 전에 숫자부터 잡는 인테리어 셀프 도구 모음.">
+<meta property="og:image" content="https://yoonjoosung.com/og.png">
+<meta name="theme-color" content="#F5F2EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B2724'/%3E%3Ctext x='32' y='43' font-size='30' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='%23D97757'%3E%EC%A3%BC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--bg:#F5F2EA;--surface:#FFFDF8;--ink:#2B2724;--muted:#6F675F;--line:#E4DDD0;--accent:#D97757;--accent-ink:#B85A3B;--accent-soft:#F6E3D9;--sage:#8A9A7B;--sage-soft:#E5EADF;--shadow:0 1px 2px rgba(43,39,36,.05),0 6px 18px rgba(43,39,36,.07)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171513;--surface:#211E1B;--ink:#F2ECE3;--muted:#AAA096;--line:#36312C;--accent:#E58A6C;--accent-ink:#F0A387;--accent-soft:#3A2820;--sage:#A6B597;--sage-soft:#262C22;--shadow:none}}
+:root[data-theme="dark"]{--bg:#171513;--surface:#211E1B;--ink:#F2ECE3;--muted:#AAA096;--line:#36312C;--accent:#E58A6C;--accent-ink:#F0A387;--accent-soft:#3A2820;--sage:#A6B597;--sage-soft:#262C22;--shadow:none}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,system-ui,-apple-system,sans-serif;line-height:1.65;font-size:16px;letter-spacing:-.01em}
+a{color:inherit}
+.w{max-width:880px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left)) calc(48px + env(safe-area-inset-bottom))}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{font-weight:800;font-size:1.05rem;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{display:inline-flex;width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--accent);font-style:normal;align-items:center;justify-content:center;font-size:.9rem}
+nav .links{display:flex;gap:16px;font-size:.9rem;color:var(--muted)}
+nav .links a{text-decoration:none}nav .links a:hover{color:var(--ink)}
+.hero{padding:24px 0 8px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;color:var(--sage);background:var(--sage-soft);padding:4px 12px;border-radius:99px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sage)}
+h1{font-size:clamp(1.8rem,6vw,2.7rem);line-height:1.2;letter-spacing:-.035em;margin:14px 0 10px;font-weight:800;word-break:keep-all}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:1rem;color:var(--muted);max-width:600px;margin:0;word-break:keep-all}
+section{margin-top:36px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+h2{font-size:1.2rem;margin:0;letter-spacing:-.025em;font-weight:800}
+.sec-h p{margin:0;color:var(--muted);font-size:.85rem}
+/* tile grid */
+.shelf{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:20px 12px 8px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 4px;list-style:none;margin:0;padding:0}
+@media (min-width:560px){.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (min-width:760px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.tile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:6px 2px 14px;text-decoration:none;border-radius:16px;-webkit-tap-highlight-color:transparent}
+.tile:hover .ic,.tile:focus-visible .ic{transform:translateY(-3px);box-shadow:0 10px 22px rgba(43,39,36,.16)}
+.tile:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ic{width:64px;height:64px;border-radius:18px;display:block;box-shadow:var(--shadow);transition:transform .16s ease,box-shadow .16s ease;flex:none}
+.ic svg{width:100%;height:100%;display:block;border-radius:inherit}
+.tile .nm{font-size:.8rem;font-weight:600;line-height:1.3;text-align:center;word-break:keep-all;max-width:88px}
+@media (min-width:560px){.ic{width:72px;height:72px;border-radius:20px}.tile .nm{font-size:.85rem}}
+/* timeline / about */
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 16px 20px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.tl time{font-size:.8rem;color:var(--muted);font-weight:600}
+.tl p{margin:2px 0 0;word-break:keep-all;font-size:.95rem}
+.about{background:var(--ink);color:var(--bg);border-radius:24px;padding:24px}
+.about h2{color:var(--bg)}
+.about p{margin:10px 0 0;color:rgba(245,242,234,.82);word-break:keep-all}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .about{background:var(--surface);color:var(--ink);border:1px solid var(--line)}:root:not([data-theme="light"]) .about h2{color:var(--ink)}:root:not([data-theme="light"]) .about p{color:var(--muted)}}
+/* detail */
+.back{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;color:var(--muted);text-decoration:none;margin-top:4px}
+.back:hover{color:var(--ink)}
+.dh{display:flex;gap:18px;align-items:center;margin:22px 0 6px}
+.dh .ic{width:88px;height:88px;border-radius:24px}
+.kind{font-size:.8rem;font-weight:700;color:var(--accent-ink)}
+.dh h1{margin:2px 0 0;font-size:clamp(1.5rem,5.5vw,2.2rem)}
+.one{font-size:1.08rem;margin:14px 0 0;word-break:keep-all}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tag{font-size:.76rem;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--sage-soft);color:var(--sage)}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:22px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;border-radius:16px;padding:15px 20px;font-size:1rem}
+.cta:hover{background:var(--accent-ink)}
+.cta small{font-weight:500;opacity:.7;font-size:.8rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;margin-top:16px}
+.card h2{font-size:1rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);word-break:keep-all}
+.can{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.can li{display:flex;gap:10px;align-items:flex-start;word-break:keep-all}
+.can li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.6em}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:.85rem;color:var(--muted);margin-top:14px}
+.meta b{color:var(--ink);font-weight:600;margin-left:4px}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="w">
+<nav>
+  <a class="logo" href="/"><i>주</i>윤주성 작업실</a>
+  <div class="links"><a href="/#works">만든 것</a><a href="/#log">기록</a><a href="/#about">소개</a></div>
+</nav>
+
+<a class="back" href="/#works">← 전체 목록</a>
+<header class="dh"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#E9E2D4"/><path d="M14 30 32 15l18 15" fill="none" stroke="#2B2724" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="29" width="26" height="20" rx="2" fill="none" stroke="#2B2724" stroke-width="4"/><rect x="28" y="37" width="8" height="12" fill="#D97757"/></svg></span><div><div class="kind">웹 도구</div><h1>윤주성 인테리어 저장소</h1></div></header>
+<p class="one">업체 만나기 전에 숫자부터 잡는 인테리어 셀프 도구 모음.</p>
+<div class="tags"><span class="tag">인테리어</span><span class="tag">비용 계산 · 견적 진단</span><span class="tag">무료</span></div>
+<a class="cta" href="https://interior.yoonjoosung.com/">저장소 열기 → <small>interior.yoonjoosung.com</small></a>
+<div class="card"><h2>소개</h2><p>인테리어 회사를 8년 운영하며 본 것들을 바탕으로, 공사를 맡기기 전에 혼자 확인해 볼 수 있는 도구와 글을 모았어요.</p></div>
+<div class="card"><h2>할 수 있는 것</h2><ul class="can"><li>평수별 비용 계산</li><li>견적서 셀프 진단</li><li>업체 비교</li><li>단계별 체크리스트</li></ul>
+<div class="meta"><span>분류<b>웹 도구</b></span><span>공개<b>2026.11.28</b></span><span>주소<b>interior.yoonjoosung.com</b></span></div></div>
+<section>
+  <div class="sec-h"><h2>다른 작업</h2></div>
+  <div class="shelf"><ul class="grid"><li><a class="tile" href="/w/music/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#2B2724"/><path d="M38 14v26.5a7 7 0 1 1-4-6.3V20l-12 3v21.5a7 7 0 1 1-4-6.3V19.5L38 14z" fill="#F5F2EA"/></svg></span><span class="nm">음악교실</span></a></li><li><a class="tile" href="/w/today/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#F6E3D9"/><circle cx="32" cy="40" r="12" fill="#D97757"/><path d="M12 44h40" stroke="#2B2724" stroke-width="3.5" stroke-linecap="round"/><path d="M32 16v6M18 22l4 4M46 22l-4 4" stroke="#2B2724" stroke-width="3.5" stroke-linecap="round"/><rect x="8" y="44" width="48" height="12" fill="#F6D9C8"/></svg></span><span class="nm">오늘 한 장</span></a></li><li><a class="tile" href="/w/joosungai/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#2B2724"/><rect x="14" y="19" width="36" height="26" rx="8" fill="#D97757"/><path d="M29 26v12l10-6z" fill="#F5F2EA"/></svg></span><span class="nm">주성AI</span></a></li><li><a class="tile" href="/w/blog/"><span class="ic" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" fill="#E5EADF"/><rect x="18" y="13" width="28" height="38" rx="4" fill="#FFFDF8"/><path d="M24 22h16M24 29h16M24 36h10" stroke="#8A9A7B" stroke-width="3" stroke-linecap="round"/></svg></span><span class="nm">Joosung Life</span></a></li></ul></div>
+</section>
+
+<footer>
+  <span>© 2026 윤주성 · yoonjoosung.com</span>
+  <span><a href="/privacy/">개인정보처리방침</a></span>
+</footer>
+</div>
+</body>
+</html>
