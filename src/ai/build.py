@@ -4,7 +4,7 @@
 import os, sys, html, json, shutil, re
 from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tools import TOOLS, VERDICTS, AUDIENCES
+from tools import TOOLS, VERDICTS, AUDIENCES, DIRECTORY, plugin_name
 AUD = {k: (l, d) for k, l, d in AUDIENCES}
 VORD = {'rec': 0, 'try': 1, 'cond': 2, 'skip': 3}
 from posts import POSTS
@@ -27,6 +27,7 @@ UPDATED = max([t['checked'] for t in TOOLS] + [p['date'] for p in POSTS])
 GUIDES = [
  dict(slug='basics', title='스킬, 플러그인, MCP는 뭐가 달라요?', summary='클로드 코드에 기능을 더하는 네 가지 방법과 설치·삭제 명령을 3분 만에.', date='2026-12-03', label='처음이라면'),
  dict(slug='check', title='깔기 전 5분 확인법', summary='복사본 저장소, 몰래 켜진 통계, 유료 기능, 쿠키 요구까지 스스로 거르는 여섯 가지 순서.', date='2026-12-03', label='스스로 확인하기'),
+ dict(slug='how', title='이 사이트는 내용을 이렇게 검증해요', summary='매일 자동 대조, 배포 전 검사기, 7일마다 사람이 다시 읽기. 틀린 정보를 걸러 내는 세 겹 확인.', date='2026-12-03', label='검증 방식'),
 ]
 
 def head(title, desc, path, extra='', og_type='website'):
@@ -54,7 +55,7 @@ def head(title, desc, path, extra='', og_type='website'):
 <div class="w">
 <nav>
   <a class="logo" href="{BASE}/"><i>주</i>주성AI <span>NEWS</span></a>
-  <div class="links"><a href="{BASE}/news/">소식</a><a href="{BASE}/tools/">도구 모음</a><a href="{BASE}/guides/">가이드</a></div>
+  <div class="links"><a href="{BASE}/news/">소식</a><a href="{BASE}/tools/">도구 모음</a><a href="{BASE}/all/">전체 목록</a><a href="{BASE}/guides/">가이드</a></div>
 </nav>
 '''
 
@@ -82,10 +83,13 @@ def tcard(t):
     kw = ' '.join([t['name'], t['cat'], t['kind'], t['one']] + t['tags']).lower()
     return f'''<li data-v="{t['verdict']}" data-a="{' '.join(t['aud'])}" data-k="{e(kw)}"><a class="tc" href="{BASE}/tools/{t['slug']}/">
   {mono(t)}
-  <span class="tc-b"><span class="tc-top"><b>{e(t['name'])}</b>{badge(t['verdict'])}{'<span class="vd vd-used">써 봄</span>' if t.get('used') else ''}</span>
+  <span class="tc-b"><span class="tc-top"><b>{e(t['name'])}</b>{badge(t['verdict'])}{'<span class="vd vd-used">써 봄</span>' if t.get('used') else ''}{'<span class="vd vd-mine">주성 사용 중</span>' if t.get('mine') else ''}</span>
   <span class="tc-one">{e(t['one'])}</span>
-  <span class="tc-meta">{e(t['cat'])} · {e(t['kind'])} · {e(t['cost'].split(' (')[0])} · {dk(t['checked'])} 확인</span></span>
+  <span class="tc-meta">{e(t['cat'])} · {e(t['kind'])} · {e(t['cost'].split(' (')[0])}{f" · 설치 {fmt_n(t['installs'][0])}" if t.get('installs') else ''} · {dk(t['checked'])} 확인</span></span>
 </a></li>'''
+
+def fmt_n(n):
+    return f'{n/10000:.0f}만' if n >= 100000 else (f'{n/10000:.1f}만' if n >= 10000 else f'{n:,}')
 
 def pcard(p):
     k = '영상 요약' if p['kind'] == 'video' else '새 소식'
@@ -142,6 +146,7 @@ def home():
 </section>
 
 {recent_changes()}
+<section class="card dirbox"><h2>전체 목록도 있어요</h2><p>여기 도구 모음은 하나씩 확인한 {len(TOOLS)}개예요. Anthropic 공식 마켓에 올라온 플러그인 <b>{len(DIRECTORY['official'])}개</b>와 커뮤니티 마켓 <b>{len(DIRECTORY['community']):,}개</b>는 <a href="{BASE}/all/">전체 목록</a>에서 원문 그대로 검색할 수 있어요. 매일 다시 받아요.</p></section>
 {aud_sections()}
 
 <section aria-labelledby="h-guides">
@@ -171,6 +176,10 @@ def tagcloud(limit=24):
     from collections import Counter
     c = Counter(tag for t in TOOLS for tag in t['tags'])
     return ''.join(f'<a class="tg" href="{BASE}/tools/?q={e(tag)}">#{e(tag)}</a>' for tag, _ in c.most_common(limit))
+
+def mine_card(t):
+    if not t.get('mine') or t.get('used'): return ''
+    return '<div class="card mine"><h2>주성이 깔아 둔 도구</h2><p>주성AI가 실제로 설치해 둔 도구예요. 다만 아직 써 본 결과를 따로 기록하지 않아서, 이 페이지 내용은 공식 문서를 확인한 범위예요. 써 보면 결과를 여기에 추가할게요.</p></div>'
 
 def used_card(t):
     if not t.get('used_note'): return ''
@@ -240,10 +249,12 @@ def tool_page(t):
   <div><dt>라이선스</dt><dd>{e(t['license'])}</dd></div>
   <div><dt>공식 사이트</dt><dd>{site_link}</dd></div>
   <div><dt>최신 확인</dt><dd>{dk(t['checked'])} · {status(t)}</dd></div>
+  <div><dt>내용 검토</dt><dd>{dk(t['reviewed'])} 사람이 다시 읽음 · <a href="{BASE}/guides/how/">검증 방식</a></dd></div>
+  {f'<div><dt>설치 수</dt><dd>{t["installs"][0]:,}회 (Claude 공식 디렉터리, {dk(t["installs"][1])} 기준)</dd></div>' if t.get('installs') else ''}
   <div><dt>공식 정보 변경</dt><dd>{dk(t['changes'][0][0]) + ' 반영' if t.get('changes') else '처음 확인 이후 없음'}</dd></div>
 </dl>
 
-{used_card(t)}<div class="card"><h2>무엇을 해 주나요</h2>{''.join(f'<p>{e(p)}</p>' for p in t['what'])}</div>
+{mine_card(t)}{used_card(t)}<div class="card"><h2>무엇을 해 주나요</h2>{''.join(f'<p>{e(p)}</p>' for p in t['what'])}</div>
 
 <div class="fit">
   <div class="card"><h2>이런 분께 맞아요</h2><ul class="can">{''.join(f'<li>{e(x)}</li>' for x in t['for_whom'])}</ul></div>
@@ -264,6 +275,63 @@ def tool_page(t):
   <div class="sec-h"><h2>비슷한 사람들이 쓰는 도구</h2><a class="more" href="{BASE}/tools/?a={t['aud'][0]}">더 보기 →</a></div>
   <ul class="tlist">{others}</ul>
 </section>
+''' + FOOT
+
+# ---------- all (directory) ----------
+def all_json():
+    card = {}
+    for t in TOOLS:
+        n = plugin_name(t)
+        if n: card[n] = t['slug']
+    o = [[x['name'], x['desc'], x.get('cat', ''), x['url'], x.get('installs', 0), card.get(x['name'], '')] for x in DIRECTORY['official']]
+    c = [[x['name'], x['desc'], x['url'], ''] for x in DIRECTORY['community']]
+    return {'f': DIRECTORY['fetched'], 'o': o, 'c': c}
+
+def all_page():
+    d = DIRECTORY
+    rows = ''.join(f'''<li data-k="{e((x['name'] + ' ' + x['desc'] + ' ' + x.get('cat', '')).lower())}"><a href="{e(x['url'])}" rel="noopener nofollow"><b>{e(x['name'])}</b>{f'<span class="n">{fmt_n(x["installs"])}</span>' if x.get('installs') else ''}<small>{e(x['desc'])}</small></a></li>''' for x in d['official'][:60])
+    return head(f'클로드 코드 플러그인 전체 목록 (공식 {len(d["official"])}개 · 커뮤니티 {len(d["community"]):,}개) · {NAME}',
+                f'Anthropic 공식 마켓 플러그인 {len(d["official"])}개와 커뮤니티 마켓 {len(d["community"]):,}개를 설치 수 순으로 검색해요. 매일 원문을 다시 받아요.',
+                f'{BASE}/all/') + f'''
+<header class="hero"><span class="eyebrow">{dk(d['fetched'])} 기준 · 매일 갱신</span>
+<h1>플러그인 <em>전체 목록</em></h1>
+<p class="lead">클로드 코드 플러그인은 생각보다 훨씬 많아요. Anthropic 공식 마켓 <b>{len(d['official'])}개</b>, 커뮤니티 마켓 <b>{len(d['community']):,}개</b>예요. 여기 목록은 마켓 원문을 그대로 옮긴 거라 <b>주성AI가 확인하지 않은 것</b>도 섞여 있어요. 확인을 마친 것만 <a href="{BASE}/tools/">도구 모음</a>에 올라가요.</p>
+<div class="search"><label class="sr" for="dq">목록 검색</label><input id="dq" type="search" placeholder="영어 이름·설명으로 검색 (예: youtube, figma)" autocomplete="off"></div>
+</header>
+<div class="chips" role="group" aria-label="목록"><button class="chip on" data-d="o">공식 마켓 {len(d['official'])}</button><button class="chip" data-d="c">커뮤니티 {len(d['community']):,}</button></div>
+<p class="dnote" id="dnote">공식 마켓(claude-plugins-official)은 Claude Code에 처음부터 등록돼 있어서 (Anthropic이 직접 만든 것보다 회사·개발자가 올린 것이 더 많아요) <code>/plugin install 이름@claude-plugins-official</code> 로 바로 깔 수 있어요. 숫자는 Claude 공식 디렉터리에 표시된 설치 수예요.</p>
+<ul class="dlist" id="dlist">{rows}</ul>
+<button class="more-btn" id="dmore" type="button">더 보기</button>
+<div class="card"><h2>커뮤니티 마켓은 조심해서</h2><p>커뮤니티 마켓(claude-plugins-community)은 Anthropic이 공식 마켓과 따로 운영하는 두 번째 목록이에요. 공식 마켓과 달리 처음부터 등록돼 있지 않아서 직접 추가해야 해요. 플러그인은 내 컴퓨터에서 명령을 실행할 수 있으니 깔기 전에 <a href="{BASE}/guides/check/">깔기 전 5분 확인법</a>을 꼭 거치세요.</p>
+<div class="code"><pre><code>/plugin marketplace add anthropics/claude-plugins-community
+/plugin install 이름@claude-community</code></pre><button class="copy" type="button">복사</button></div></div>
+''' + FOOT
+
+def how():
+    return head(f'이 사이트는 내용을 이렇게 검증해요 · {NAME}', '주성AI NEWS가 틀린 정보를 걸러 내는 방법: 매일 공식 정보 자동 대조, 배포 전 자동 검사기, 7일마다 사람이 다시 읽기.', f'{BASE}/guides/how/') + f'''
+<a class="back" href="{BASE}/guides/">← 가이드</a>
+<article class="post"><header><span class="eyebrow">검증 방식</span><h1>이 사이트는 내용을 이렇게 검증해요</h1></header>
+<p>도구 정보는 금방 바뀌어요. 설치 명령이 바뀌기도 하고, 무료였던 기능이 유료가 되기도 하고, 공식 마켓에서 빠지기도 해요. 그래서 한 번 쓰고 끝내지 않고 세 겹으로 계속 확인해요.</p>
+<h2>1. 매일 공식 정보와 자동 대조</h2>
+<p>매일 아침 도구마다 공식 README와 공식 마켓 등록 정보를 다시 받아서 지난번과 비교해요. 한 글자라도 바뀌면 무엇이 바뀌었는지 비교 파일을 만들고, 설치 명령·비용·주의점을 다시 확인해서 페이지를 고쳐요. 바뀐 내용은 도구 페이지의 <b>변경 기록</b>에 날짜와 함께 남겨요.</p>
+<h2>2. 배포 전 자동 검사기</h2>
+<p>사이트를 올리기 전에 검사기가 모든 도구 카드를 훑어요. 하나라도 걸리면 그날은 올리지 않아요.</p>
+<ul><li>설치 명령에 적힌 플러그인 이름이 실제 공식 마켓 목록에 있는지</li>
+<li>"공식 마켓에 올라 있어요"라고 쓴 도구가 진짜 공식 마켓에 있는지</li>
+<li><code>marketplace add</code>로 적은 저장소에 실제로 그 플러그인이 있는지</li>
+<li>npm·PyPI 패키지 이름이 실제로 있는지</li>
+<li>공식 저장소 README를 실제로 받을 수 있는지 (저장소 이동·삭제 감지)</li>
+<li>적어 둔 라이선스가 저장소의 LICENSE 파일과 맞는지</li>
+<li>글 속 링크가 없는 페이지를 가리키지 않는지</li></ul>
+<h2>3. 7일마다 사람이 다시 읽기</h2>
+<p>자동 대조로는 "문장이 그대로인데 뜻이 틀린 것"을 못 잡아요. 그래서 도구마다 7일에 한 번은 공식 문서를 처음부터 다시 읽고 카드 내용과 맞춰 봐요. 도구 페이지의 <b>내용 검토</b> 날짜가 그날이에요. 7일이 지난 도구는 매일 작업에서 먼저 다시 읽어요.</p>
+<h2>쓰는 원칙</h2>
+<ul><li>확인한 것만 써요. 확인 못 한 건 "확인 못 함"이라고 써요.</li>
+<li><b>직접 써 봄</b> 표시는 실제로 설치해서 돌려 본 도구에만 붙여요. 써 보지 않은 도구에 후기를 쓰지 않아요.</li>
+<li>설치 수·가격 같은 숫자는 출처와 날짜를 같이 적어요.</li>
+<li>홍보비·제휴 링크는 받지 않아요.</li></ul>
+<p>틀린 내용을 발견하면 <a href="{YT}" rel="noopener">유튜브 주성AI</a> 댓글로 알려 주세요. 확인해서 바로 고칠게요.</p>
+</article>
 ''' + FOOT
 
 # ---------- news ----------
@@ -393,6 +461,9 @@ if __name__ == '__main__':
     write(os.path.join(OUT, 'guides', 'index.html'), guides_index())
     write(os.path.join(OUT, 'guides', 'basics', 'index.html'), basics())
     write(os.path.join(OUT, 'guides', 'check', 'index.html'), check())
-    urls += [(f'{BASE}/guides/basics/', GUIDES[0]['date']), (f'{BASE}/guides/check/', GUIDES[1]['date'])]
+    write(os.path.join(OUT, 'guides', 'how', 'index.html'), how())
+    write(os.path.join(OUT, 'all', 'index.html'), all_page())
+    write(os.path.join(OUT, 'all.json'), json.dumps(all_json(), ensure_ascii=False, separators=(',', ':')))
+    urls += [(f'{BASE}/guides/basics/', GUIDES[0]['date']), (f'{BASE}/guides/check/', GUIDES[1]['date']), (f'{BASE}/guides/how/', GUIDES[2]['date']), (f'{BASE}/all/', DIRECTORY['fetched'])]
     update_sitemap(urls)
     print('built', OUT, len(TOOLS), 'tools', len(POSTS), 'posts', len(urls), 'urls')

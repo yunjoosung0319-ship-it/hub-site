@@ -4,6 +4,23 @@
 
 POSTS = [
  dict(
+  slug='2026-12-03-how-many-plugins', date='2026-12-03', kind='news',
+  title='클로드 코드 플러그인, 실제로 몇 개나 있을까? 공식 316개 · 커뮤니티 2,280개',
+  summary='공식 마켓과 커뮤니티 마켓 목록 파일을 직접 세어 봤어요. 많이 깔린 공식 플러그인과, 주성AI가 실제로 깔아 둔 도구도 같이 정리했어요.',
+  tools=['superpowers', 'context7', 'code-simplifier', 'github', 'code-lsp', 'humanizer', 'ui-ux-pro-max', 'tubealfred-youtube', 'telegram', 'session-report'],
+  body='''
+<p>"플러그인이 이것밖에 없어?" 싶을 수 있는데, 실제로는 훨씬 많아요. 12월 3일 기준으로 Anthropic이 운영하는 두 마켓의 목록 파일(<code>marketplace.json</code>)을 직접 세어 봤어요.</p>
+<ul><li><b>공식 마켓</b>(claude-plugins-official): <b>316개</b>. 클로드 코드에 처음부터 등록돼 있어요. Anthropic이 만든 것보다 피그마·깃허브·수파베이스 같은 회사가 올린 게 더 많아요.</li>
+<li><b>커뮤니티 마켓</b>(claude-plugins-community): <b>2,280개</b>. 직접 추가해야 쓸 수 있어요.</li></ul>
+<p>전부 <a href="/ai/all/">전체 목록</a>에서 검색할 수 있게 올려 뒀어요. 매일 다시 받아서 갱신해요. 다만 전체 목록은 마켓 원문을 옮긴 거라 주성AI가 하나하나 확인한 건 아니에요. 확인을 마친 것만 <a href="/ai/tools/">도구 모음</a>에 올라가요.</p>
+<h2>공식 디렉터리에서 가장 많이 깔린 것</h2>
+<p>Claude 공식 디렉터리에 표시된 설치 수 기준이에요. 1위는 frontend-design(약 113만), 2위는 <a href="/ai/tools/superpowers/">Superpowers</a>(약 101만)예요. 그 뒤로 <a href="/ai/tools/code-review/">Code Review</a>, <a href="/ai/tools/context7/">Context7</a>, <a href="/ai/tools/code-simplifier/">Code Simplifier</a>, Playwright, <a href="/ai/tools/github/">GitHub</a> 순이에요. <a href="/ai/tools/code-lsp/">TypeScript LSP</a>도 21만 회로 많이 깔려 있어요. 이번에 이 중 아직 없던 것들을 확인해서 도구 모음에 추가했어요.</p>
+<h2>주성AI가 실제로 깔아 둔 도구</h2>
+<p>Superpowers, Context7, Notion, Telegram, TubeAlfred YouTube 플러그인과 Humanizer, UI UX Pro Max 스킬이에요. 도구 페이지에 <b>주성 사용 중</b> 표시를 붙였어요. 깔아 둔 것과 써 보고 결과를 기록한 건 달라서, 결과를 기록한 도구에만 <b>써 봄</b> 표시를 따로 붙여요.</p>
+<h2>틀린 정보를 막는 방법</h2>
+<p>도구 정보는 자주 바뀌어요. 오늘도 캔바 플러그인에 새 스킬이 추가된 걸 자동 대조에서 잡아서 반영했어요. 매일 공식 정보와 대조하고, 올리기 전에 검사기를 돌리고, 7일마다 사람이 다시 읽어요. 자세한 건 <a href="/ai/guides/how/">이 사이트는 내용을 이렇게 검증해요</a>에 있어요.</p>
+'''),
+ dict(
   slug='2026-12-03-starter-set', date='2026-12-03', kind='news',
   title='클로드 코드 처음 깔았다면, 이 공식 플러그인부터 넣으세요',
   summary='Anthropic 공식 마켓에는 플러그인이 300개 넘게 있어요. 그중 초보·직장인이 처음 넣기 좋은 것만 골랐어요. 전부 무료예요.',

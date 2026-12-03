@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5596703117130875" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GitHub 설치법·주의점 (코드·협업) · 주성AI NEWS</title>
+<meta name="description" content="GitHub: Claude가 깃허브 이슈·PR·저장소를 직접 만들고 검토하게 해 주는 깃허브 공식 MCP 서버. 공식 저장소, 무료·유료, 안전 주의점, 클로드 코드 설치 명령. 2026.12.03 확인.">
+<link rel="canonical" href="https://yoonjoosung.com/ai/tools/github/">
+<link rel="alternate" type="application/rss+xml" title="주성AI NEWS" href="https://yoonjoosung.com/ai/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="주성AI NEWS">
+<meta property="og:title" content="GitHub 설치법·주의점 (코드·협업) · 주성AI NEWS">
+<meta property="og:description" content="GitHub: Claude가 깃허브 이슈·PR·저장소를 직접 만들고 검토하게 해 주는 깃허브 공식 MCP 서버. 공식 저장소, 무료·유료, 안전 주의점, 클로드 코드 설치 명령. 2026.12.03 확인.">
+<meta property="og:image" content="https://yoonjoosung.com/og.png">
+<meta name="theme-color" content="#F5F2EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B2724'/%3E%3Ctext x='32' y='43' font-size='30' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='%23D97757'%3E%EC%A3%BC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/ai/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GitHub", "applicationCategory": "DeveloperApplication", "description": "Claude가 깃허브 이슈·PR·저장소를 직접 만들고 검토하게 해 주는 깃허브 공식 MCP 서버.", "url": "https://github.com/github/github-mcp-server", "dateModified": "2026-12-03", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<div class="w">
+<nav>
+  <a class="logo" href="/ai/"><i>주</i>주성AI <span>NEWS</span></a>
+  <div class="links"><a href="/ai/news/">소식</a><a href="/ai/tools/">도구 모음</a><a href="/ai/all/">전체 목록</a><a href="/ai/guides/">가이드</a></div>
+</nav>
+
+<a class="back" href="/ai/tools/">← 도구 모음</a>
+<header class="dh"><span class="mono mono-try big" aria-hidden="true">G</span><div><div class="kind">코드·협업 · 플러그인 · MCP</div><h1>GitHub</h1></div></header>
+<p class="one">Claude가 깃허브 이슈·PR·저장소를 직접 만들고 검토하게 해 주는 깃허브 공식 MCP 서버.</p>
+<div class="tags"><a class="tg aud-t" href="/ai/tools/?a=builder">웹·앱 만드는 사람</a><a class="tg" href="/ai/tools/?q=깃허브">#깃허브</a><a class="tg" href="/ai/tools/?q=GitHub">#GitHub</a><a class="tg" href="/ai/tools/?q=이슈">#이슈</a><a class="tg" href="/ai/tools/?q=PR">#PR</a><a class="tg" href="/ai/tools/?q=코드 리뷰">#코드 리뷰</a><a class="tg" href="/ai/tools/?q=저장소">#저장소</a><a class="tg" href="/ai/tools/?q=MCP">#MCP</a><a class="tg" href="/ai/tools/?q=공식">#공식</a></div>
+<div class="verdict-box"><span class="vd vd-try">써볼 만함</span><span>목적이 맞으면 권해요</span></div>
+
+<dl class="facts">
+  <div><dt>공식 저장소</dt><dd><a href="https://github.com/github/github-mcp-server" rel="noopener"><code>github/github-mcp-server</code></a></dd></div>
+  <div><dt>만든 곳</dt><dd>GitHub (회사 공식 MCP 서버)</dd></div>
+  <div><dt>비용</dt><dd>무료</dd></div>
+  <div><dt>라이선스</dt><dd>MIT</dd></div>
+  <div><dt>공식 사이트</dt><dd><a href="https://github.com" rel="noopener">github.com</a></dd></div>
+  <div><dt>최신 확인</dt><dd>2026.12.03 · 저장소·문서 확인</dd></div>
+  <div><dt>내용 검토</dt><dd>2026.12.03 사람이 다시 읽음 · <a href="/ai/guides/how/">검증 방식</a></dd></div>
+  <div><dt>설치 수</dt><dd>319,381회 (Claude 공식 디렉터리, 2026.12.03 기준)</dd></div>
+  <div><dt>공식 정보 변경</dt><dd>처음 확인 이후 없음</dd></div>
+</dl>
+
+<div class="card"><h2>무엇을 해 주나요</h2><p>이슈 만들기, PR 관리, 코드 검토, 저장소 검색 같은 깃허브 작업을 말로 시킬 수 있어요.</p><p>공식 마켓의 github 플러그인은 깃허브가 운영하는 원격 MCP 서버(api.githubcopilot.com/mcp)에 개인 액세스 토큰으로 연결해요.</p></div>
+
+<div class="fit">
+  <div class="card"><h2>이런 분께 맞아요</h2><ul class="can"><li>깃허브에 코드를 올리고 이슈·PR로 일하는 사람</li></ul></div>
+  <div class="card"><h2>이런 분은 없어도 돼요</h2><ul class="can no"><li>깃허브를 안 쓰는 사람</li><li>이미 gh 명령어로 충분한 사람</li></ul></div>
+</div>
+
+<div class="card"><h2>설치 전에 알아 둘 점</h2><ul class="safe"><li class="s-ok"><span class="si" aria-hidden="true">✓</span><span>Anthropic 공식 마켓(claude-plugins-official)에 올라 있는 플러그인이에요. Claude Code가 처음 켜질 때 자동으로 등록되는 마켓이라 따로 추가할 필요가 없어요.</span></li><li class="s-warn"><span class="si" aria-hidden="true">!</span><span>토큰 권한만큼 Claude가 저장소를 바꿀 수 있어요. 토큰은 필요한 저장소·권한만 골라서(fine-grained) 만드세요.</span></li></ul>
+<p class="fake">⚠ 이름이 같은 복사본 저장소가 있을 수 있어요. 주소가 <code>github.com/github/</code>로 시작하는지 확인하고 설치하세요.</p></div>
+
+<div class="card"><h2>필요한 것</h2><ul class="can"><li>깃허브 개인 액세스 토큰 (환경 변수 GITHUB_PERSONAL_ACCESS_TOKEN)</li><li>Claude Code</li></ul></div>
+
+<div class="card"><h2>설치 방법</h2><div class="step"><div class="st-h">Claude Code에서 (공식 마켓)</div><div class="code"><pre><code>/plugin install github@claude-plugins-official</code></pre><button class="copy" type="button">복사</button></div><p class="st-n">먼저 GITHUB_PERSONAL_ACCESS_TOKEN 환경 변수에 토큰을 넣어 두세요.</p></div>
+<div class="step"><div class="st-h">설치 후 처음 해 볼 말</div><div class="code"><pre><code>이 저장소에 열린 이슈 정리해서 급한 순서로 알려 줘</code></pre><button class="copy" type="button">복사</button></div></div>
+<p class="src">명령어는 2026.12.03 공식 README 기준이에요. 바뀌었을 수 있으니 <a href="https://github.com/github/github-mcp-server#readme" rel="noopener">공식 README</a>도 함께 보세요.</p></div>
+<div class="card"><h2>변경 기록</h2><p>처음 확인한 뒤로 공식 README나 마켓 등록 정보에 바뀐 내용이 없어요.</p><p class="src">매일 공식 README와 공식 마켓 등록 정보를 자동으로 비교해요. 바뀐 게 있으면 내용을 다시 확인해서 이 페이지를 고치고 날짜를 남겨요.</p></div>
+<section><div class="sec-h"><h2>이 도구가 나온 글</h2></div><ul class="plist"><li><a class="pc" href="/ai/news/2026-12-03-how-many-plugins/"><span class="pc-k">새 소식 · <time datetime="2026-12-03">2026.12.03</time></span><b>클로드 코드 플러그인, 실제로 몇 개나 있을까? 공식 316개 · 커뮤니티 2,280개</b><span>공식 마켓과 커뮤니티 마켓 목록 파일을 직접 세어 봤어요. 많이 깔린 공식 플러그인과, 주성AI가 실제로 깔아 둔 도구도 같이 정리했어요.</span></a></li></ul></section>
+<section>
+  <div class="sec-h"><h2>비슷한 사람들이 쓰는 도구</h2><a class="more" href="/ai/tools/?a=builder">더 보기 →</a></div>
+  <ul class="tlist"><li data-v="rec" data-a="design builder" data-k="impeccable 디자인 스킬 · 플러그인 ai가 만든 티 나는 화면을 찾아내고 다듬어 주는 디자인 도구. 디자인 다듬기 ai 티 ui 점검 접근성 웹디자인 랜딩페이지 폴리시"><a class="tc" href="/ai/tools/impeccable/">
+  <span class="mono mono-rec" aria-hidden="true">I</span>
+  <span class="tc-b"><span class="tc-top"><b>Impeccable</b><span class="vd vd-rec">추천</span><span class="vd vd-used">써 봄</span></span>
+  <span class="tc-one">AI가 만든 티 나는 화면을 찾아내고 다듬어 주는 디자인 도구.</span>
+  <span class="tc-meta">디자인 · 스킬 · 플러그인 · 무료 · 2026.12.03 확인</span></span>
+</a></li><li data-v="rec" data-a="starter builder" data-k="claude code setup 시작·세팅 플러그인 내 프로젝트를 읽고 어떤 스킬·mcp·훅을 넣으면 좋을지 골라 주는 추천 도구. 처음 세팅 추천 자동화 훅 mcp 추천 초보 공식"><a class="tc" href="/ai/tools/claude-code-setup/">
+  <span class="mono mono-rec" aria-hidden="true">C</span>
+  <span class="tc-b"><span class="tc-top"><b>Claude Code Setup</b><span class="vd vd-rec">추천</span></span>
+  <span class="tc-one">내 프로젝트를 읽고 어떤 스킬·MCP·훅을 넣으면 좋을지 골라 주는 추천 도구.</span>
+  <span class="tc-meta">시작·세팅 · 플러그인 · 무료 · 설치 20만 · 2026.12.03 확인</span></span>
+</a></li><li data-v="rec" data-a="starter builder" data-k="skill creator 시작·세팅 플러그인 자주 하는 일을 나만의 스킬로 만들고, 잘 동작하는지 시험까지 해 주는 도구. 스킬 만들기 나만의 스킬 자동화 반복 작업 공식"><a class="tc" href="/ai/tools/skill-creator/">
+  <span class="mono mono-rec" aria-hidden="true">S</span>
+  <span class="tc-b"><span class="tc-top"><b>Skill Creator</b><span class="vd vd-rec">추천</span></span>
+  <span class="tc-one">자주 하는 일을 나만의 스킬로 만들고, 잘 동작하는지 시험까지 해 주는 도구.</span>
+  <span class="tc-meta">시작·세팅 · 플러그인 · 무료 · 2026.12.03 확인</span></span>
+</a></li><li data-v="rec" data-a="design builder starter" data-k="frontend design 디자인 스킬 · 플러그인 뻔한 ai 디자인 대신, 방향이 분명한 웹 화면을 만들게 해 주는 anthropic 공식 디자인 스킬. 웹디자인 랜딩페이지 ui 화면 디자인 품질 ai 티 공식"><a class="tc" href="/ai/tools/frontend-design/">
+  <span class="mono mono-rec" aria-hidden="true">F</span>
+  <span class="tc-b"><span class="tc-top"><b>Frontend Design</b><span class="vd vd-rec">추천</span></span>
+  <span class="tc-one">뻔한 AI 디자인 대신, 방향이 분명한 웹 화면을 만들게 해 주는 Anthropic 공식 디자인 스킬.</span>
+  <span class="tc-meta">디자인 · 스킬 · 플러그인 · 무료 · 설치 113만 · 2026.12.03 확인</span></span>
+</a></li></ul>
+</section>
+<footer>
+  <span>© 2026 윤주성 · <a href="https://www.youtube.com/@joosungai" rel="noopener">유튜브 주성AI</a> · <a href="/">yoonjoosung.com</a></span>
+  <span><a href="/ai/feed.xml">RSS</a> · <a href="/privacy/">개인정보처리방침</a></span>
+</footer>
+<p class="disc">자료 조사와 정리는 AI(Claude)와 함께 하고, 판정 기준과 최종 확인은 주성AI가 정해요. 홍보비·제휴 링크는 받지 않아요.</p>
+</div>
+<script src="/ai/app.js" defer></script>
+</body>
+</html>

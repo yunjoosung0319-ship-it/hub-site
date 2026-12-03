@@ -90,7 +90,7 @@
   "verified": "2026-12-03"
  },
  "canva": {
-  "readme": "c53185eba102443b",
+  "readme": "56e50cebe859c2b4",
   "entry": "f8cc0ba4528dc6e8",
   "listed": true,
   "verified": "2026-12-03"
@@ -213,6 +213,78 @@
   "readme": "0224a68c17c22edb",
   "entry": null,
   "listed": null,
+  "verified": "2026-12-03"
+ },
+ "humanizer": {
+  "readme": "21b8a7319c3b3180",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "ui-ux-pro-max": {
+  "readme": "e5f5ce91c780ef30",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "tubealfred-youtube": {
+  "readme": "d1e410a513e05680",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "telegram": {
+  "readme": "dc0acf9f6d784e71",
+  "entry": "2d1eaf568a6d7c67",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "github": {
+  "readme": "3e7c66e0cb749806",
+  "entry": "7a95f0ef945a4369",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "code-simplifier": {
+  "readme": "2a51e8d210580d9f",
+  "entry": "9302604fc5478ead",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "pr-review-toolkit": {
+  "readme": "364cb1d46aa64a01",
+  "entry": "a9225bea67545c6c",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "code-lsp": {
+  "readme": "adeb3592417e4b8f",
+  "entry": "3050218ff0a48db9",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "playground": {
+  "readme": "37b39ef813524c62",
+  "entry": "8c0c8efc01570f25",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "hookify": {
+  "readme": "976542a7e018465e",
+  "entry": "b7c6d2d6cc489a7d",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "plugin-dev": {
+  "readme": "3b2c268c85f34e7b",
+  "entry": "9b0698fddeb205dd",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "session-report": {
+  "readme": "ef0fbc4259a41b7f",
+  "entry": "02f1a91660812606",
+  "listed": true,
   "verified": "2026-12-03"
  }
 }

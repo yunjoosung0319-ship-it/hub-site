@@ -144,6 +144,10 @@ from tools_more import MORE, EXTRA
 for _t in TOOLS:
     _t.update(EXTRA.get(_t['slug'], {}))
 TOOLS.extend(MORE)
+from tools_installed import INSTALLED, MINE
+TOOLS.extend(INSTALLED)
+for _t in TOOLS:
+    if _t['slug'] in MINE: _t['mine'] = True
 
 # check_updates.py --save 가 기록한 '자동 확인일'이 더 최근이면 그 날짜를 최신 확인일로 씀
 import os as _os, json as _json
@@ -154,3 +158,23 @@ if _os.path.exists(_up):
         _v = (_st.get(_t['slug']) or {}).get('verified')
         if _v and _v > _t['checked']:
             _t['checked'] = _v
+
+# 공식 디렉터리 설치 수 (fetch_directory.py가 모은 directory.json)
+import re as _re
+def plugin_name(t):
+    for _, cmd, _n in t['install']:
+        m = _re.search(r'install (\S+)@claude-plugins-official', cmd)
+        if m: return m.group(1)
+    return None
+_dir = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'directory.json')
+DIRECTORY = _json.load(open(_dir)) if _os.path.exists(_dir) else {'official': [], 'community': [], 'fetched': ''}
+_inst = {e['name']: e.get('installs') for e in DIRECTORY['official']}
+for _t in TOOLS:
+    _n = plugin_name(_t) or _t['slug']
+    if _inst.get(_n): _t['installs'] = (_inst[_n], DIRECTORY['fetched'])
+
+# 사람이 다시 읽고 확인한 날 (review.py가 기록)
+_rv = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'review_log.json')
+REVIEW = _json.load(open(_rv)) if _os.path.exists(_rv) else {}
+for _t in TOOLS:
+    _t['reviewed'] = (REVIEW.get(_t['slug']) or {}).get('date') or _t['checked']
