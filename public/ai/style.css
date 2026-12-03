@@ -167,3 +167,10 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 .tg.aud-t{background:var(--ink);color:var(--bg)}
 .qinfo{font-size:.88rem;margin:0 0 10px;color:var(--muted)}
 .qinfo a{color:var(--accent-ink)}
+.card.used{border-color:var(--sage);background:var(--sage-soft)}
+.card.used h2::before{content:"✓ ";color:var(--sage)}
+.chg{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:8px}
+.chg li{display:flex;gap:12px;font-size:.92rem;word-break:keep-all}
+.chg time{flex:none;color:var(--muted);font-size:.82rem;font-weight:600;padding-top:2px}
+.chg a{text-decoration:none}
+.vd-used{background:var(--ink);color:var(--bg)}

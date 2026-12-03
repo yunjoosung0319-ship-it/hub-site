@@ -82,7 +82,7 @@ def tcard(t):
     kw = ' '.join([t['name'], t['cat'], t['kind'], t['one']] + t['tags']).lower()
     return f'''<li data-v="{t['verdict']}" data-a="{' '.join(t['aud'])}" data-k="{e(kw)}"><a class="tc" href="{BASE}/tools/{t['slug']}/">
   {mono(t)}
-  <span class="tc-b"><span class="tc-top"><b>{e(t['name'])}</b>{badge(t['verdict'])}</span>
+  <span class="tc-b"><span class="tc-top"><b>{e(t['name'])}</b>{badge(t['verdict'])}{'<span class="vd vd-used">써 봄</span>' if t.get('used') else ''}</span>
   <span class="tc-one">{e(t['one'])}</span>
   <span class="tc-meta">{e(t['cat'])} · {e(t['kind'])} · {e(t['cost'].split(' (')[0])} · {dk(t['checked'])} 확인</span></span>
 </a></li>'''
@@ -141,6 +141,7 @@ def home():
   <ul class="plist">{''.join(pcard(p) for p in POSTS[:5])}</ul>
 </section>
 
+{recent_changes()}
 {aud_sections()}
 
 <section aria-labelledby="h-guides">
@@ -170,6 +171,21 @@ def tagcloud(limit=24):
     from collections import Counter
     c = Counter(tag for t in TOOLS for tag in t['tags'])
     return ''.join(f'<a class="tg" href="{BASE}/tools/?q={e(tag)}">#{e(tag)}</a>' for tag, _ in c.most_common(limit))
+
+def used_card(t):
+    if not t.get('used_note'): return ''
+    return '<div class="card used"><h2>직접 써 봤어요</h2>' + ''.join(f'<p>{e(x)}</p>' for x in t['used_note']) + '</div>'
+
+def changes_card(t):
+    ch = t.get('changes') or []
+    rows = ''.join(f'<li><time>{dk(d)}</time><span>{e(x)}</span></li>' for d, x in ch)
+    body = f'<ul class="chg">{rows}</ul>' if ch else '<p>처음 확인한 뒤로 공식 README나 마켓 등록 정보에 바뀐 내용이 없어요.</p>'
+    return f'''<div class="card"><h2>변경 기록</h2>{body}<p class="src">매일 공식 README와 공식 마켓 등록 정보를 자동으로 비교해요. 바뀐 게 있으면 내용을 다시 확인해서 이 페이지를 고치고 날짜를 남겨요.</p></div>'''
+
+def recent_changes():
+    ch = sorted([(c[0], c[1], t) for t in TOOLS for c in (t.get('changes') or [])], key=lambda x: x[0], reverse=True)[:5]
+    if not ch: return ''
+    return '<section><div class="sec-h"><h2>최근 바뀐 도구</h2></div><ul class="chg card">' + ''.join(f'<li><time>{dk(d)}</time><span><a href="{BASE}/tools/{t["slug"]}/"><b>{e(t["name"])}</b></a> {e(x)}</span></li>' for d, x, t in ch) + '</ul></section>'
 
 # ---------- tools collection ----------
 def tools_index():
@@ -224,9 +240,10 @@ def tool_page(t):
   <div><dt>라이선스</dt><dd>{e(t['license'])}</dd></div>
   <div><dt>공식 사이트</dt><dd>{site_link}</dd></div>
   <div><dt>최신 확인</dt><dd>{dk(t['checked'])} · {status(t)}</dd></div>
+  <div><dt>공식 정보 변경</dt><dd>{dk(t['changes'][0][0]) + ' 반영' if t.get('changes') else '처음 확인 이후 없음'}</dd></div>
 </dl>
 
-<div class="card"><h2>무엇을 해 주나요</h2>{''.join(f'<p>{e(p)}</p>' for p in t['what'])}</div>
+{used_card(t)}<div class="card"><h2>무엇을 해 주나요</h2>{''.join(f'<p>{e(p)}</p>' for p in t['what'])}</div>
 
 <div class="fit">
   <div class="card"><h2>이런 분께 맞아요</h2><ul class="can">{''.join(f'<li>{e(x)}</li>' for x in t['for_whom'])}</ul></div>
@@ -241,6 +258,7 @@ def tool_page(t):
 <div class="card"><h2>설치 방법</h2>{inst}
 <div class="step"><div class="st-h">설치 후 처음 해 볼 말</div><div class="code"><pre><code>{e(t['first_try'])}</code></pre><button class="copy" type="button">복사</button></div></div>
 <p class="src">명령어는 {dk(t['checked'])} 공식 README 기준이에요. 바뀌었을 수 있으니 <a href="{url}#readme" rel="noopener">공식 README</a>도 함께 보세요.</p></div>
+{changes_card(t)}
 {rel}
 <section>
   <div class="sec-h"><h2>비슷한 사람들이 쓰는 도구</h2><a class="more" href="{BASE}/tools/?a={t['aud'][0]}">더 보기 →</a></div>

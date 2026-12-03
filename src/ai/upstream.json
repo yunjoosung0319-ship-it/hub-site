@@ -1,0 +1,218 @@
+{
+ "impeccable": {
+  "readme": "ad003323013d71cc",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "last30days": {
+  "readme": "c169817a7a9a4bbc",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "hyperframes": {
+  "readme": "d48480eb2a2aa81d",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "claudex-loop": {
+  "readme": "53b4118f5a0cad86",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "playwright-mcp": {
+  "readme": "c0acf2ef9970b7f2",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "document-skills": {
+  "readme": "1fca448ca17ccf90",
+  "entry": "57e095d862c9dc28",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "claude-code-setup": {
+  "readme": "03338a6d1b353490",
+  "entry": "a949f85cc01f5153",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "skill-creator": {
+  "readme": "6692d88192f72ac3",
+  "entry": "65e03eda4fc0118d",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "claude-md-management": {
+  "readme": "8abcb9ae663f21f0",
+  "entry": "bea864472e2b415f",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "learning-output-style": {
+  "readme": "3148b3552ce12e2e",
+  "entry": "7ee9ec84cc2cf22e",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "productivity": {
+  "readme": "9f15b6eb63ec6e3f",
+  "entry": "286e3ed100ba07a7",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "notion": {
+  "readme": "ccb0a19a2516127f",
+  "entry": "4caa77a80b99f4c7",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "marketing": {
+  "readme": "fbb0f36f1c1c1d58",
+  "entry": "cb974d8614d96425",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "frontend-design": {
+  "readme": "5351137ecb2c5adf",
+  "entry": "48d730e3e0a5204a",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "figma": {
+  "readme": "0eedb3e68cdf8151",
+  "entry": "5dc3a76d1a2c57e4",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "canva": {
+  "readme": "c53185eba102443b",
+  "entry": "f8cc0ba4528dc6e8",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "kwp-design": {
+  "readme": "77d23b951d0b8260",
+  "entry": "85ad084a414fe814",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "adobe-for-creativity": {
+  "readme": "4698c0937d3ab742",
+  "entry": "eb7a3406f12f71c3",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "remotion": {
+  "readme": "a3bc3d18bccdcc2a",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "runway-api": {
+  "readme": "efdaabc2595f8aa2",
+  "entry": "4313a6eb37f01308",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "unity": {
+  "readme": "03f5452bb491493b",
+  "entry": "39504c512f269072",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "unreal-engine": {
+  "readme": "483693ad0e14d027",
+  "entry": "799480115ffb068c",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "godot-mcp": {
+  "readme": "0a1462ae17b5a11c",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "blender-mcp": {
+  "readme": "bdcb96a35afd66b1",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "superpowers": {
+  "readme": "79f29f50c735862d",
+  "entry": "773b4225c4bab58c",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "context7": {
+  "readme": "a23306f5d9a04eb8",
+  "entry": "7385cafbc43c55d8",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "security-guidance": {
+  "readme": "3976a0d6e7df43a6",
+  "entry": "61ba6f2bf1f0045f",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "code-review": {
+  "readme": "8ba1b98f4537d703",
+  "entry": "f3be08d7ab8bf0f7",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "feature-dev": {
+  "readme": "6c304db2b1052f14",
+  "entry": "bbd6d886cd6405b1",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "commit-commands": {
+  "readme": "6d8becf41d1b85ad",
+  "entry": "7c1f7bbb5ac22628",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "ralph-loop": {
+  "readme": "ac7160078edef11c",
+  "entry": "ff5c4383ebd76cf0",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "playwright-cli": {
+  "readme": "e9683a3618ce4be8",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ },
+ "chrome-devtools-mcp": {
+  "readme": "58254ecb025ed2c8",
+  "entry": "002d85c403ff4c76",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "supabase": {
+  "readme": "4bf52d05b6f56502",
+  "entry": "7f4260511a6b3766",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "vercel": {
+  "readme": "31a5a4887e89ca26",
+  "entry": "ea13fe4496930aba",
+  "listed": true,
+  "verified": "2026-12-03"
+ },
+ "cloudflare": {
+  "readme": "0224a68c17c22edb",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-03"
+ }
+}

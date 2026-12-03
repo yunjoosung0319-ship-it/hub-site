@@ -144,3 +144,13 @@ from tools_more import MORE, EXTRA
 for _t in TOOLS:
     _t.update(EXTRA.get(_t['slug'], {}))
 TOOLS.extend(MORE)
+
+# check_updates.py --save 가 기록한 '자동 확인일'이 더 최근이면 그 날짜를 최신 확인일로 씀
+import os as _os, json as _json
+_up = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'upstream.json')
+if _os.path.exists(_up):
+    _st = _json.load(open(_up))
+    for _t in TOOLS:
+        _v = (_st.get(_t['slug']) or {}).get('verified')
+        if _v and _v > _t['checked']:
+            _t['checked'] = _v

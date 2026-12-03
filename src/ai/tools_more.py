@@ -437,9 +437,18 @@ MORE = [
 
 # 기존 5개 도구에 붙일 대상·태그
 EXTRA = {
- 'impeccable': dict(aud=['design', 'builder'], tags=['디자인 다듬기', 'AI 티', 'UI 점검', '접근성', '웹디자인', '랜딩페이지', '폴리시']),
- 'last30days': dict(aud=['research', 'video'], tags=['트렌드', '커뮤니티 반응', '레딧', '해커뉴스', '리서치', '콘텐츠 기획', '뉴스']),
- 'hyperframes': dict(aud=['video'], tags=['영상 만들기', '모션그래픽', '쇼츠', '인트로', 'HTML 영상', 'HeyGen', 'MP4']),
+ 'impeccable': dict(used=True, used_note=['2026-12-03 주성AI 작업 공간(클라우드)에 설치해서 우리 사이트 3곳에 탐지기(detect)를 돌려 봤어요. 허브 사이트 27건, 인테리어 사이트 51건, 음악 사이트 1건이 나왔어요.',
+   '가장 많이 걸린 건 글자 대비 부족과 "크림색 배경" 같은 AI 티 패턴이었어요. 우리 사이트도 크림색 배경이라 실제로 걸렸어요.',
+   '설치는 claude plugin marketplace add pbakaus/impeccable 다음 claude plugin install impeccable@impeccable 로 30초 안에 됐어요. 통계는 DO_NOT_TRACK=1 로 끄고 썼어요.'],
+   aud=['design', 'builder'], tags=['디자인 다듬기', 'AI 티', 'UI 점검', '접근성', '웹디자인', '랜딩페이지', '폴리시']),
+ 'last30days': dict(used=True, used_note=['2026-12-03 클라우드 작업 공간에서 키 없이, 로그인 쿠키 없이(--no-browser-cookies) 돌려 봤어요.',
+   '해커뉴스는 바로 결과가 나왔어요(6건). 레딧은 레딧 쪽이 클라우드 서버 IP를 403으로 막아서 안 됐어요. 집 컴퓨터에서는 다를 수 있어요.',
+   '키 없이 쓰면 사실상 해커뉴스·폴리마켓·깃허브 위주예요. 레딧·X·유튜브까지 보려면 키나 로그인이 필요해요.'],
+   aud=['research', 'video'], tags=['트렌드', '커뮤니티 반응', '레딧', '해커뉴스', '리서치', '콘텐츠 기획', '뉴스']),
+ 'hyperframes': dict(used=True, used_note=['2026-12-03 주성AI 작업 공간(클라우드)에서 무료 로컬 렌더만으로 세로 1080×1920, 4초짜리 테스트 영상을 만들어 봤어요. 렌더는 약 10초 걸렸고 한글 글꼴도 깨지지 않았어요.',
+   '쓴 명령: npx hyperframes@latest init 이름 --non-interactive --resolution portrait → index.html 수정 → npx hyperframes@latest render -o out.mp4',
+   'HeyGen 클라우드 렌더, AI 생성(/media-use), 유료 Studio는 쓰지 않았어요. 통계는 HYPERFRAMES_NO_TELEMETRY=1 로 껐어요.'],
+   aud=['video'], tags=['영상 만들기', '모션그래픽', '쇼츠', '인트로', 'HTML 영상', 'HeyGen', 'MP4']),
  'claudex-loop': dict(aud=['builder'], tags=['교차 검토', 'Codex', 'OpenAI', '계획 검토', '코드 리뷰']),
  'playwright-mcp': dict(aud=['builder'], tags=['브라우저', '웹 테스트', '자동화', 'Playwright', '마이크로소프트', 'MCP']),
 }
