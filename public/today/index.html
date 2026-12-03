@@ -567,7 +567,9 @@ async function loadNews(){
     if (!r.ok) throw 0;
     const j = await r.json();
     if (!j.items || !j.items.length) throw 0;
-    list.innerHTML = j.items.slice(0,8).map(it => `<li><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a><small>${esc(it.source||"")}</small></li>`).join("");
+    const items = j.items.filter(it => it.title && !/^\s*\[(알림|공지|광고)\]|저작권 고지/.test(it.title));
+    if (!items.length) throw 0;
+    list.innerHTML = items.slice(0,8).map(it => `<li><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a><small>${esc(it.source||"")}</small></li>`).join("");
     if (j.updated) { const t = new Date(j.updated); $("#nw-time").textContent = `${t.getHours()}:${String(t.getMinutes()).padStart(2,"0")} 기준`; }
   } catch(e){
     list.innerHTML = `<li><a href="https://news.google.com/home?hl=ko&gl=KR&ceid=KR:ko" target="_blank" rel="noopener">구글 뉴스 주요 뉴스 보기</a><small>지금은 뉴스 목록을 불러오지 못했어요</small></li><li><a href="https://news.naver.com/main/ranking/popularDay.naver" target="_blank" rel="noopener">네이버 뉴스 많이 본 뉴스</a><small>네이버 뉴스</small></li>`;
