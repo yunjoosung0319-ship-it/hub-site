@@ -421,6 +421,7 @@ MORE = [
   needs=['Vercel 계정', 'Claude Code'],
   safety=[OFF_OK,
           ('warn', '사용 기록(텔레메트리)이 기본으로 켜져 있어요. 끄려면 환경 변수 VERCEL_PLUGIN_TELEMETRY=off.')],
+  changes=[('2026-12-04', 'Vercel CI 스킬(vercel-ci) 추가로 스킬 40개 → 41개. 설치 명령·비용·주의점은 그대로.')],
   install=off_install('vercel'),
   first_try='이 프로젝트 vercel에 배포하고 빌드 로그 확인해 줘', checked=D, used=False),
 
