@@ -190,5 +190,9 @@
  "vercel": {
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+ },
+ "watch": {
+  "date": "2026-12-04",
+  "note": "README 전체·hooks·scripts 확인, 로컬 파일로 실행"
  }
 }
