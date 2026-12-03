@@ -4,7 +4,9 @@
 import os, sys, html, json, shutil, re
 from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from tools import TOOLS, VERDICTS
+from tools import TOOLS, VERDICTS, AUDIENCES
+AUD = {k: (l, d) for k, l, d in AUDIENCES}
+VORD = {'rec': 0, 'try': 1, 'cond': 2, 'skip': 3}
 from posts import POSTS
 
 PUB = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'public')
@@ -77,7 +79,8 @@ def status(t):
     return '직접 써 봄' if t['used'] else '저장소·문서 확인'
 
 def tcard(t):
-    return f'''<li data-v="{t['verdict']}" data-c="{e(t['cat'])}"><a class="tc" href="{BASE}/tools/{t['slug']}/">
+    kw = ' '.join([t['name'], t['cat'], t['kind'], t['one']] + t['tags']).lower()
+    return f'''<li data-v="{t['verdict']}" data-a="{' '.join(t['aud'])}" data-k="{e(kw)}"><a class="tc" href="{BASE}/tools/{t['slug']}/">
   {mono(t)}
   <span class="tc-b"><span class="tc-top"><b>{e(t['name'])}</b>{badge(t['verdict'])}</span>
   <span class="tc-one">{e(t['one'])}</span>
@@ -104,7 +107,7 @@ def search_index():
     items = []
     for t in TOOLS:
         items.append(dict(t='도구', n=t['name'], u=f'{BASE}/tools/{t["slug"]}/', d=t['one'],
-                          k=' '.join([t['name'], t['cat'], t['kind'], t['cost'], VERDICTS[t['verdict']][0], t['one'], t['repo']] + t['what'] + t['for_whom'])))
+                          k=' '.join([t['name'], t['cat'], t['kind'], t['cost'], VERDICTS[t['verdict']][0], t['one'], t['repo']] + t['tags'] + [AUD[a][0] for a in t['aud']] + t['what'] + t['for_whom'])))
     for p in POSTS:
         items.append(dict(t='소식', n=p['title'], u=f'{BASE}/news/{p["slug"]}/', d=p['summary'],
                           k=p['title'] + ' ' + p['summary'] + ' ' + re.sub('<[^>]+>', ' ', p['body'])))
@@ -113,7 +116,7 @@ def search_index():
     return items
 
 def chips(scope_counts, attr):
-    out = f'<button class="chip on" data-f="all" data-a="{attr}">전체 {sum(n for _, n in scope_counts.values())}</button>'
+    out = f'<button class="chip on" data-f="all" data-a="{attr}">전체 {len(TOOLS)}</button>'
     for k, (label, n) in scope_counts.items():
         if n: out += f'<button class="chip" data-f="{e(k)}" data-a="{attr}">{e(label)} {n}</button>'
     return out
@@ -122,7 +125,6 @@ def chips(scope_counts, attr):
 def home():
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": f'{SITE}{BASE}/',
           "description": '클로드 코드와 AI 도구 소식, 설치 전에 확인한 스킬·플러그인 모음.'}
-    rec = [t for t in TOOLS if t['verdict'] in ('rec', 'try')]
     return head(f'{NAME} · 클로드 코드 스킬·플러그인 소식과 확인 노트',
                 '클로드 코드(Claude Code) 스킬·플러그인·MCP를 설치 전에 확인하고 한국어로 정리해요. 공식 출처, 무료·유료, 주의점, 설치 명령, 최신 확인일까지.',
                 f'{BASE}/', f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n') + f'''
@@ -131,6 +133,7 @@ def home():
   <h1>클로드 코드 도구,<br><em>깔기 전에</em> 확인하세요</h1>
   <p class="lead">"댓글 남기면 설치법 보내드려요"는 이제 그만. 새로 나온 스킬·플러그인을 공식 저장소부터 확인하고, 무료·유료와 조심할 점, 설치 명령을 한국어로 정리해요.</p>
   {search_box()}
+  <nav class="audnav" aria-label="대상별 바로가기">{''.join(f'<a href="#a-{k}">{e(l)}</a>' for k, l, _ in AUDIENCES)}</nav>
 </header>
 
 <section aria-labelledby="h-news">
@@ -138,10 +141,7 @@ def home():
   <ul class="plist">{''.join(pcard(p) for p in POSTS[:5])}</ul>
 </section>
 
-<section aria-labelledby="h-tools">
-  <div class="sec-h"><h2 id="h-tools">써볼 만한 도구</h2><a class="more" href="{BASE}/tools/">도구 모음 {len(TOOLS)}개 →</a></div>
-  <ul class="tlist">{''.join(tcard(t) for t in rec)}</ul>
-</section>
+{aud_sections()}
 
 <section aria-labelledby="h-guides">
   <div class="sec-h"><h2 id="h-guides">처음이라면</h2><a class="more" href="{BASE}/guides/">가이드 →</a></div>
@@ -155,26 +155,43 @@ def home():
 </section>
 ''' + FOOT
 
+def aud_sections():
+    out = ''
+    for k, label, desc in AUDIENCES:
+        ts = sorted([t for t in TOOLS if k in t['aud']], key=lambda t: (VORD[t['verdict']], t['aud'].index(k)))
+        n = len(ts)
+        out += f'''<section id="a-{k}" class="aud" aria-labelledby="h-{k}">
+  <div class="sec-h"><div><h2 id="h-{k}">{e(label)}</h2><p class="aud-d">{e(desc)}</p></div><a class="more" href="{BASE}/tools/?a={k}">{n}개 모두 보기 →</a></div>
+  <ul class="tlist">{''.join(tcard(t) for t in ts[:4])}</ul>
+</section>'''
+    return out
+
+def tagcloud(limit=24):
+    from collections import Counter
+    c = Counter(tag for t in TOOLS for tag in t['tags'])
+    return ''.join(f'<a class="tg" href="{BASE}/tools/?q={e(tag)}">#{e(tag)}</a>' for tag, _ in c.most_common(limit))
+
 # ---------- tools collection ----------
 def tools_index():
     vc = {k: (VERDICTS[k][0], sum(1 for t in TOOLS if t['verdict'] == k)) for k in VERDICTS}
-    cats = {}
-    for t in TOOLS: cats[t['cat']] = (t['cat'], cats.get(t['cat'], (0, 0))[1] + 1)
+    ac = {k: (l, sum(1 for t in TOOLS if k in t['aud'])) for k, l, _ in AUDIENCES}
     ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f'{NAME} 도구 모음',
           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{SITE}{BASE}/tools/{t["slug"]}/', "name": t['name']} for i, t in enumerate(TOOLS)]}
     return head(f'클로드 코드 스킬·플러그인 모음 · {NAME}',
-                '클로드 코드(Claude Code) 스킬·플러그인·MCP 서버를 판정(추천·써볼 만함·조건부)과 분야별로 모았어요. 도구마다 공식 저장소, 비용, 주의점, 설치 명령, 최신 확인일.',
+                '클로드 코드(Claude Code) 스킬·플러그인·MCP 서버를 초보·직장인, 디자이너, 영상, 게임, 웹·앱 개발 등 대상별로 모았어요. 도구마다 공식 저장소, 비용, 주의점, 설치 명령, 최신 확인일.',
                 f'{BASE}/tools/', f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n') + f'''
 <header class="hero">
   <span class="eyebrow">도구 {len(TOOLS)}개 · 최신 확인 {dk(max(t['checked'] for t in TOOLS))}</span>
   <h1>클로드 코드 <em>도구 모음</em></h1>
-  <p class="lead">설치 전에 확인한 스킬·플러그인·MCP만 올려요. 판정이나 분야로 거르거나, 하고 싶은 일로 검색해 보세요.</p>
+  <p class="lead">설치 전에 확인한 스킬·플러그인·MCP만 올려요. 누구에게 맞는지, 판정, 태그로 거르거나 하고 싶은 일로 검색해 보세요.</p>
   {search_box('하고 싶은 일로 검색 (예: 영상, 리서치)')}
 </header>
 <section>
   <div class="filters"><div class="chips" role="group" aria-label="판정">{chips(vc, 'v')}</div>
-  <div class="chips" role="group" aria-label="분야">{chips(cats, 'c')}</div></div>
-  <ul class="tlist" id="tlist">{''.join(tcard(t) for t in TOOLS)}</ul>
+  <div class="chips" role="group" aria-label="대상">{chips(ac, 'a')}</div></div>
+  <div class="tags-cloud" aria-label="많이 쓰는 태그">{tagcloud()}</div>
+  <p class="qinfo" id="qinfo" hidden></p>
+  <ul class="tlist" id="tlist">{''.join(tcard(t) for t in sorted(TOOLS, key=lambda t: VORD[t['verdict']]))}</ul>
   <p class="empty" id="tempty" hidden>조건에 맞는 도구가 없어요.</p>
 </section>
 <div class="card"><h2>찾는 도구가 없나요?</h2><p>매일 새 도구를 확인해서 추가하고 있어요. 확인 순서는 <a href="{BASE}/guides/check/">깔기 전 5분 확인법</a>에 있어요.</p></div>
@@ -187,7 +204,7 @@ def tool_page(t):
     inst = ''.join(f'''<div class="step"><div class="st-h">{e(lbl)}</div><div class="code"><pre><code>{e(cmd)}</code></pre><button class="copy" type="button">복사</button></div>{f'<p class="st-n">{e(note)}</p>' if note else ''}</div>''' for lbl, cmd, note in t['install'])
     related = [p for p in POSTS if t['slug'] in p.get('tools', [])]
     rel = f'<section><div class="sec-h"><h2>이 도구가 나온 글</h2></div><ul class="plist">{"".join(pcard(p) for p in related)}</ul></section>' if related else ''
-    others = ''.join(tcard(o) for o in TOOLS if o is not t)
+    others = ''.join(tcard(o) for o in sorted([o for o in TOOLS if o is not t and set(o['aud']) & set(t['aud'])], key=lambda o: (-len(set(o['aud']) & set(t['aud'])), VORD[o['verdict']]))[:4])
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": t['name'], "applicationCategory": "DeveloperApplication",
           "description": t['one'], "url": url, "dateModified": t['checked'], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
     site_link = f'<a href="{t["site"]}" rel="noopener">{e(t["site"].replace("https://", ""))}</a>' if t['site'] else '없음 (저장소가 공식)'
@@ -197,6 +214,7 @@ def tool_page(t):
 <a class="back" href="{BASE}/tools/">← 도구 모음</a>
 <header class="dh">{mono(t, True)}<div><div class="kind">{e(t['cat'])} · {e(t['kind'])}</div><h1>{e(t['name'])}</h1></div></header>
 <p class="one">{e(t['one'])}</p>
+<div class="tags">{''.join(f'<a class="tg aud-t" href="{BASE}/tools/?a={a}">{e(AUD[a][0])}</a>' for a in t['aud'])}{''.join(f'<a class="tg" href="{BASE}/tools/?q={e(x)}">#{e(x)}</a>' for x in t['tags'])}</div>
 <div class="verdict-box">{badge(t['verdict'])}<span>{e(VERDICTS[t['verdict']][1])}</span></div>
 
 <dl class="facts">
@@ -225,7 +243,7 @@ def tool_page(t):
 <p class="src">명령어는 {dk(t['checked'])} 공식 README 기준이에요. 바뀌었을 수 있으니 <a href="{url}#readme" rel="noopener">공식 README</a>도 함께 보세요.</p></div>
 {rel}
 <section>
-  <div class="sec-h"><h2>다른 도구</h2></div>
+  <div class="sec-h"><h2>비슷한 사람들이 쓰는 도구</h2><a class="more" href="{BASE}/tools/?a={t['aud'][0]}">더 보기 →</a></div>
   <ul class="tlist">{others}</ul>
 </section>
 ''' + FOOT

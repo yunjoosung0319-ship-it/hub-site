@@ -129,3 +129,18 @@ TOOLS = [
   checked='2026-12-03', used=False,
  ),
 ]
+
+# 대상별 묶음 (메인 화면 순서)
+AUDIENCES = [
+    ('starter',  '초보·직장인 기본 세트', '처음 깔기 좋은 것, 문서·업무에 바로 쓰는 것'),
+    ('design',   '디자이너', '화면 디자인, 피그마·캔바, 디자인 점검'),
+    ('video',    '영상·콘텐츠 제작자', '코드로 만드는 영상, 쇼츠, 트렌드 조사'),
+    ('game',     '게임 제작자', '유니티, 언리얼, 고도, 블렌더 3D'),
+    ('builder',  '웹·앱 만드는 사람', '기획, 보안, 테스트, 배포까지'),
+    ('research', '조사·글·마케팅', '리서치, 블로그·SNS 글, 노션 정리'),
+]
+
+from tools_more import MORE, EXTRA
+for _t in TOOLS:
+    _t.update(EXTRA.get(_t['slug'], {}))
+TOOLS.extend(MORE)

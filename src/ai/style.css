@@ -153,3 +153,17 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 .pnav{display:flex;justify-content:space-between;gap:12px;margin-top:28px;font-size:.88rem}
 .pnav a{color:var(--muted);text-decoration:none;max-width:48%}.pnav a:hover{color:var(--ink)}
 .disc{font-size:.76rem;color:var(--muted);margin:10px 0 0;word-break:keep-all}
+/* audiences + tags */
+.audnav{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.audnav a{font-size:.82rem;font-weight:600;text-decoration:none;padding:6px 12px;border-radius:99px;background:var(--surface);border:1px solid var(--line)}
+.audnav a:hover{border-color:var(--accent);color:var(--accent-ink)}
+.aud{scroll-margin-top:16px}
+.aud-d{margin:2px 0 0;font-size:.84rem;color:var(--muted)}
+.tags,.tags-cloud{display:flex;gap:6px;flex-wrap:wrap}
+.tags{margin-top:12px}
+.tags-cloud{margin:0 0 14px}
+.tg{font-size:.76rem;font-weight:600;text-decoration:none;padding:3px 10px;border-radius:99px;background:var(--sage-soft);color:var(--sage)}
+.tg:hover{background:var(--accent-soft);color:var(--accent-ink)}
+.tg.aud-t{background:var(--ink);color:var(--bg)}
+.qinfo{font-size:.88rem;margin:0 0 10px;color:var(--muted)}
+.qinfo a{color:var(--accent-ink)}
