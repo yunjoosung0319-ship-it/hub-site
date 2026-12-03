@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5596703117130875" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>클로드 코드 스킬·플러그인·MCP 차이와 설치법 · 주성AI NEWS</title>
+<meta name="description" content="클로드 코드(Claude Code)의 스킬, 플러그인, MCP 서버, 훅이 무엇이 다른지와 설치·삭제 명령을 한국어로 쉽게 정리.">
+<link rel="canonical" href="https://yoonjoosung.com/ai/guides/basics/">
+<link rel="alternate" type="application/rss+xml" title="주성AI NEWS" href="https://yoonjoosung.com/ai/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="주성AI NEWS">
+<meta property="og:title" content="클로드 코드 스킬·플러그인·MCP 차이와 설치법 · 주성AI NEWS">
+<meta property="og:description" content="클로드 코드(Claude Code)의 스킬, 플러그인, MCP 서버, 훅이 무엇이 다른지와 설치·삭제 명령을 한국어로 쉽게 정리.">
+<meta property="og:image" content="https://yoonjoosung.com/og.png">
+<meta name="theme-color" content="#F5F2EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B2724'/%3E%3Ctext x='32' y='43' font-size='30' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='%23D97757'%3E%EC%A3%BC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/ai/style.css">
+</head>
+<body>
+<div class="w">
+<nav>
+  <a class="logo" href="/ai/"><i>주</i>주성AI <span>NEWS</span></a>
+  <div class="links"><a href="/ai/news/">소식</a><a href="/ai/tools/">도구 모음</a><a href="/ai/guides/">가이드</a></div>
+</nav>
+
+<a class="back" href="/ai/guides/">← 가이드</a>
+<header class="hero"><span class="eyebrow">처음이라면 · 2026.12.03</span>
+<h1>스킬, 플러그인, MCP는<br><em>뭐가 달라요?</em></h1>
+<p class="lead">클로드 코드에 기능을 더하는 방법은 네 가지예요. 이름은 어렵지만 한 줄로 보면 간단해요.</p></header>
+<section class="kgrid"><div class="kc"><h3>스킬 (Skill)</h3><p>AI에게 주는 "작업 설명서" 폴더예요. 안에 SKILL.md 파일이 있고, 필요할 때 Claude가 읽고 그대로 따라 해요.</p><p class="how-i"><span>설치</span><code>~/.claude/skills/</code>(모든 프로젝트) 또는 프로젝트 안 <code>.claude/skills/</code>에 폴더째 넣기</p></div><div class="kc"><h3>플러그인 (Plugin)</h3><p>스킬, 명령어, 훅, MCP 연결을 한 묶음으로 포장한 것. 설치·업데이트를 한 번에 할 수 있어요.</p><p class="how-i"><span>설치</span><code>/plugin marketplace add 주인/저장소</code> 다음 <code>/plugin</code> 메뉴에서 설치</p></div><div class="kc"><h3>MCP 서버</h3><p>Claude를 바깥 프로그램(브라우저, 노션, DB 등)과 연결해 주는 통로예요.</p><p class="how-i"><span>설치</span><code>claude mcp add 이름 명령어</code></p></div><div class="kc"><h3>훅 (Hook)</h3><p>파일을 고칠 때마다 자동 검사하기처럼, 정해진 순간에 자동으로 실행되는 명령이에요.</p><p class="how-i"><span>설치</span>보통 플러그인이 같이 설치해요. <b>AI 승인 없이 실행</b>되니 무엇이 들어왔는지 확인하세요.</p></div></section>
+<div class="card"><h2>한 줄로 고르기</h2><ul class="can">
+<li>일하는 방식을 가르치고 싶다 → <b>스킬</b></li>
+<li>남이 만든 기능 묶음을 통째로 쓰고 싶다 → <b>플러그인</b></li>
+<li>Claude가 다른 앱·서비스를 직접 만지게 하고 싶다 → <b>MCP 서버</b></li></ul></div>
+<div class="card"><h2>지우거나 끄고 싶을 때</h2><div class="step"><div class="st-h">설치된 플러그인 보기·끄기·지우기</div><div class="code"><pre><code>/plugin</code></pre><button class="copy" type="button">복사</button></div></div><div class="step"><div class="st-h">연결된 MCP 서버 보기</div><div class="code"><pre><code>claude mcp list</code></pre><button class="copy" type="button">복사</button></div></div><div class="step"><div class="st-h">MCP 서버 빼기</div><div class="code"><pre><code>claude mcp remove 이름</code></pre><button class="copy" type="button">복사</button></div></div>
+<p class="src">Anthropic 공식 플러그인 목록은 <a href="https://claude.com/plugins" rel="noopener">claude.com/plugins</a>에서 볼 수 있어요.</p></div>
+<a class="cta" href="/ai/guides/check/">설치 전 5분 확인법 보기 →</a>
+<footer>
+  <span>© 2026 윤주성 · <a href="https://www.youtube.com/@joosungai" rel="noopener">유튜브 주성AI</a> · <a href="/">yoonjoosung.com</a></span>
+  <span><a href="/ai/feed.xml">RSS</a> · <a href="/privacy/">개인정보처리방침</a></span>
+</footer>
+<p class="disc">자료 조사와 정리는 AI(Claude)와 함께 하고, 판정 기준과 최종 확인은 주성AI가 정해요. 홍보비·제휴 링크는 받지 않아요.</p>
+</div>
+<script src="/ai/app.js" defer></script>
+</body>
+</html>
