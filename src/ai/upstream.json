@@ -222,7 +222,7 @@
   "verified": "2026-12-04"
  },
  "ui-ux-pro-max": {
-  "readme": "e5f5ce91c780ef30",
+  "readme": "2ad838174f621e3d",
   "entry": null,
   "listed": null,
   "verified": "2026-12-04"
@@ -307,6 +307,18 @@
  },
  "earshot": {
   "readme": "ccea9fa0a0efc3b9",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-04"
+ },
+ "rea-video": {
+  "readme": "1e5ef1079e79281d",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-04"
+ },
+ "unslop": {
+  "readme": "9fabffee59c2240e",
   "entry": null,
   "listed": null,
   "verified": "2026-12-04"

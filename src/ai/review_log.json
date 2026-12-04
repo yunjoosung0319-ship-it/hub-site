@@ -151,6 +151,10 @@
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
  },
+ "rea-video": {
+  "date": "2026-12-04",
+  "note": "README 전체·LICENSE 확인"
+ },
  "remotion": {
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
@@ -198,6 +202,10 @@
  "unreal-engine": {
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+ },
+ "unslop": {
+  "date": "2026-12-04",
+  "note": "README 전체·LICENSE 확인"
  },
  "vercel": {
   "date": "2026-12-03",
