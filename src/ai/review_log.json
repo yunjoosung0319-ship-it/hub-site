@@ -63,6 +63,10 @@
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
  },
+ "earshot": {
+  "date": "2026-12-04",
+  "note": "README 전체·pyproject·marketplace.json 확인, 설치 테스트는 작업 공간에서 막힘"
+ },
  "feature-dev": {
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"

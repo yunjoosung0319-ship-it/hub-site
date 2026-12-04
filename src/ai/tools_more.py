@@ -441,7 +441,7 @@ MORE = [
 
 # 기존 5개 도구에 붙일 대상·태그
 EXTRA = {
- 'impeccable': dict(used=True, used_note=['2026-12-03 주성AI 작업 공간(클라우드)에 설치해서 우리 사이트 3곳에 탐지기(detect)를 돌려 봤어요. 허브 사이트 27건, 인테리어 사이트 51건, 음악 사이트 1건이 나왔어요.',
+ 'impeccable': dict(changes=[('2026-12-04', 'README 첫 설치 명령이 npx impeccable login 으로 바뀜. 로그인이 무엇에 쓰이는지는 README에 설명이 없고, npx impeccable install 도 그대로 된다고 적혀 있어서 카드에는 install 방식을 유지.')], used=True, used_note=['2026-12-03 주성AI 작업 공간(클라우드)에 설치해서 우리 사이트 3곳에 탐지기(detect)를 돌려 봤어요. 허브 사이트 27건, 인테리어 사이트 51건, 음악 사이트 1건이 나왔어요.',
    '가장 많이 걸린 건 글자 대비 부족과 "크림색 배경" 같은 AI 티 패턴이었어요. 우리 사이트도 크림색 배경이라 실제로 걸렸어요.',
    '설치는 claude plugin marketplace add pbakaus/impeccable 다음 claude plugin install impeccable@impeccable 로 30초 안에 됐어요. 통계는 DO_NOT_TRACK=1 로 끄고 썼어요.'],
    aud=['design', 'builder'], tags=['디자인 다듬기', 'AI 티', 'UI 점검', '접근성', '웹디자인', '랜딩페이지', '폴리시']),

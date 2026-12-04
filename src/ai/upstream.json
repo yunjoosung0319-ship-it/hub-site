@@ -1,6 +1,6 @@
 {
  "impeccable": {
-  "readme": "ad003323013d71cc",
+  "readme": "0eceaacc4076d707",
   "entry": null,
   "listed": null,
   "verified": "2026-12-04"
@@ -301,6 +301,12 @@
  },
  "blueprint": {
   "readme": "836c095b310c4dc7",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-04"
+ },
+ "earshot": {
+  "readme": "ccea9fa0a0efc3b9",
   "entry": null,
   "listed": null,
   "verified": "2026-12-04"
