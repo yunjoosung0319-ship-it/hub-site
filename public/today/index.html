@@ -391,6 +391,11 @@ function wxTip(cur, daily, pm25){
   if (pm25 != null && pm25 > 35) tips.push("초미세먼지가 나빠요. 마스크를 챙기세요 😷");
   return tips.length ? tips.join(" ") : "외출하기 무난한 날씨예요.";
 }
+function uvLabel(v){ // 기상청 자외선지수 단계
+  if (v == null) return "-";
+  const n = Math.round(v);
+  return n + (n <= 2 ? " 낮음" : n <= 5 ? " 보통" : n <= 7 ? " 높음" : n <= 10 ? " 매우 높음" : " 위험");
+}
 let wxReq = 0;
 async function loadWeather(lat, lon, placeHint){
   const my = ++wxReq;
@@ -436,6 +441,7 @@ async function loadWeather(lat, lon, placeHint){
       </div>
       <div class="hours">${hours}</div>
       <div class="tip">${wxTip(cur, dl, pm25)}</div>
+      <div class="tiny" style="margin-top:8px">🌅 일출 ${(dl.sunrise[0]||"").slice(11,16)} · 🌇 일몰 ${(dl.sunset[0]||"").slice(11,16)} · 자외선 ${uvLabel(dl.uv_index_max[0])}</div>
       <div class="tiny muted" style="margin-top:8px">내일 ${Math.round(dl.temperature_2m_max[1])}° / ${Math.round(dl.temperature_2m_min[1])}° · 강수 ${dl.precipitation_probability_max[1] ?? 0}% · 미세먼지는 위성·모델 추정값이라 에어코리아 측정값과 다를 수 있어요.</div>`;
     if (!placeHint){
       fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=ko`).then(r => r.json()).then(g => {
