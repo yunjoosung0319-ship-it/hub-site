@@ -3,6 +3,10 @@
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
  },
+ "anatomy": {
+  "date": "2026-12-04",
+  "note": "README·LICENSE 확인"
+ },
  "auto-editor": {
   "date": "2026-12-04",
   "note": "README 전체 확인, auto-editor는 테스트 영상으로 실행"
@@ -115,6 +119,10 @@
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
  },
+ "lemo-opuscar": {
+  "date": "2026-12-04",
+  "note": "README·LICENSE 확인"
+ },
  "marketing": {
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
@@ -122,6 +130,10 @@
  "notion": {
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+ },
+ "pixelfx": {
+  "date": "2026-12-04",
+  "note": "README·LICENSE 확인"
  },
  "playground": {
   "date": "2026-12-03",
