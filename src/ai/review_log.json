@@ -65,7 +65,7 @@
  },
  "earshot": {
   "date": "2026-12-04",
-  "note": "README 전체·pyproject·marketplace.json 확인, 설치 테스트는 작업 공간에서 막힘"
+  "note": "맥에서 설치·make·rank 실행"
  },
  "feature-dev": {
   "date": "2026-12-03",
