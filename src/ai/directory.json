@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-04",
+"fetched": "2026-12-05",
 "official": [
 {
 "name": "frontend-design",
@@ -1367,7 +1367,7 @@
 "name": "agentforce-adlc",
 "desc": "Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, and optimize .agent files",
 "cat": "development",
-"url": "https://github.com/SalesforceAIResearch/agentforce-adlc",
+"url": "https://github.com/forcedotcom/sf-skills",
 "installs": 1150,
 "av": true
 },

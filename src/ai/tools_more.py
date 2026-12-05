@@ -308,14 +308,16 @@ MORE = [
   name='Security Guidance', kind='플러그인 (훅)', verdict='rec',
   maker='Anthropic (공식)', repo='anthropics/claude-plugins-official', site='https://claude.com/plugins', license='Apache 2.0', cost='무료 (검토에 내 사용량을 써요)',
   one='Claude가 짠 코드의 보안 구멍(API 키 노출, 해킹에 약한 코드)을 3단계로 잡아 주는 공식 플러그인.',
-  what=['① 파일을 고칠 때 위험한 패턴 25가지를 바로 경고 ② 답변이 끝날 때 바뀐 코드를 AI가 한 번 더 검토 ③ 커밋할 때 관련 파일까지 따라가며 검사해요.',
+  what=['① 파일을 고칠 때 위험한 패턴 약 37가지를 바로 경고 ② 답변이 끝날 때 바뀐 코드를 AI가 한 번 더 검토 ③ 커밋할 때 관련 파일까지 따라가며 검사해요.',
         '키 노출, 입력값 주입, 권한 우회 같은 흔한 웹 취약점을 다뤄요.'],
   for_whom=['코딩을 몰라도 클로드 코드로 서비스를 공개하려는 사람', '회원가입·결제가 있는 앱을 만드는 사람'],
   not_for=['공개하지 않는 개인 실습만 하는 사람 (그래도 있으면 좋아요)'],
   needs=['Claude Code 2.1.144 이상', 'Python 3.8 이상'],
   safety=[OFF_OK,
-          ('warn', 'AI 검토는 내 Claude 로그인(또는 API 키)으로 돌아가서 사용량이 조금 더 들어요. 기본은 최신 Opus 모델로 검토해요.')],
+          ('warn', 'AI 검토는 내 Claude 로그인(또는 API 키)으로 돌아가서 사용량이 조금 더 들어요. 기본은 최신 Opus 모델로 검토해요.'),
+          ('warn', '처음 켜질 때 Agent SDK를 pip으로 ~/.claude/security/ 폴더에 자동 설치해요(README 기준).')],
   install=off_install('security-guidance'),
+  changes=[('2026-12-05', '경고 패턴 약 25개 → 약 37개. 첫 실행 때 Agent SDK를 pip으로 자동 설치한다는 설명이 추가돼 카드 주의 사항에 반영.')],
   first_try='지금 프로젝트 커밋하기 전에 보안 검토해 줘', checked=D, used=False),
 
  dict(slug='code-review', cat='코드 검토', aud=['builder'], tags=['코드 리뷰', 'PR', '풀 리퀘스트', '버그 찾기', '깃허브', '공식'],
@@ -441,7 +443,7 @@ MORE = [
 
 # 기존 5개 도구에 붙일 대상·태그
 EXTRA = {
- 'impeccable': dict(changes=[('2026-12-04', 'README 첫 설치 명령이 npx impeccable login 으로 바뀜. 로그인이 무엇에 쓰이는지는 README에 설명이 없고, npx impeccable install 도 그대로 된다고 적혀 있어서 카드에는 install 방식을 유지.')], used=True, used_note=['2026-12-03 주성AI 작업 공간(클라우드)에 설치해서 우리 사이트 3곳에 탐지기(detect)를 돌려 봤어요. 허브 사이트 27건, 인테리어 사이트 51건, 음악 사이트 1건이 나왔어요.',
+ 'impeccable': dict(changes=[('2026-12-05', 'README 설치 명령이 다시 npx impeccable install 로 돌아왔고 "계정 필요 없음"이 적혔어요. 카드 설치 방식은 그대로.'), ('2026-12-04', 'README 첫 설치 명령이 npx impeccable login 으로 바뀜. 로그인이 무엇에 쓰이는지는 README에 설명이 없고, npx impeccable install 도 그대로 된다고 적혀 있어서 카드에는 install 방식을 유지.')], used=True, used_note=['2026-12-03 주성AI 작업 공간(클라우드)에 설치해서 우리 사이트 3곳에 탐지기(detect)를 돌려 봤어요. 허브 사이트 27건, 인테리어 사이트 51건, 음악 사이트 1건이 나왔어요.',
    '가장 많이 걸린 건 글자 대비 부족과 "크림색 배경" 같은 AI 티 패턴이었어요. 우리 사이트도 크림색 배경이라 실제로 걸렸어요.',
    '설치는 claude plugin marketplace add pbakaus/impeccable 다음 claude plugin install impeccable@impeccable 로 30초 안에 됐어요. 통계는 DO_NOT_TRACK=1 로 끄고 썼어요.'],
    aud=['design', 'builder'], tags=['디자인 다듬기', 'AI 티', 'UI 점검', '접근성', '웹디자인', '랜딩페이지', '폴리시']),
