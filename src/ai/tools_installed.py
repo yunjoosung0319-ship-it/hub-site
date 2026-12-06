@@ -373,6 +373,20 @@ INSTALLED = [
   safety=[('ok', 'Apache 2.0 오픈소스이고 SKILL.md 57줄이 전부라 내용을 직접 읽기 쉬워요. 훅·MCP 서버는 없어요.')],
   install=[('터미널에서', 'npx skills add JamesDimachkie/make-the-film', '')],
   first_try='Bounce Melody 쇼츠용으로 공이 건반 위를 튀며 음이 나는 10초 영상 만들어 줘. 먼저 960x540 임시본으로 보여 주고', checked='2026-12-05', used=False),
+ dict(slug='ibelick-skills', cat='디자인', aud=['design', 'builder', 'video'],
+  tags=['UI 디자인', '화면 다듬기', '접근성', '메타 태그', '제품 영상', '목업', '디자인 시스템'],
+  name='UI Skills (ibelick)', kind='스킬 묶음 · 플러그인', verdict='try',
+  maker='Julien Thibeaut (ibelick, UI 개발자)', repo='ibelick/skills', site='https://www.ui-skills.com/skills/ibelick', license='MIT', cost='무료',
+  one='화면 다듬기·접근성 고치기·공유 카드 고치기부터 제품 소개 영상·기기 목업까지, 화면 작업용 스킬 14개 묶음.',
+  what=['baseline-ui(간격·글자 위계 정리), fixing-accessibility(접근성), fixing-metadata(검색 미리보기·SNS 공유 카드), improve-ui(화면 점검 후 고칠 계획) 같은 다듬기 스킬이 들어 있어요.',
+        'filming-software(카메라 움직임이 있는 제품 영상), device-frames(스크린샷을 기기 틀에 넣기), extract-taste(사이트·이미지의 색·글꼴 뽑기)처럼 소개 자료를 만드는 스킬도 있어요.'],
+  for_whom=['사이트를 만들었는데 어딘가 어색한 사람', '내가 만든 앱·사이트 소개 영상이나 목업이 필요한 사람'],
+  not_for=['화면 없는 작업만 하는 사람'],
+  needs=['Claude Code', 'Node(npx)'],
+  safety=[('ok', 'MIT 오픈소스이고, 플러그인 설정에 훅·MCP 서버가 없어요.'),
+          ('warn', '11월 30일에 공개된 새 저장소예요. 스킬이 14개라 필요한 것만 골라 써도 돼요.')],
+  install=[('터미널에서', 'npx skills add ibelick/skills', '')],
+  first_try='baseline-ui 스킬로 yoonjoosung.com/ai 첫 화면 간격이랑 글자 크기 점검해서 고칠 곳 알려 줘', checked='2026-12-06', used=False),
 ]
 
 # 기존 도구 중 주성이 깔아 둔 것
