@@ -387,6 +387,21 @@ INSTALLED = [
           ('warn', '11월 30일에 공개된 새 저장소예요. 스킬이 14개라 필요한 것만 골라 써도 돼요.')],
   install=[('터미널에서', 'npx skills add ibelick/skills', '')],
   first_try='baseline-ui 스킬로 yoonjoosung.com/ai 첫 화면 간격이랑 글자 크기 점검해서 고칠 곳 알려 줘', checked='2026-12-06', used=False),
+ dict(slug='clipy-watch', cat='영상 이해', aud=['video', 'research'],
+  tags=['유튜브 요약', '영상 받아쓰기', 'Loom', '타임스탬프', '로컬 처리', '자막', '레퍼런스 분석'],
+  name='Clipy Watch', kind='플러그인', verdict='try',
+  maker='Clipy (화면 녹화 서비스 clipy.online)', repo='clipy-recorder/clipy', site='https://clipy.online/ai-watch-videos', license='Apache 2.0', cost='플러그인 무료 (Clipy 앱·동기화는 계정 필요)',
+  one='/watch 뒤에 유튜브·Loom 주소나 내 영상 파일을 주면 Claude가 내용을 읽고, 답할 때 몇 분 몇 초인지 근거를 붙여 주는 플러그인.',
+  what=['유튜브 자막과 Loom 받아쓰기는 내 컴퓨터에서 가져오고, 내 영상 파일은 내 컴퓨터의 음성 인식 모델로 받아써요. 핵심 장면 사진도 같이 뽑아요.',
+        '결과는 받아쓰기·핵심 장면·시간이 담긴 마크다운 파일(AREC 형식)로 저장돼서 나중에 다시 읽힐 수 있어요.'],
+  for_whom=['유튜브 영상 여러 개를 빠르게 요약·비교하고 싶은 사람', '내 촬영본 내용을 시간별로 정리하고 싶은 사람'],
+  not_for=['영상 화면을 프레임 단위로 자세히 봐야 하는 경우 (Watch처럼 장면 사진을 촘촘히 뽑는 도구가 맞아요)'],
+  needs=['Claude Code', 'Node.js 18.17 이상', '내 영상 파일은 처음 한 번 음성 모델(약 104MB) 내려받기'],
+  safety=[('ok', 'Apache 2.0 오픈소스이고, 이 플러그인에는 훅·MCP 서버가 없어요. 계정·로그인 없이 써요.'),
+          ('ok', '기본으로는 아무것도 Clipy에 올리지 않아요. --sync 옵션을 직접 켤 때만 받아쓰기·장면 사진(영상 자체는 아님)이 내 Clipy 계정에 올라가요(README 기준).'),
+          ('warn', '처음 쓸 때 npm에서 Clipy CLI, 깃허브에서 yt-dlp를 내려받아요. 음성 모델은 내려받기 전에 물어봐요.')],
+  install=[('Claude Code에서', '/plugin marketplace add clipy-recorder/clipy\n/plugin install watch@clipy', '')],
+  first_try='/watch https://www.youtube.com/watch?v=영상ID 이 영상에서 소개한 도구 이름이랑 나온 시간만 표로 정리해 줘', checked='2026-12-07', used=False),
 ]
 
 # 기존 도구 중 주성이 깔아 둔 것
