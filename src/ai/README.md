@@ -49,3 +49,6 @@ main에 push하면 Cloudflare Workers(summer-bird-c7df)가 자동 배포합니�
 - 판정: rec 추천 / try 써볼 만함 / cond 조건부 / skip 필요할 때만
 - 홍보·제휴 링크 넣지 않음
 - 주성이 실제로 깔아 둔 도구는 `mine=True` (tools_installed.py의 INSTALLED 항목 또는 MINE 목록). 깔아 둔 것과 써 본 것은 다르다: 써 보고 결과를 적기 전까지 used=False
+
+### 무료 오픈소스 기록·보관 (주성 지시 12-07)
+카드로 올린 무료 오픈소스는 같은 날 `/mnt/project-files/aip/OPENSOURCE/README.md` 표에 한 줄 추가하고, `git clone --depth 1` 후 .git 빼고 `archive/<owner>_<repo>_<날짜>_<커밋>.tar.gz`로 저장(150MB 넘으면 링크만). 받은 코드는 실행하지 않는다.
