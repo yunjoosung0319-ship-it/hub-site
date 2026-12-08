@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-07",
+"fetched": "2026-12-08",
 "official": [
 {
 "name": "frontend-design",
@@ -1224,15 +1224,6 @@
 "av": false
 },
 {
-"name": "aws-startup-advisor",
-"desc": "Personalized AWS guidance built on patterns from 350,000+ startups. Get architecture, cost, and security recommendations matched to your stage, from day-one account setup to production-ready infrastructure. Migrate to AWS from Azure, GCP, or Heroku with resource discovery, cost estimates, and genera",
-"cat": "development",
-"url": "https://github.com/aws/agent-toolkit-for-aws",
-"by": "Amazon Web Services",
-"installs": 1645,
-"av": true
-},
-{
 "name": "azure-cosmos-db-assistant",
 "desc": "Expert assistant for Azure Cosmos DB — data modeling, query optimization, performance tuning, and best practices.",
 "cat": "database",
@@ -2312,6 +2303,13 @@
 "cat": "productivity",
 "url": "https://github.com/atlassian-labs/twg-plugins",
 "by": "Atlassian"
+},
+{
+"name": "aws-startup-advisor",
+"desc": "Personalized AWS guidance built on patterns from 350,000+ startups. Get architecture, cost, and security recommendations matched to your stage, from day-one account setup to production-ready infrastructure. Migrate to AWS from Azure, GCP, or Heroku with resource discovery, cost estimates, and genera",
+"cat": "development",
+"url": "https://github.com/aws/agent-toolkit-for-aws",
+"by": "Amazon Web Services"
 },
 {
 "name": "blackrock-advisor-center-plugin",
