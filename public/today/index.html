@@ -389,6 +389,10 @@ function wxTip(cur, daily, pm25){
   const gap = daily.temperature_2m_max[0] - daily.temperature_2m_min[0];
   if (gap >= 10) tips.push(`일교차가 ${Math.round(gap)}도나 돼요. 겉옷 하나 더.`);
   if (pm25 != null && pm25 > 35) tips.push("초미세먼지가 나빠요. 마스크를 챙기세요 😷");
+  const popT = daily.precipitation_probability_max[1];
+  if (pop < 30 && popT >= 60) tips.push("내일은 비나 눈 소식이 있어요. 우산을 미리 챙겨 두세요.");
+  const dT = daily.temperature_2m_min[1] - daily.temperature_2m_min[0];
+  if (dT <= -5) tips.push(`내일 아침은 오늘보다 ${Math.round(-dT)}도 더 추워요.`);
   return tips.length ? tips.join(" ") : "외출하기 무난한 날씨예요.";
 }
 function uvLabel(v){ // 기상청 자외선지수 단계
