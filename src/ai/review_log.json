@@ -43,6 +43,10 @@
   "date": "2026-12-03",
   "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
  },
+ "cli-anything": {
+  "date": "2026-12-09",
+  "note": "12-09 새 카드: README·플러그인 README·marketplace.json 읽고 작성"
+ },
  "clipy-watch": {
   "date": "2026-12-07",
   "note": "12-07 새 카드: README·plugins/watch README·marketplace.json·plugin.json 읽고 작성"
