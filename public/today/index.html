@@ -629,11 +629,13 @@ function renderLotto(){
     <div class="tiny muted" style="margin-top:4px">1등 총 ${last[4]}</div>
     ${nd.stale ? `<p class="tiny muted">이 페이지의 당첨번호가 최신이 아닐 수 있어요. 최신 결과는 동행복권에서 확인하세요.</p>` : ""}
     <div class="draws">${DRAWS.slice(1).map(d => `<div><span class="muted">${d[0]}회</span>${balls(d[2], d[3])}</div>`).join("")}</div>
-    <div style="margin-top:14px"><div class="small"><b>내 번호 맞춰보기</b> <span class="muted">(최근 ${DRAWS.length}회)</span></div>
+    <div style="margin-top:14px"><div class="small"><b>내 번호 맞춰보기</b> <span class="muted">(최근 ${DRAWS.length}회 · 이 기기에 저장돼서 다음 주에 다시 열면 바로 맞춰 봐요)</span></div>
       <input id="lt-mine" inputmode="numeric" placeholder="예: 3 12 19 27 33 41" style="width:100%;margin-top:6px" aria-label="내 번호 6개">
       <div id="lt-res" class="small" style="margin-top:6px"></div></div>
     <div id="lt-pick" style="margin-top:14px"></div>`;
-  $("#lt-mine").oninput = e => $("#lt-res").innerHTML = checkMine(e.target.value);
+  const saved = store.get("myNums", "");
+  if (saved) { $("#lt-mine").value = saved; $("#lt-res").innerHTML = checkMine(saved); }
+  $("#lt-mine").oninput = e => { $("#lt-res").innerHTML = checkMine(e.target.value); store.set("myNums", e.target.value); };
 }
 function checkMine(v){
   const nums = [...new Set((v.match(/\d+/g) || []).map(Number))];
