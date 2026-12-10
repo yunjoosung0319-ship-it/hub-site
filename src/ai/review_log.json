@@ -1,7 +1,7 @@
 {
  "adobe-for-creativity": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "anatomy": {
   "date": "2026-12-04",
@@ -16,128 +16,128 @@
   "note": "12-08 새 카드: README·LICENSE·plugin.json·.mcp.json·MCP 문서 읽고 작성"
  },
  "blender-mcp": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "blueprint": {
   "date": "2026-12-04",
   "note": "README 전체 확인, auto-editor는 테스트 영상으로 실행"
  },
  "canva": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 이번 주 README 변경분 diff 대조: 비용·설치·데이터 관련 카드 문장 영향 없음 확인"
  },
  "chrome-devtools-mcp": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 이번 주 README 변경분 diff 대조: 비용·설치·데이터 관련 카드 문장 영향 없음 확인"
  },
  "claude-code-setup": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "claude-md-management": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "claudex-loop": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "cli-anything": {
   "date": "2026-12-09",
   "note": "12-09 새 카드: README·플러그인 README·marketplace.json 읽고 작성"
  },
  "clipy-watch": {
-  "date": "2026-12-07",
-  "note": "12-07 새 카드: README·plugins/watch README·marketplace.json·plugin.json 읽고 작성"
+  "date": "2026-12-10",
+  "note": "12-10 이번 주 README 변경분 diff 대조: 비용·설치·데이터 관련 카드 문장 영향 없음 확인"
  },
  "cloudflare": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "code-lsp": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "code-review": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "code-simplifier": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "commit-commands": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "context7": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "diagram-design": {
   "date": "2026-12-08",
   "note": "12-08 새 카드: README·LICENSE·plugin.json·.mcp.json·MCP 문서 읽고 작성"
  },
  "document-skills": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "earshot": {
   "date": "2026-12-04",
   "note": "맥에서 설치·make·rank 실행"
  },
  "feature-dev": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "figma": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "frontend-design": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "github": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "godot-mcp": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "hookify": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "humanizer": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "hyperframes": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 이번 주 README 변경분 diff 대조: 비용·설치·데이터 관련 카드 문장 영향 없음 확인"
  },
  "ibelick-skills": {
   "date": "2026-12-06",
   "note": "12-06 새 카드: README·LICENSE·plugin.json 읽고 작성"
  },
  "impeccable": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "kwp-design": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "last30days": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "learning-output-style": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "lemo-opuscar": {
   "date": "2026-12-04",
@@ -148,12 +148,12 @@
   "note": "12-05 새 카드: README·LICENSE 처음부터 읽고 작성"
  },
  "marketing": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "notion": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "pixelcore": {
   "date": "2026-12-05",
@@ -164,92 +164,96 @@
   "note": "README·LICENSE 확인"
  },
  "playground": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "playwright-cli": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 이번 주 README 변경분 diff 대조: 비용·설치·데이터 관련 카드 문장 영향 없음 확인"
  },
  "playwright-mcp": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 이번 주 README 변경분 diff 대조: 비용·설치·데이터 관련 카드 문장 영향 없음 확인"
  },
  "plugin-dev": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "pr-review-toolkit": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "productivity": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "ralph-loop": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "rea-video": {
   "date": "2026-12-04",
   "note": "README 전체·LICENSE 확인"
  },
  "remotion": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "runway-api": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "security-guidance": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 이번 주 README 변경분 diff 대조: 비용·설치·데이터 관련 카드 문장 영향 없음 확인"
  },
  "session-report": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "skill-creator": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
+ },
+ "sprite-stacking": {
+  "date": "2026-12-10",
+  "note": "12-10 새 카드: README·LICENSE 읽고 작성"
  },
  "supabase": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "superpowers": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "telegram": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "tubealfred-youtube": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 이번 주 README 변경분 diff 대조: 비용·설치·데이터 관련 카드 문장 영향 없음 확인"
  },
  "ui-ux-pro-max": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "unity": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "unreal-engine": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "unslop": {
   "date": "2026-12-04",
   "note": "README 전체·LICENSE 확인"
  },
  "vercel": {
-  "date": "2026-12-03",
-  "note": "처음 작성할 때 공식 README·마켓 정보와 대조"
+  "date": "2026-12-10",
+  "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "watch": {
   "date": "2026-12-04",

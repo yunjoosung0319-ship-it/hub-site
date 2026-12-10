@@ -447,6 +447,19 @@ INSTALLED = [
           ('warn', '플러그인이 파이썬 코드를 새로 만들어 내 컴퓨터에서 테스트까지 돌려요. 무엇을 만드는지 보면서 쓰는 게 좋아요.')],
   install=[('Claude Code에서', '/plugin marketplace add HKUDS/CLI-Anything\n/plugin install cli-anything@cli-anything', '')],
   first_try='/cli-anything 으로 OBS를 명령어로 다룰 수 있는지, 만든다면 어떤 명령이 생기는지 계획만 먼저 보여 줘', checked='2026-12-09', used=False),
+ dict(slug='sprite-stacking', cat='게임 그래픽', aud=['game'],
+  tags=['픽셀 아트', '가짜 3D', '스프라이트', '회전', 'Godot', '웹 게임', '탑다운'],
+  name='sprite-stacking', kind='스킬', verdict='try',
+  maker='Daniel White (개인 개발자)', repo='danielwh2/sprite-stacking', site='https://github.com/danielwh2/sprite-stacking', license='MIT', cost='무료',
+  one='위·옆·앞·뒤 네 방향 픽셀 그림을 주면 돌려 볼 수 있는 "가짜 3D" 스프라이트로 바꿔 주는 스킬.',
+  what=['네 그림이 모두 덮는 부분만 남겨 입체를 깎은 뒤, 얇은 층으로 잘라 한 장씩 겹쳐 그려요. 그림 생성 AI가 없어도 Claude가 파이썬으로 네 방향 그림을 직접 그려요(README 기준).',
+        '결과를 돌려 보는 HTML 뷰어(시간대·날씨·그림자 포함)도 만들어 줘서 게임에 넣기 전에 확인할 수 있어요.'],
+  for_whom=['탑다운 픽셀 게임(자동차·비행기·건물)을 만드는 사람'],
+  not_for=['진짜 3D 모델이 필요한 경우', '옆에서 보는 횡스크롤 게임'],
+  needs=['Claude Code', 'Python 3와 Pillow·NumPy', '설치 도구는 Node(npx)'],
+  safety=[('ok', 'MIT 오픈소스이고 훅·MCP 서버가 없는 스킬이에요. 그림을 자르는 파이썬 스크립트 하나가 핵심이에요.')],
+  install=[('터미널에서', 'npx skills add danielwh2/sprite-stacking -a claude-code', '')],
+  first_try='비행 게임용으로 위에서 내려다보는 작은 전투기를 가짜 3D 픽셀 스프라이트로 만들고 돌려 보는 화면도 같이 만들어 줘', checked='2026-12-10', used=False),
 ]
 
 # 기존 도구 중 주성이 깔아 둔 것
