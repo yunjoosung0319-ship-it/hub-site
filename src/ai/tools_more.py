@@ -315,9 +315,9 @@ MORE = [
   needs=['Claude Code 2.1.144 이상', 'Python 3.8 이상'],
   safety=[OFF_OK,
           ('warn', 'AI 검토는 내 Claude 로그인(또는 API 키)으로 돌아가서 사용량이 조금 더 들어요. 기본은 최신 Opus 모델로 검토해요.'),
-          ('warn', '처음 켜질 때 Agent SDK를 pip으로 ~/.claude/security/ 폴더에 자동 설치해요(README 기준).')],
+          ('warn', '처음 켜질 때 Agent SDK를 pip으로 플러그인 데이터 폴더(~/.claude/plugins/data/ 아래)에 자동 설치해요(README 기준).')],
   install=off_install('security-guidance'),
-  changes=[('2026-12-05', '경고 패턴 약 25개 → 약 37개. 첫 실행 때 Agent SDK를 pip으로 자동 설치한다는 설명이 추가돼 카드 주의 사항에 반영.')],
+  changes=[('2026-12-11', 'Agent SDK 자동 설치 위치가 ~/.claude/security/ → 플러그인 데이터 폴더로 바뀜. 카드 주의 문구 수정.'), ('2026-12-05', '경고 패턴 약 25개 → 약 37개. 첫 실행 때 Agent SDK를 pip으로 자동 설치한다는 설명이 추가돼 카드 주의 사항에 반영.')],
   first_try='지금 프로젝트 커밋하기 전에 보안 검토해 줘', checked=D, used=False),
 
  dict(slug='code-review', cat='코드 검토', aud=['builder'], tags=['코드 리뷰', 'PR', '풀 리퀘스트', '버그 찾기', '깃허브', '공식'],

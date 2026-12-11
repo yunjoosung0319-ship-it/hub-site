@@ -4,12 +4,12 @@
   "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "anatomy": {
-  "date": "2026-12-04",
-  "note": "README·LICENSE 확인"
+  "date": "2026-12-11",
+  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
  },
  "auto-editor": {
-  "date": "2026-12-04",
-  "note": "README 전체 확인, auto-editor는 테스트 영상으로 실행"
+  "date": "2026-12-11",
+  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
  },
  "autoclip": {
   "date": "2026-12-08",
@@ -20,8 +20,8 @@
   "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "blueprint": {
-  "date": "2026-12-04",
-  "note": "README 전체 확인, auto-editor는 테스트 영상으로 실행"
+  "date": "2026-12-11",
+  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
  },
  "canva": {
   "date": "2026-12-10",
@@ -84,8 +84,12 @@
   "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "earshot": {
-  "date": "2026-12-04",
-  "note": "맥에서 설치·make·rank 실행"
+  "date": "2026-12-11",
+  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+ },
+ "explainer-video": {
+  "date": "2026-12-11",
+  "note": "12-11 새 카드: README·LICENSE·marketplace.json·SKILL.md·TTS 가이드 읽고 작성"
  },
  "feature-dev": {
   "date": "2026-12-10",
@@ -140,8 +144,8 @@
   "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "lemo-opuscar": {
-  "date": "2026-12-04",
-  "note": "README·LICENSE 확인"
+  "date": "2026-12-11",
+  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
  },
  "make-the-film": {
   "date": "2026-12-05",
@@ -160,8 +164,8 @@
   "note": "12-05 새 카드: README·LICENSE 처음부터 읽고 작성"
  },
  "pixelfx": {
-  "date": "2026-12-04",
-  "note": "README·LICENSE 확인"
+  "date": "2026-12-11",
+  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
  },
  "playground": {
   "date": "2026-12-10",
@@ -192,8 +196,8 @@
   "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "rea-video": {
-  "date": "2026-12-04",
-  "note": "README 전체·LICENSE 확인"
+  "date": "2026-12-11",
+  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
  },
  "remotion": {
   "date": "2026-12-10",
@@ -248,15 +252,15 @@
   "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "unslop": {
-  "date": "2026-12-04",
-  "note": "README 전체·LICENSE 확인"
+  "date": "2026-12-11",
+  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
  },
  "vercel": {
   "date": "2026-12-10",
   "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "watch": {
-  "date": "2026-12-04",
-  "note": "README 전체·hooks·scripts 확인, 로컬 파일로 실행"
+  "date": "2026-12-11",
+  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
  }
 }

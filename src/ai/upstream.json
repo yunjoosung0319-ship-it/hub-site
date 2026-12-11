@@ -1,386 +1,398 @@
 {
  "impeccable": {
-  "readme": "3d10239de9cb48fa",
+  "readme": "081d789a96f79c92",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "last30days": {
   "readme": "c169817a7a9a4bbc",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "hyperframes": {
   "readme": "f13e79be0176342e",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "claudex-loop": {
   "readme": "53b4118f5a0cad86",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "playwright-mcp": {
   "readme": "678becd8ab1f5aed",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "document-skills": {
   "readme": "1fca448ca17ccf90",
   "entry": "57e095d862c9dc28",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "claude-code-setup": {
   "readme": "03338a6d1b353490",
   "entry": "a949f85cc01f5153",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "skill-creator": {
   "readme": "6692d88192f72ac3",
   "entry": "65e03eda4fc0118d",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "claude-md-management": {
   "readme": "8abcb9ae663f21f0",
   "entry": "bea864472e2b415f",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "learning-output-style": {
   "readme": "3148b3552ce12e2e",
   "entry": "7ee9ec84cc2cf22e",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "productivity": {
   "readme": "9f15b6eb63ec6e3f",
   "entry": "286e3ed100ba07a7",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "notion": {
   "readme": "ccb0a19a2516127f",
   "entry": "4caa77a80b99f4c7",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "marketing": {
   "readme": "fbb0f36f1c1c1d58",
   "entry": "cb974d8614d96425",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "frontend-design": {
   "readme": "5351137ecb2c5adf",
   "entry": "48d730e3e0a5204a",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "figma": {
   "readme": "0eedb3e68cdf8151",
   "entry": "5dc3a76d1a2c57e4",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "canva": {
-  "readme": "6949d904f38d5473",
+  "readme": "4206cec132c1df49",
   "entry": "f8cc0ba4528dc6e8",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "kwp-design": {
   "readme": "77d23b951d0b8260",
   "entry": "85ad084a414fe814",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "adobe-for-creativity": {
   "readme": "4698c0937d3ab742",
   "entry": "eb7a3406f12f71c3",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "remotion": {
   "readme": "f9a499940b6a8ac6",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "runway-api": {
   "readme": "efdaabc2595f8aa2",
   "entry": "4313a6eb37f01308",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "unity": {
   "readme": "03f5452bb491493b",
   "entry": "39504c512f269072",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "unreal-engine": {
   "readme": "483693ad0e14d027",
   "entry": "799480115ffb068c",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "godot-mcp": {
   "readme": "0a1462ae17b5a11c",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "blender-mcp": {
   "readme": "64f742bebbb050e5",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "superpowers": {
   "readme": "79f29f50c735862d",
   "entry": "773b4225c4bab58c",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "context7": {
   "readme": "a23306f5d9a04eb8",
   "entry": "7385cafbc43c55d8",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "security-guidance": {
-  "readme": "4993fc93ab5441af",
-  "entry": "3673833db10684a4",
+  "readme": "c6dc51cf394c3915",
+  "entry": "3e2a45c0714ed780",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "code-review": {
   "readme": "8ba1b98f4537d703",
   "entry": "f3be08d7ab8bf0f7",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "feature-dev": {
   "readme": "6c304db2b1052f14",
   "entry": "bbd6d886cd6405b1",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "commit-commands": {
   "readme": "6d8becf41d1b85ad",
   "entry": "7c1f7bbb5ac22628",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "ralph-loop": {
   "readme": "ac7160078edef11c",
   "entry": "ff5c4383ebd76cf0",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "playwright-cli": {
-  "readme": "5b4f1d4a4605ccf7",
+  "readme": "2b83bb5c9b8ad848",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "chrome-devtools-mcp": {
   "readme": "aff576ced5b626e0",
   "entry": "002d85c403ff4c76",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "supabase": {
   "readme": "4bf52d05b6f56502",
   "entry": "7f4260511a6b3766",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "vercel": {
   "readme": "ba5ae1f8cbca33d9",
   "entry": "ea13fe4496930aba",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "cloudflare": {
   "readme": "e4b84ccc2e05d0aa",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "humanizer": {
   "readme": "21b8a7319c3b3180",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "ui-ux-pro-max": {
   "readme": "3c089324f7219ccf",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "tubealfred-youtube": {
   "readme": "801d3b18225f721c",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "telegram": {
   "readme": "dc0acf9f6d784e71",
   "entry": "2d1eaf568a6d7c67",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "github": {
-  "readme": "3e7c66e0cb749806",
+  "readme": "28b6dd63f45d2513",
   "entry": "7a95f0ef945a4369",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "code-simplifier": {
   "readme": "2a51e8d210580d9f",
   "entry": "9302604fc5478ead",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "pr-review-toolkit": {
   "readme": "364cb1d46aa64a01",
   "entry": "a9225bea67545c6c",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "code-lsp": {
   "readme": "adeb3592417e4b8f",
   "entry": "3050218ff0a48db9",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "playground": {
   "readme": "37b39ef813524c62",
   "entry": "8c0c8efc01570f25",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "hookify": {
   "readme": "976542a7e018465e",
   "entry": "b7c6d2d6cc489a7d",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "plugin-dev": {
   "readme": "3b2c268c85f34e7b",
   "entry": "9b0698fddeb205dd",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "session-report": {
   "readme": "ef0fbc4259a41b7f",
   "entry": "02f1a91660812606",
   "listed": true,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "watch": {
   "readme": "174900fd8712bb5f",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "auto-editor": {
   "readme": "16d6e54f564302f0",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "blueprint": {
   "readme": "836c095b310c4dc7",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "earshot": {
   "readme": "ccea9fa0a0efc3b9",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "rea-video": {
   "readme": "8e7f28e7f2fb85f2",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "unslop": {
-  "readme": "9fabffee59c2240e",
+  "readme": "c6ee9cb274bfc5a2",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "lemo-opuscar": {
   "readme": "66d5470cc2f02ff7",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "pixelfx": {
   "readme": "3efaa774a326170d",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "anatomy": {
   "readme": "a1bc269d3d1b75a2",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "pixelcore": {
   "readme": "001562c36776f23a",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "make-the-film": {
   "readme": "3e527dcd58c35e26",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "ibelick-skills": {
   "readme": "7264b5de49956a13",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "clipy-watch": {
   "readme": "b0d943a9e2b50588",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "diagram-design": {
-  "readme": "d8f9be04a76c4fbd",
+  "readme": "d55e727b28f55644",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "autoclip": {
-  "readme": "ea681b1bc58a4eaf",
+  "readme": "b3cc3c063118b954",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
  },
  "cli-anything": {
   "readme": "24669c9549ad753b",
   "entry": null,
   "listed": null,
-  "verified": "2026-12-10"
+  "verified": "2026-12-11"
+ },
+ "sprite-stacking": {
+  "readme": "af2b31d1dbef84fb",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-11"
+ },
+ "explainer-video": {
+  "readme": "05b30a5eb887524d",
+  "entry": null,
+  "listed": null,
+  "verified": "2026-12-11"
  }
 }
