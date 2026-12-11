@@ -162,7 +162,7 @@ details summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:.85
 
 <!-- 한마디 -->
 <section class="card" id="qt">
-  <h2><span>오늘의 한마디</span><button id="qt-next" type="button">다른 문장</button></h2>
+  <h2><span>오늘의 한마디</span><span><button id="qt-copy" type="button">복사</button> <button id="qt-next" type="button">다른 문장</button></span></h2>
   <blockquote class="quote" id="qt-text"></blockquote>
   <div class="src" id="qt-src"></div>
 </section>
@@ -575,6 +575,12 @@ const doy = Math.floor((Date.UTC(Y,M-1,D) - Date.UTC(Y,0,0)) / 864e5);
 let qi = mod(doy * 7 + Y, QUOTES.length);
 function showQuote(){ const q = QUOTES[qi]; $("#qt-text").textContent = q[0]; $("#qt-src").textContent = "— " + q[1]; }
 $("#qt-next").onclick = () => { qi = mod(qi + 1, QUOTES.length); showQuote(); };
+$("#qt-copy").onclick = async () => {
+  const q = QUOTES[qi], txt = `${q[0]}\n— ${q[1]}\n\n오늘 한 장 https://yoonjoosung.com/today/`, btn = $("#qt-copy");
+  try { await navigator.clipboard.writeText(txt); btn.textContent = "복사됨 ✓"; }
+  catch(e){ btn.textContent = "복사 안 됨"; }
+  setTimeout(() => btn.textContent = "복사", 1600);
+};
 showQuote();
 
 /* ---------- 뉴스 ---------- */
