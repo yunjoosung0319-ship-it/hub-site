@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "official": [
 {
 "name": "frontend-design",
@@ -1471,15 +1471,6 @@
 "av": false
 },
 {
-"name": "vibe-prospecting",
-"desc": "Vibe Prospecting connects Claude to live B2B company and contact data so users can search, match, enrich, filter, and export prospects at scale. It turns natural-language requests into structured GTM workflows for lead generation, CRM enrichment, company research, executive discovery, and multi-step",
-"cat": "productivity",
-"url": "https://github.com/explorium-ai/vibeprospecting-plugin",
-"by": "vibeprospecting.ai",
-"installs": 902,
-"av": true
-},
-{
 "name": "unreal-engine-skills-for-claude-code",
 "desc": "Control Unreal Editor directly from Claude Code via MCP. Hundreds of tools exposed via Unreal's ToolsetRegistry across 30+ toolsets: actors, blueprints, materials, Niagara, Control Rigs, Sequencer, State Trees, widgets, Gameplay Ability System, automation testing, and more.",
 "cat": "development",
@@ -2604,6 +2595,13 @@
 "cat": "security",
 "url": "https://github.com/VantaInc/vanta-mcp-plugin",
 "by": "Vanta"
+},
+{
+"name": "vibe-prospecting",
+"desc": "Vibe Prospecting connects Claude to live B2B company and contact data so users can search, match, enrich, filter, and export prospects at scale. It turns natural-language requests into structured GTM workflows for lead generation, CRM enrichment, company research, executive discovery, and multi-step",
+"cat": "productivity",
+"url": "https://github.com/explorium-ai/vibeprospecting-plugin",
+"by": "vibeprospecting.ai"
 },
 {
 "name": "xcode",

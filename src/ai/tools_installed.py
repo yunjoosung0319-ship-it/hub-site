@@ -492,6 +492,20 @@ INSTALLED = [
           ('warn', '12월 9일에 공개된 새 저장소예요.')],
   install=[('Claude Code에서', '/plugin marketplace add Jaksenc/icon-design\n/plugin install icon-design@icon-design', '')],
   first_try='yoonjoosung.com 허브 타일에 쓸 아이콘 6개(음악·인테리어·AI 뉴스·오늘 한 장·게임·계산기)를 같은 스타일로 그려 줘', checked='2026-12-12', used=False),
+ dict(slug='blender-skills', cat='3D·게임 에셋', aud=['game', 'design'],
+  tags=['블렌더', 'Blender', '3D', '모델링', '렌더링', '게임 에셋'],
+  name='Blender Agent Skills', kind='스킬 · 플러그인', verdict='try',
+  maker='EL4CTEO (개인 개발자)', repo='EL4CTEO/blender-skills', site='https://github.com/EL4CTEO/blender-skills', license='MIT', cost='무료',
+  one='Claude가 블렌더를 화면 없이(헤드리스) 돌려서 3D 모델링·재질·렌더를 대신 해 주는 스킬 모음.',
+  what=['스킬 32개와 헤드리스 도구 45개가 들어 있어요. 블렌더를 직접 열지 않고도 "의자 모델 만들고 렌더해 줘"처럼 시킬 수 있어요(README 기준).',
+        '원하면 블렌더 MCP 연결로 열려 있는 블렌더 화면과 함께 쓸 수도 있어요(선택 사항).'],
+  for_whom=['블렌더를 배우기 전에 3D 결과물을 먼저 뽑아 보고 싶은 사람', '웹 게임·썸네일에 쓸 간단한 3D 에셋이 필요한 사람'],
+  not_for=['블렌더가 컴퓨터에 없는 사람(먼저 설치해야 해요)', '정교한 캐릭터 모델링을 기대하는 경우'],
+  needs=['Blender 5.2 LTS 또는 5.3', 'Python 3.9 이상(추가 패키지 없음)'],
+  safety=[('ok', 'MIT 오픈소스이고 플러그인에 훅·MCP 서버 설정이 없어요. 유료 키나 사용 기록 전송 문구도 찾지 못했어요.'),
+          ('warn', '블렌더에서 파이썬 스크립트를 실행하는 방식이라, 처음엔 새 폴더에서 시험해 보세요.')],
+  install=[('Claude Code에서', '/plugin marketplace add EL4CTEO/blender-skills\n/plugin install blender-agent-skills@blender-agent-skills', '')],
+  first_try='blender-agent-skills로 낮은 폴리곤 나무 한 그루를 만들고 정면에서 PNG로 렌더해 줘', checked='2026-12-13', used=False),
 ]
 
 # 기존 도구 중 주성이 깔아 둔 것
