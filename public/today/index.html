@@ -530,7 +530,15 @@ function renderDay(p, c){
     ${mbtiLine}${bloodLine}
     <div class="lucky"><span><i class="dot" style="background:${L.hex}"></i>행운의 색 ${L.c}</span><span>행운의 숫자 ${L.n[Math.floor(r()*2)]}</span><span>좋은 방향 ${L.d}</span></div>`;
 }
-function renderYear(p, c){
+function yearCountdown(){
+  const today = Date.UTC(Y, M-1, D), ny = Date.UTC(2027,0,1), ipchun = Date.UTC(2027,1,4);
+  const d1 = Math.round((ny - today)/864e5), d2 = Math.round((ipchun - today)/864e5);
+  if (d2 <= 0) return "";
+  const a = d1 > 0 ? `2027년 새해까지 <b>${d1}일</b>` : d1 === 0 ? `<b>오늘 2027년 새해</b>예요` : `2027년 새해 ${1-d1}일째`;
+  return `<p class="small" style="margin:0 0 10px">🗓️ ${a} · 사주에서 정미년이 시작되는 입춘(2월 4일)까지 ${d2}일</p>`;
+}
+function renderYear(p, c){ renderYear0(p, c); $("#ft-year").insertAdjacentHTML("afterbegin", yearCountdown()); }
+function renderYear0(p, c){
   const el = $("#ft-year");
   if (!c){ el.innerHTML = `<p class="big-line">2027년은 정미년(丁未年), 붉은 양의 해예요.</p><p>천간의 정화(丁火)는 촛불처럼 은은한 불, 지지의 미토(未土)는 여름 끝의 따뜻한 흙이에요. 생년월일을 넣으면 내 사주와 2027년이 어떻게 만나는지 풀어 드려요.</p><button class="btn ghost" type="button" onclick="document.getElementById('me').scrollIntoView({behavior:'smooth'})">생년월일 넣으러 가기</button>`; return; }
   const god = tenGod(c.dm, 3); // 丁
