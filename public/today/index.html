@@ -8,7 +8,8 @@
 <meta name="description" content="내 위치 날씨와 미세먼지, 2027 정미년 신년운세, 오늘의 운세, 문학 속 한마디, 오늘의 이슈, 로또 회차를 휴대폰 한 화면에서.">
 <meta property="og:title" content="오늘 한 장 · 날씨·운세·이슈 한 번에">
 <meta property="og:description" content="아침에 한 번 열어 보는 나만의 하루 카드. 회원가입 없음, 입력한 정보는 내 휴대폰에만 저장돼요.">
-<meta name="theme-color" content="#F6F1E9">
+<meta name="theme-color" content="#F6F1E9" id="tc">
+<script>try{var t=localStorage.getItem("today:theme");if(t){t=JSON.parse(t);if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}}catch(e){}</script>
 <link rel="manifest" href="/today/manifest.json">
 <link rel="apple-touch-icon" href="/today/icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -113,6 +114,7 @@ details summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:.85
   <span class="ilji" id="ilji"></span>
   <button class="share" id="share" type="button">↗ 친구에게 보내기</button>
   <button class="share hide" id="install" type="button">📲 홈 화면에 추가</button>
+  <button class="share" id="theme" type="button" aria-label="화면 밝기 바꾸기"></button>
   <p class="tip hide" id="ios-tip">사파리 아래쪽 공유 버튼(□↑)을 누르고 「홈 화면에 추가」를 고르면 앱처럼 매일 바로 열 수 있어요.</p>
 </header>
 
@@ -675,6 +677,16 @@ function renderLottoPick(p){
     <p class="tiny muted" style="margin:10px 0 0">솔직한 이야기: 어떤 방법으로 고른 번호든 1등 확률은 똑같이 8,145,060분의 1이에요. 통계나 생일로 확률을 올릴 수는 없어요. 판매액의 약 절반만 당첨금으로 돌아오니, 재미로 즐길 만큼만 사세요.</p>`;
   $("#lt-again").onclick = () => { const s = new Set(); const rr = Math.random; while (s.size < 6) s.add(1 + Math.floor(rr()*45)); const n = [...s].sort((a,b)=>a-b); box.querySelector("div[style]").innerHTML = balls(n); };
 }
+
+/* ---------- 밝은/어두운 화면 ---------- */
+(function(){
+  const root = document.documentElement, btn = $("#theme"), mq = matchMedia("(prefers-color-scheme: dark)");
+  const isDark = () => root.dataset.theme ? root.dataset.theme === "dark" : mq.matches;
+  const paint = () => { const d = isDark(); btn.textContent = d ? "☀️ 밝게 보기" : "🌙 어둡게 보기"; $("#tc").content = d ? "#15120F" : "#F6F1E9"; };
+  btn.onclick = () => { root.dataset.theme = isDark() ? "light" : "dark"; store.set("theme", root.dataset.theme); paint(); };
+  mq.addEventListener && mq.addEventListener("change", paint);
+  paint();
+})();
 
 /* ---------- 공유 ---------- */
 $("#share").onclick = async () => {
