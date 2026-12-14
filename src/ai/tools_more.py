@@ -443,7 +443,7 @@ MORE = [
 
 # 기존 5개 도구에 붙일 대상·태그
 EXTRA = {
- 'impeccable': dict(changes=[('2026-12-05', 'README 설치 명령이 다시 npx impeccable install 로 돌아왔고 "계정 필요 없음"이 적혔어요. 카드 설치 방식은 그대로.'), ('2026-12-04', 'README 첫 설치 명령이 npx impeccable login 으로 바뀜. 로그인이 무엇에 쓰이는지는 README에 설명이 없고, npx impeccable install 도 그대로 된다고 적혀 있어서 카드에는 install 방식을 유지.')], used=True, used_note=['2026-12-03 주성AI 작업 공간(클라우드)에 설치해서 우리 사이트 3곳에 탐지기(detect)를 돌려 봤어요. 허브 사이트 27건, 인테리어 사이트 51건, 음악 사이트 1건이 나왔어요.',
+ 'impeccable': dict(changes=[('2026-12-14', '사용 통계를 설치 때 묻던 방식에서, 새 디자인을 처음 시작할 때 한 번 묻고 답하기 전엔 아무것도 보내지 않는 방식으로 바뀌었어요. 꺼도 디자인 방향 목록은 그대로 받아요. 카드 안전 문구 갱신.'), ('2026-12-13', '디자인 탐지 규칙이 62개→63개로 늘고 설치 안내가 바뀌었어요. 카드 설치 방식은 그대로.'), ('2026-12-05', 'README 설치 명령이 다시 npx impeccable install 로 돌아왔고 "계정 필요 없음"이 적혔어요. 카드 설치 방식은 그대로.'), ('2026-12-04', 'README 첫 설치 명령이 npx impeccable login 으로 바뀜. 로그인이 무엇에 쓰이는지는 README에 설명이 없고, npx impeccable install 도 그대로 된다고 적혀 있어서 카드에는 install 방식을 유지.')], used=True, used_note=['2026-12-03 주성AI 작업 공간(클라우드)에 설치해서 우리 사이트 3곳에 탐지기(detect)를 돌려 봤어요. 허브 사이트 27건, 인테리어 사이트 51건, 음악 사이트 1건이 나왔어요.',
    '가장 많이 걸린 건 글자 대비 부족과 "크림색 배경" 같은 AI 티 패턴이었어요. 우리 사이트도 크림색 배경이라 실제로 걸렸어요.',
    '설치는 claude plugin marketplace add pbakaus/impeccable 다음 claude plugin install impeccable@impeccable 로 30초 안에 됐어요. 통계는 DO_NOT_TRACK=1 로 끄고 썼어요.'],
    aud=['design', 'builder'], tags=['디자인 다듬기', 'AI 티', 'UI 점검', '접근성', '웹디자인', '랜딩페이지', '폴리시']),

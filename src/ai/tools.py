@@ -23,7 +23,7 @@ TOOLS = [
   needs=['Node.js (npx 설치용)', 'Claude Code (Cursor, Codex 등도 지원)'],
   safety=[
    ('ok', '오픈소스(Apache 2.0)라 코드 전체가 공개돼 있어요. Anthropic의 공식 frontend-design 스킬에서 출발했다고 밝히고 있어요.'),
-   ('warn', '익명 사용 통계가 기본으로 켜져 있어요. 어떤 디자인 방향을 골랐는지만 보내고 코드·파일은 안 보낸다고 하지만, 끄려면 <code>npx impeccable telemetry off</code>를 실행하세요.'),
+   ('warn', '새 디자인을 처음 시작할 때 익명 사용 통계(어떤 디자인 방향을 골랐는지)를 보낼지 한 번 물어요. 코드·파일은 안 보낸다고 하고, 끄려면 <code>npx impeccable telemetry off</code>. 하루 한 번 업데이트 확인은 따로 돌아서 <code>IMPECCABLE_NO_UPDATE_CHECK=1</code>로 꺼요.'),
    ('warn', '설치할 때 "디자인 훅"을 권해요. 훅은 AI 승인 없이 자동으로 실행되는 명령이라, 처음 실행 때 엔진 파일을 내려받아요. 무엇이 설치됐는지 한 번 확인하세요.'),
    ('warn', 'live 모드는 내 컴퓨터의 개발 서버에서만 쓰라고 안내해요. 실제 공개 사이트에 붙이지 마세요.'),
   ],
