@@ -438,7 +438,8 @@ MORE = [
   safety=[('ok', 'Cloudflare 공식 저장소예요.'),
           ('warn', 'MCP 서버를 연결하면 Claude가 내 Cloudflare 계정 설정을 바꿀 수 있어요. 도메인 DNS 같은 건 변경 전에 확인하세요.')],
   install=[('Claude Code에서', '/plugin marketplace add cloudflare/skills\n/plugin install cloudflare@cloudflare', '')],
-  first_try='Cloudflare Workers로 방문자 수 세는 API 만들어 줘', checked=D, used=False),
+  first_try='Cloudflare Workers로 방문자 수 세는 API 만들어 줘', checked=D, used=False,
+  changes=[('2026-12-15', 'README가 새 Cloudflare CLI(cf) 1.0을 새·기존 프로젝트 모두의 기본 도구로 권하고, Wrangler는 아직 옮기지 않은 프로젝트용으로 안내하도록 바뀌었어요. 설치 명령은 그대로.')]),
 ]
 
 # 기존 5개 도구에 붙일 대상·태그

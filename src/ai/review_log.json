@@ -12,8 +12,8 @@
   "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
  },
  "autoclip": {
-  "date": "2026-12-08",
-  "note": "12-08 새 카드: README·LICENSE·plugin.json·.mcp.json·MCP 문서 읽고 작성"
+  "date": "2026-12-15",
+  "note": "12-15 README 재독, 설치 명령·MIT·서명 문구 원문 일치"
  },
  "blender-mcp": {
   "date": "2026-12-10",
@@ -80,8 +80,8 @@
   "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "diagram-design": {
-  "date": "2026-12-08",
-  "note": "12-08 새 카드: README·LICENSE·plugin.json·.mcp.json·MCP 문서 읽고 작성"
+  "date": "2026-12-15",
+  "note": "12-15 README 재독, 설치 명령·MIT·서명 문구 원문 일치"
  },
  "document-skills": {
   "date": "2026-12-10",
@@ -206,6 +206,10 @@
  "rea-video": {
   "date": "2026-12-11",
   "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+ },
+ "reanimate": {
+  "date": "2026-12-15",
+  "note": "12-15 신규 카드, README·LICENSE·setup.sh·package.json 원문 확인"
  },
  "remotion": {
   "date": "2026-12-10",
