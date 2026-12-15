@@ -449,13 +449,23 @@ async function loadWeather(lat, lon, placeHint){
       <div class="tip">${wxTip(cur, dl, pm25)}</div>
       <div class="tiny" style="margin-top:8px">🌅 일출 ${(dl.sunrise[0]||"").slice(11,16)} · 🌇 일몰 ${(dl.sunset[0]||"").slice(11,16)} · 자외선 ${uvLabel(dl.uv_index_max[0])}</div>
       <div class="tiny muted" style="margin-top:8px">내일 ${Math.round(dl.temperature_2m_max[1])}° / ${Math.round(dl.temperature_2m_min[1])}° · 강수 ${dl.precipitation_probability_max[1] ?? 0}% · 미세먼지는 위성·모델 추정값이라 에어코리아 측정값과 다를 수 있어요.</div>`;
+    const saveWx = () => store.set("wxLast", { h: body.innerHTML, t: Date.now() });
+    saveWx();
     if (!placeHint){
       fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=ko`).then(r => r.json()).then(g => {
         const n = [g.principalSubdivision, g.city || g.locality].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).join(" ");
-        if (n && $("#wx-place")) $("#wx-place").textContent = "📍 " + n;
+        if (n && $("#wx-place") && my === wxReq) { $("#wx-place").textContent = "📍 " + n; saveWx(); }
       }).catch(()=>{});
     }
   } catch(e){
+    if (my !== wxReq) return;
+    const last = store.get("wxLast", null);
+    if (last && last.h && Date.now() - last.t < 6 * 36e5){
+      const at = new Date(last.t);
+      body.className = "";
+      body.innerHTML = `<p class="tiny" style="margin:0 0 8px;color:var(--warn)">⚠️ 지금은 새 날씨를 못 받아서 ${at.getHours()}:${String(at.getMinutes()).padStart(2,"0")}에 받은 날씨를 보여 드려요.</p>` + last.h;
+      return;
+    }
     body.className = "skeleton";
     body.innerHTML = `날씨를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.`;
   }
