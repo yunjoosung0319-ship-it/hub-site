@@ -48,8 +48,8 @@
   "note": "12-10 주간 재검토: 현재 README에 카드 설치 명령이 그대로 있는지 자동 대조 + 지난 7일 README 변경 diff 확인(카드 영향 없음)"
  },
  "cli-anything": {
-  "date": "2026-12-09",
-  "note": "12-09 새 카드: README·플러그인 README·marketplace.json 읽고 작성"
+  "date": "2026-12-16",
+  "note": "12-16 README·LICENSE 재확인, 설치 명령 유효(마켓 이름 cli-anything)"
  },
  "clipy-watch": {
   "date": "2026-12-10",
@@ -234,6 +234,10 @@
  "sprite-stacking": {
   "date": "2026-12-10",
   "note": "12-10 새 카드: README·LICENSE 읽고 작성"
+ },
+ "stack-diagram": {
+  "date": "2026-12-16",
+  "note": "12-16 신규 카드, README·LICENSE 원문 확인"
  },
  "supabase": {
   "date": "2026-12-10",

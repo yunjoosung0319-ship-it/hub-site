@@ -456,6 +456,6 @@ EXTRA = {
    '쓴 명령: npx hyperframes@latest init 이름 --non-interactive --resolution portrait → index.html 수정 → npx hyperframes@latest render -o out.mp4',
    'HeyGen 클라우드 렌더, AI 생성(/media-use), 유료 Studio는 쓰지 않았어요. 통계는 HYPERFRAMES_NO_TELEMETRY=1 로 껐어요.'],
    aud=['video'], tags=['영상 만들기', '모션그래픽', '쇼츠', '인트로', 'HTML 영상', 'HeyGen', 'MP4']),
- 'claudex-loop': dict(aud=['builder'], tags=['교차 검토', 'Codex', 'OpenAI', '계획 검토', '코드 리뷰']),
+ 'claudex-loop': dict(aud=['builder'], tags=['교차 검토', 'Codex', 'Gemini', 'Council', '계획 검토', '코드 리뷰']),
  'playwright-mcp': dict(aud=['builder'], tags=['브라우저', '웹 테스트', '자동화', 'Playwright', '마이크로소프트', 'MCP']),
 }
