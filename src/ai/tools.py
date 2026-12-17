@@ -85,7 +85,7 @@ TOOLS = [
  ),
  dict(
   slug='claudex-loop', cat='코드 검토', name='Council (옛 이름 Claudex Loop)', kind='스킬 · 플러그인', verdict='cond',
-  maker='Chase AI (개인 유튜버)', repo='chaseai-yt/claudex-loop', site='',
+  maker='Chase AI (개인 유튜버)', repo='chaseai-yt/council', site='',
   license='MIT', cost='무료 (단, Codex나 Gemini 같은 다른 AI 계정이 하나 이상 필요)',
   one='Claude가 짠 계획과 코드를 다른 회사 AI(Codex·Gemini)가 한 번 더 검토하게 하는 교차 검토 도구. 12월에 이름이 Council로 바뀌었어요.',
   what=['한 번 묻기, 주고받기, 넘겨주기, 전체 반복(계획 → 다른 AI 검토 → 구현 → 최종 점검) 네 단계 중 골라 써요. 한 AI가 놓친 걸 다른 AI가 잡게 하는 방식이고, 결정은 내가 해요.',
@@ -101,12 +101,12 @@ TOOLS = [
    ('warn', '개인 유튜버가 만든 도구예요. README 끝에 제작자의 유료 강의 링크가 있지만 도구 자체는 무료예요.'),
   ],
   install=[
-   ('Claude Code 플러그인으로', '/plugin marketplace add chaseai-yt/claudex-loop\n/plugin install claudex-loop@claudex-loop', ''),
+   ('Claude Code 플러그인으로', '/plugin marketplace add chaseai-yt/council\n/plugin install claudex-loop@claudex-loop', ''),
    ('설치 전 확인', 'codex --version\nclaude --version', '다른 AI 도구(codex 또는 agy) 하나 이상이 로그인돼 있어야 해요.'),
   ],
   first_try='/claudex-loop:council 이 계획을 Codex한테 한 번 검토받아 줘',
   checked='2026-12-03', used=False,
-  changes=[('2026-12-16', '이름이 Council로 바뀌고(플러그인 이름·설치 명령은 그대로) Gemini(Antigravity)도 검토 AI로 쓸 수 있게 됐어요. 다른 AI는 하나만 있어도 돼요. 카드 설명·준비물·첫 명령을 새 README에 맞춰 고쳤어요.')],
+  changes=[('2026-12-17', '저장소 주소가 chaseai-yt/council로 바뀌어서 마켓 추가 명령을 새 주소로 고쳤어요. 설치 이름(claudex-loop@claudex-loop)은 README 안내대로 그대로예요.'), ('2026-12-16', '이름이 Council로 바뀌고(플러그인 이름·설치 명령은 그대로) Gemini(Antigravity)도 검토 AI로 쓸 수 있게 됐어요. 다른 AI는 하나만 있어도 돼요. 카드 설명·준비물·첫 명령을 새 README에 맞춰 고쳤어요.')],
  ),
  dict(
   slug='playwright-mcp', cat='브라우저 자동화', name='Playwright MCP', kind='MCP 서버', verdict='skip',

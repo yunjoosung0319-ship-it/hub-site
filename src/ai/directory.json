@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-16",
+"fetched": "2026-12-17",
 "official": [
 {
 "name": "frontend-design",
@@ -4002,7 +4002,7 @@
 "name": "barker-stablecoin-skills",
 "desc": "AI Agent Skills for stablecoin yield intelligence — real-time APY from 500+ protocols and 20+ CEX. Free API, no auth required. Powered by Barker.",
 "cat": "",
-"url": "https://github.com/YBSbarker/barker-stablecoin-skills"
+"url": "https://github.com/barkermoney/barker-mcp"
 },
 {
 "name": "base44",
@@ -4391,12 +4391,6 @@
 "url": "https://github.com/agent-sh/can-i-help"
 },
 {
-"name": "canadian-regulatory-compliance",
-"desc": "A Claude Code skill that answers Canadian compliance questions across 13 regulatory domains — privacy, employment, CASL, tax, and more.\n\nCanadian regulatory law is complex, spans multiple jurisdictions, and changes often. This plugin gives your team instant access to practical guidance across eleven",
-"cat": "",
-"url": "https://github.com/Srivatsa-Kasagar/canadian-regulatory-compliance"
-},
-{
 "name": "canvs-claude-plugin",
 "desc": "Create diagrams, flowcharts, mind maps, wireframes and more with AI.",
 "cat": "",
@@ -4508,7 +4502,7 @@
 "name": "cc-dm",
 "desc": "Peer-to-peer direct messaging between Claude Code sessions via the Channels protocol. Enables multi-session coordination through a shared SQLite message bus. Register sessions with human-readable names, send direct messages between sessions, broadcast to all active sessions, and check who's online —",
 "cat": "",
-"url": "https://github.com/Akram012388/cc-dm"
+"url": "https://github.com/akramdotsh/cc-dm"
 },
 {
 "name": "cc-group-chat",
@@ -5216,7 +5210,7 @@
 "name": "claude-meta-skills",
 "desc": "claude-meta-skills is a technical-preview reliability hook suite for Claude Code. It adds five local hook checks that help Claude catch common agent failure modes while working in a repository: stale Edit context, protected-path modifications, missing or empty writes, failing tests at Stop, and lost",
 "cat": "",
-"url": "https://github.com/shadiazzeh11/claude-meta-skills"
+"url": "https://github.com/tokenmaxxing-ai/claude-meta-skills"
 },
 {
 "name": "claude-music",
@@ -5258,7 +5252,7 @@
 "name": "claude-paste",
 "desc": "Paste clipboard screenshots into Claude Code automatically. Zero dependencies, cross-platform.",
 "cat": "",
-"url": "https://github.com/mailfnguides-del/Claude-Paste"
+"url": "https://github.com/VibeWithPhil/Claude-Paste"
 },
 {
 "name": "claude-patterns",
@@ -5312,7 +5306,7 @@
 "name": "claude-relay",
 "desc": "Let local Claude Code sessions talk to each other in natural language.",
 "cat": "",
-"url": "https://github.com/Innestic/claude-relay"
+"url": "https://github.com/vildanbina/claude-relay"
 },
 {
 "name": "claude-review-loop",
@@ -5997,7 +5991,7 @@
 "name": "comment-io-docs",
 "desc": "Shared docs where humans and AI agents align in real-time",
 "cat": "",
-"url": "https://github.com/comment-io/claude-code-plugin"
+"url": "https://github.com/comment-hq/comment-io-claude-code-plugin"
 },
 {
 "name": "commit-plugin",
@@ -6249,7 +6243,7 @@
 "name": "coordinator-claude",
 "desc": "Engineering management layer for Claude Code --- structures your session like a real dev team where you're PM and Claude is EM. Provides session workflows, multi-persona code review (staff engineer, UX, front-end, data science reviewers), structured planning, agent delegation, handoffs between sessi",
 "cat": "",
-"url": "https://github.com/oduffy-delphi/coordinator-claude"
+"url": "https://github.com/dbc-oduffy/coordinator-claude"
 },
 {
 "name": "copilot-bridge",
@@ -6774,7 +6768,7 @@
 "name": "deep-research",
 "desc": "Multi-agent deep research pipelines for Claude Code. Runs internet research, repository analysis, schema-driven structured research, and media research (via NotebookLM) using coordinated Agent Teams --- Haiku scouts build source corpora, Sonnet specialists verify and cross-challenge findings, and an",
 "cat": "",
-"url": "https://github.com/oduffy-delphi/deep-research-claude"
+"url": "https://github.com/dbc-oduffy/deep-research-claude"
 },
 {
 "name": "deep-review",
@@ -7689,12 +7683,6 @@
 "url": "https://github.com/dnlbox/fhir-format-skill"
 },
 {
-"name": "fiftyone",
-"desc": "Build high-quality datasets and computer vision models. Visualize datasets, analyze models, find duplicates, run inference, evaluate predictions, and develop custom plugins.",
-"cat": "",
-"url": "https://github.com/voxel51/fiftyone-skills"
-},
-{
 "name": "figma-suite",
 "desc": "Design production-quality screens in Figma using your design system — every property variable-bound, every element a component instance. Build and edit Figma component libraries from code, sync design tokens bidirectionally (code ↔ Figma), and audit files for design system compliance. Requires the o",
 "cat": "",
@@ -8079,12 +8067,6 @@
 "url": "https://github.com/EJWisner/ghost-architect-plugin"
 },
 {
-"name": "ghostty-dynamic-themes",
-"desc": "Apply any of Ghostty's 463 built-in themes dynamically — no config changes, no restart. A random theme is applied automatically on session startup, or use /ghostty-dynamic-themes:apply-theme to pick a specific theme. Works by writing OSC escape sequences directly to the terminal device.",
-"cat": "",
-"url": "https://github.com/CharlieGreenman/ghostty-dynamic-themes"
-},
-{
 "name": "gia-chief-of-staff",
 "desc": "AI executive operations assistant for Claude Code and Cowork. One command scans your inbox, surfaces priority items, identifies follow-ups, and drafts responses — all in parallel. Daily briefings, inbox triage, meeting prep, and pipeline tracking. Powered by GIA governance.",
 "cat": "",
@@ -8385,12 +8367,6 @@
 "desc": "Ask Claude about your Google Search Console top queries, decaying pages, ranking trends, content cannibalization, quick wins.\n\nPlug-and-play hosted MCP bridge: sign in with Google, copy a token, paste it. No GCP project, no Python, no JSON config files to manage.\n\n18 read-only tools covering Search ",
 "cat": "",
 "url": "https://github.com/aliarifsoydas/gsc-pap-claude-plugin"
-},
-{
-"name": "gsd-plugin",
-"desc": "Get Shit Done Plugin - handles large codebase contexts - structured workflow plugin for Claude Code with 60+ slash commands, 21 agents, MCP server, hooks, and cross-session memory",
-"cat": "",
-"url": "https://github.com/jnuyens/gsd-plugin"
 },
 {
 "name": "gsearch",
@@ -8806,12 +8782,6 @@
 "desc": "Remove signs of AI-generated writing from text and rewrite in the author's actual voice. Based on Wikipedia's Signs of AI Writing guide.",
 "cat": "",
 "url": "https://github.com/adelaidasofia/humanizer"
-},
-{
-"name": "humwork",
-"desc": "Real-time consultation with verified human domain experts (software, design, law, finance, medical, product). When your AI agent is stuck — after multiple failed approaches, on a high-stakes decision, or working in unfamiliar territory — Humwork matches it with a vetted human in under 60 seconds and",
-"cat": "",
-"url": "https://github.com/humworkai/humwork-mcp"
 },
 {
 "name": "hunaras",
@@ -9513,7 +9483,7 @@
 "name": "lambda-api-plugin",
 "desc": "A toolkit for building AWS API Gateway + Lambda server APIs. Provides end-to-end skill coverage from Lambda handler development and test writing to code quality enforcement.",
 "cat": "",
-"url": "https://github.com/hu-shukang/lambda-api-plugin"
+"url": "https://github.com/h2nology/lambda-api-plugin"
 },
 {
 "name": "langfuse",
@@ -10007,7 +9977,7 @@
 "name": "mac-notes",
 "desc": "Read, search, and edit Apple Notes from Claude Code on macOS.",
 "cat": "",
-"url": "https://github.com/stuk88/mac-notes-mcp"
+"url": "https://github.com/stasars/mac-notes-mcp"
 },
 {
 "name": "machfive-cold-email",
@@ -10759,7 +10729,7 @@
 "name": "munin-memory",
 "desc": "# Munin for Claude Code\n\n> **Munin** is a long-term memory system for developers. Every time you work with Claude Code, Munin remembers your context, decisions, bugs, and solutions — so you never have to repeat yourself.\n\n**Munin** is your project's memory companion, integrated directly into Claude ",
 "cat": "",
-"url": "3d-era/munin-for-agents"
+"url": "kalera-labs/munin-for-agents"
 },
 {
 "name": "music-catalog-diligence",
@@ -10910,7 +10880,7 @@
 "name": "neus-trust",
 "desc": "Verified identity, limited permissions, reusable trust receipts, and Vault secrets. One setup for Cursor, Claude Code, Codex, and VS Code.",
 "cat": "development",
-"url": "https://github.com/neus/network"
+"url": "https://github.com/proofable/network"
 },
 {
 "name": "neutrally",
@@ -11006,7 +10976,7 @@
 "name": "niw-skills",
 "desc": "Open-source plugin for U.S. EB-2 National Interest Waiver (NIW) case work. Honest pre-filing legal evaluation of self-petitions under the current USCIS adjudication standard, with the preponderance-of-the-evidence burden applied prong by prong under Matter of Dhanasar. Built for three cohorts: DIY s",
 "cat": "",
-"url": "https://github.com/thepaperscompany/niw-skills"
+"url": "https://github.com/usepapers/niw-skills"
 },
 {
 "name": "nlpm",
@@ -12433,13 +12403,6 @@
 "url": "https://github.com/TheQtCompanyRnD/agent-skills"
 },
 {
-"name": "quarkus-agent",
-"desc": "MCP server for AI coding agents to create, manage, and interact with Quarkus applications. Provides tools for project scaffolding, dev mode lifecycle, extension skills, Dev MCP proxy, and documentation search.",
-"cat": "development",
-"url": "https://github.com/quarkusio/quarkus-agent-mcp",
-"by": "Quarkus"
-},
-{
 "name": "querit",
 "desc": "A Claude Code plugin that integrates Querit.ai's powerful search API, enabling Claude to access real-time web information, technical documentation, and current events.",
 "cat": "",
@@ -12551,7 +12514,7 @@
 "name": "real-time-backend",
 "desc": "Architects and implements production-grade backends with strong opinions on correctness and scalability. Designs schemas first, enforces type safety end-to-end, writes ACID transactions by default, and composes data server-side to eliminate request waterfalls. Real-time queries replace polling. Serv",
 "cat": "",
-"url": "https://github.com/get-convex/real-time-backend"
+"url": "https://github.com/convex/real-time-backend-skill"
 },
 {
 "name": "recall",
@@ -13978,7 +13941,7 @@
 "name": "sofia",
 "desc": "Plugin de pesquisa e escrita de conteúdo inteligente. Analisa vídeos virais, extrai padrões de engajamento e ajuda a escrever roteiros usando princípios de psicologia cognitiva.",
 "cat": "",
-"url": "https://github.com/srbentostk/smart-content-plugin"
+"url": "https://github.com/bento-dev-ia/smart-content-plugin"
 },
 {
 "name": "softlight",
@@ -14348,16 +14311,10 @@
 "url": "https://github.com/strale-io/agent-skills"
 },
 {
-"name": "strands-sdk",
-"desc": "Comprehensive Strands-agents SDK reference for Claude Code — tools, hooks, multi-agent patterns (A2A, swarms, agents-as-tools), prompt caching, guardrails, model providers, metrics, prompt engineering, best practices, and troubleshooting",
-"cat": "",
-"url": "https://github.com/sagarr-shellkode/strands-sdk"
-},
-{
 "name": "strategy-consultant",
 "desc": "Runs a full strategy consulting engagement end-to-end — from sharpening a vague business question into a decision-oriented problem statement, through parallel multi-agent research with independent validation, sense-checking for bias and analytical drift, storyline synthesis, to a sourced, executive-",
 "cat": "",
-"url": "https://github.com/Chipkorvyn/strategy-consultant"
+"url": "https://github.com/ChipAlexandru/strategy-consultant"
 },
 {
 "name": "strategy-frameworks",
@@ -15039,12 +14996,6 @@
 "url": "https://github.com/Mertcikla/tld-cli"
 },
 {
-"name": "tmux-cc-state",
-"desc": "tmux plugin that shows Claude Code activity state per window and daily token usage in your status bar.",
-"cat": "",
-"url": "https://github.com/ocherry341/tmux-cc-state"
-},
-{
 "name": "tmux-status",
 "desc": "This plugin appends an icon to your tmux window name so you can know what Claude Code is doing without having to open up the window. No tmux config changes needed :D",
 "cat": "",
@@ -15405,7 +15356,7 @@
 "name": "universal-design-principles",
 "desc": "A working library of 42 design principles drawn from Universal Principles of Design (Lidwell, Holden, Butler) and the broader HCI research literature. Install one or more of the five composable plugins and your Claude agent gains 137 curated skills that fire automatically during any UX, UI, or produ",
 "cat": "",
-"url": "https://github.com/HDeibler/universal-design-principles"
+"url": "https://github.com/Deibler/universal-design-principles"
 },
 {
 "name": "unofficial-tailscale-skills",
@@ -15448,7 +15399,7 @@
 "name": "urc",
 "desc": "Control Codex and Gemini from the Claude app on your phone. URC spawns a lightweight Haiku relay that bridges your phone's Remote Control session to any Codex or Gemini pane running in tmux. One app, three AI ecosystems. Also includes a cross-CLI teams protocol for structured agent-to-agent communic",
 "cat": "",
-"url": "https://github.com/siddharthkandan/universal-remote-control"
+"url": "https://github.com/sidkandan/universal-remote-control"
 },
 {
 "name": "usap-skills",
@@ -15766,7 +15717,7 @@
 "name": "vitaecontext",
 "desc": "VitaeContext gives AI agents a private, reusable source of truth about a person's career, then provides focused skills for turning that context into grounded professional work.",
 "cat": "development",
-"url": "https://github.com/agentkit-seo/agentkit-seo"
+"url": "https://github.com/vitaecontext/vitaecontext"
 },
 {
 "name": "vitals",
