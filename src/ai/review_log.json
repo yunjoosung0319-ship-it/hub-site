@@ -4,12 +4,12 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "anatomy": {
-  "date": "2026-12-11",
-  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "auto-editor": {
-  "date": "2026-12-11",
-  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "autoclip": {
   "date": "2026-12-15",
@@ -28,8 +28,8 @@
   "note": "12-13 신규 카드, README·plugin.json·LICENSE 원문 대조"
  },
  "blueprint": {
-  "date": "2026-12-11",
-  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "canva": {
   "date": "2026-12-17",
@@ -92,12 +92,12 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "earshot": {
-  "date": "2026-12-11",
-  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "explainer-video": {
-  "date": "2026-12-11",
-  "note": "12-11 새 카드: README·LICENSE·marketplace.json·SKILL.md·TTS 가이드 읽고 작성"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "feature-dev": {
   "date": "2026-12-17",
@@ -156,8 +156,8 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "lemo-opuscar": {
-  "date": "2026-12-11",
-  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "make-the-film": {
   "date": "2026-12-12",
@@ -176,8 +176,8 @@
   "note": "12-12 주간 재검토: 설치 명령 README 대조, 지난 7일 diff 확인"
  },
  "pixelfx": {
-  "date": "2026-12-11",
-  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "playground": {
   "date": "2026-12-17",
@@ -208,8 +208,8 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "rea-video": {
-  "date": "2026-12-11",
-  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "reanimate": {
   "date": "2026-12-15",
@@ -272,15 +272,15 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "unslop": {
-  "date": "2026-12-11",
-  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "vercel": {
   "date": "2026-12-17",
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "watch": {
-  "date": "2026-12-11",
-  "note": "12-11 주간 재검토: 설치 명령 README 대조(earshot[mcp]는 README extras 표, auto-editor는 PyPI 공식 패키지로 확인), 지난 7일 diff 확인"
+  "date": "2026-12-18",
+  "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  }
 }
