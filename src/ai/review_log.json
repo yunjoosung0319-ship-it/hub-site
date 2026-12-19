@@ -111,6 +111,10 @@
   "date": "2026-12-17",
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
+ "gamedev-craft": {
+  "date": "2026-12-19",
+  "note": "12-19 신규 카드, README·LICENSE 원문 확인"
+ },
  "github": {
   "date": "2026-12-17",
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
@@ -136,8 +140,8 @@
   "note": "12-13 설치 명령·스킬 15개 README 대조 일치"
  },
  "icon-design": {
-  "date": "2026-12-12",
-  "note": "12-12 새 카드: README·LICENSE·marketplace.json 읽고 작성"
+  "date": "2026-12-19",
+  "note": "12-19 주간 재검토: 현재 README에 카드 설치 명령 자동 대조 통과 + 지난 7일 변경 없음"
  },
  "impeccable": {
   "date": "2026-12-17",
@@ -160,8 +164,8 @@
   "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "make-the-film": {
-  "date": "2026-12-12",
-  "note": "12-12 주간 재검토: 설치 명령 README 대조, 지난 7일 diff 확인"
+  "date": "2026-12-19",
+  "note": "12-19 주간 재검토: 현재 README에 카드 설치 명령 자동 대조 통과 + 지난 7일 변경 없음"
  },
  "marketing": {
   "date": "2026-12-17",
@@ -172,8 +176,8 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "pixelcore": {
-  "date": "2026-12-12",
-  "note": "12-12 주간 재검토: 설치 명령 README 대조, 지난 7일 diff 확인"
+  "date": "2026-12-19",
+  "note": "12-19 주간 재검토: 현재 README에 카드 설치 명령 자동 대조 통과 + 지난 7일 변경 없음"
  },
  "pixelfx": {
   "date": "2026-12-18",

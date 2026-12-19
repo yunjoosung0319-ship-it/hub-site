@@ -556,6 +556,20 @@ INSTALLED = [
            ],
   first_try='living-room.mp4로 이 방을 블렌더에 다시 만들어 줘. 바닥 타일은 60cm야', checked='2026-12-17', used=False,
   changes=[('2026-12-18', '파이썬 패키지를 따로 깔던 단계가 빠지고, Claude가 프로젝트 안 .venv 폴더에 알아서 설치하도록 바뀌었어요. 카드 설치 안내를 맞췄어요.')]),
+ dict(slug='gamedev-craft', cat='게임 제작', aud=['game'],
+  tags=['게임 개발', '웹 게임', '게임 점검', '데모', '게임 디자인', '스킬 모음'],
+  name='GameDev Craft', kind='스킬', verdict='try',
+  maker='Nemanja Dragun (개인 게임 개발자)', repo='ndragun92/gamedev-craft', site='https://ndragun92.github.io/gamedev-craft/', license='MIT', cost='무료',
+  one='브라우저 게임 두 개를 만들며 얻은 교훈 60개를 바탕으로, 게임 기획·데모 범위 잡기·문제 진단·출시 전 점검을 돕는 스킬 20개.',
+  what=['/gamedev-craft-audit 로 "지금 게임에서 뭐가 되고 뭐가 빠졌는지, 뭘 먼저 고칠지"를 플레이어 시점으로 점검해 줘요. 직접 확인한 것과 추측한 것을 나눠 적게 할 수 있어요(README 기준).',
+        '컨셉 정리, 첫 데모 범위 잡기, 움직임 떨림 같은 문제 진단 스킬이 따로 있어요. 스킬마다 마크다운 파일 하나라 읽어 보고 필요한 것만 넣으면 돼요.'],
+  for_whom=['웹 게임(비행 게임 등)을 만들다가 다음에 뭘 할지 막힌 사람', '공개 데모 전에 점검표가 필요한 사람'],
+  not_for=['게임 그래픽·에셋을 만들어 주는 도구를 찾는 경우'],
+  needs=['Claude Code', '설치 도구를 쓰려면 Python 3.12 이상(폴더 복사만 해도 돼요)'],
+  safety=[('ok', 'MIT 오픈소스이고 스킬이 전부 마크다운 문서예요. 훅·MCP 서버가 없어요.'),
+          ('warn', '12월 17일에 공개된 새 저장소예요.')],
+  install=[('터미널에서 (저장소를 받은 뒤 그 폴더에서)', 'python tools/install.py --agent claude --project "../my-game" gamedev-craft-audit', '--dry-run을 붙이면 먼저 무엇을 복사할지 보여 줘요. 그냥 skills/ 안의 폴더를 내 게임의 .claude/skills/로 복사해도 돼요.')],
+  first_try='/gamedev-craft-audit 공개 데모 기준으로 비행 게임을 점검해 줘. 직접 확인한 것과 추측을 나누고, 프로젝트는 고치지 마', checked='2026-12-19', used=False),
 ]
 
 # 기존 도구 중 주성이 깔아 둔 것

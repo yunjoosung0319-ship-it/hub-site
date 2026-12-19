@@ -51,6 +51,7 @@ TOOLS = [
    ('ok', '입력한 API 키는 운영체제 키체인에 저장돼요.'),
    ('warn', 'X(트위터) 검색은 "브라우저에 로그인된 x.com"의 쿠키를 쓰는 방법도 안내해요. 내 계정 로그인 정보가 쓰이는 방식이니, 필요 없으면 X는 켜지 마세요.'),
    ('warn', '첫 실행 때 설정 마법사가 보조 프로그램(arXiv, Techmeme용)을 추가로 설치할 수 있어요. 뭘 설치하는지 읽고 넘어가세요.'),
+   ('warn', 'v5부터 첫 설정 때 treg 키 로그인을 권해요. 링크드인·아마존 검색용인데 호출마다 요금이 붙어요(README 기준 건당 약 0.001~0.014달러). 무료로만 쓰려면 이 단계는 건너뛰세요.'),
   ],
   install=[
    ('Claude Code 플러그인으로 (권장)', '/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days', ''),
@@ -58,6 +59,7 @@ TOOLS = [
   ],
   first_try='/last30days Claude Code',
   checked='2026-12-03', used=False,
+  changes=[('2026-12-19', 'v5로 올라가며 링크드인·아마존 리뷰 검색이 추가됐어요. 이건 유료 treg 키(호출당 과금)가 있어야 해요. 키 없이 쓰는 기본 기능은 그대로라 판정은 유지하고 주의 문구를 추가했어요.')],
  ),
  dict(
   slug='hyperframes', cat='영상 제작', name='HyperFrames', kind='스킬 · 플러그인', verdict='try',

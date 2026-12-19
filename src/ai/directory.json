@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-18",
+"fetched": "2026-12-19",
 "official": [
 {
 "name": "frontend-design",
@@ -444,14 +444,6 @@
 "cat": "development",
 "url": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/laravel-boost",
 "installs": 21924,
-"av": true
-},
-{
-"name": "postman",
-"desc": "Work with Postman from your agent: bootstrap a repo's Postman setup, mock an API before it's implemented, run collection and governance checks in CI, monitor a live endpoint, deploy and debug Postman Flows, and publish generated API documentation.",
-"cat": "development",
-"url": "https://github.com/postmanlabs/postman-plugin",
-"installs": 20482,
 "av": true
 },
 {
@@ -2477,6 +2469,12 @@
 "cat": "productivity",
 "url": "https://github.com/pendo-io/claude-pendo-plugin",
 "by": "Pendo"
+},
+{
+"name": "postman",
+"desc": "Work with Postman from your agent: bootstrap a repo's Postman setup, mock an API before it's implemented, run collection and governance checks in CI, monitor a live endpoint, deploy and debug Postman Flows, and publish generated API documentation.",
+"cat": "development",
+"url": "https://github.com/postmanlabs/postman-plugin"
 },
 {
 "name": "qodo-standards",
