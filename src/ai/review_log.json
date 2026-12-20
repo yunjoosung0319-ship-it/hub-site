@@ -24,8 +24,8 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "blender-skills": {
-  "date": "2026-12-13",
-  "note": "12-13 신규 카드, README·plugin.json·LICENSE 원문 대조"
+  "date": "2026-12-20",
+  "note": "12-20 주간 재검토: 설치 명령·스킬 수(15개·28개/도구 45개) README 원문 대조 일치"
  },
  "blueprint": {
   "date": "2026-12-18",
@@ -136,8 +136,8 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "ibelick-skills": {
-  "date": "2026-12-13",
-  "note": "12-13 설치 명령·스킬 15개 README 대조 일치"
+  "date": "2026-12-20",
+  "note": "12-20 주간 재검토: 설치 명령·스킬 수(15개·28개/도구 45개) README 원문 대조 일치"
  },
  "icon-design": {
   "date": "2026-12-19",
