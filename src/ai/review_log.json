@@ -39,6 +39,10 @@
   "date": "2026-12-17",
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
+ "cinetic": {
+  "date": "2026-12-21",
+  "note": "12-21 신규 카드, README·LICENSE·plugin.json·setup.md 원문 확인"
+ },
  "claude-code-setup": {
   "date": "2026-12-17",
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"

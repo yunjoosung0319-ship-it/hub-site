@@ -570,6 +570,21 @@ INSTALLED = [
           ('warn', '12월 17일에 공개된 새 저장소예요.')],
   install=[('터미널에서 (저장소를 받은 뒤 그 폴더에서)', 'python tools/install.py --agent claude --project "../my-game" gamedev-craft-audit', '--dry-run을 붙이면 먼저 무엇을 복사할지 보여 줘요. 그냥 skills/ 안의 폴더를 내 게임의 .claude/skills/로 복사해도 돼요.')],
   first_try='/gamedev-craft-audit 공개 데모 기준으로 비행 게임을 점검해 줘. 직접 확인한 것과 추측을 나누고, 프로젝트는 고치지 마', checked='2026-12-19', used=False),
+ dict(slug='cinetic', cat='영상 제작', aud=['video'],
+  tags=['모션 그래픽', '출시 영상', '설명 영상', '코드로 영상', '효과음', 'Remotion'],
+  name='Cinetic', kind='스킬 · 플러그인', verdict='try',
+  maker='Leonxlnx (개인 개발자, EarShot 제작자)', repo='Leonxlnx/cinetic', site='https://github.com/Leonxlnx/cinetic', license='MIT', cost='무료 (Remotion 키트는 4명 이상 회사면 Remotion 유료 라이선스)',
+  one='"이 기능 소개 영상 만들어 줘"처럼 짧게 말하면 대본·그림 움직임·음악 맞춰 자르기까지 코드로 만들어 주는 모션 그래픽 스킬.',
+  what=['v3의 Cinetic Studio가 대본 연습, 글자 움직임, 화면 전환 효과 8가지, 느슨한 구간 찾기(속도 점검)까지 도와줘요. 기본은 1920×1080 가로 영상이에요(README 기준).',
+        '참고 영상이 있으면 타이밍·움직임만 비교하고, 그림은 새로 그리도록 안내해요. 예전 Remotion 키트(Cinetic 2)도 같이 들어 있어요.'],
+  for_whom=['주성AI처럼 개념 설명·도구 소개 영상에 움직이는 그래픽이 필요한 사람', '얼굴 없이 화면만으로 짧은 소개 영상을 만들고 싶은 사람'],
+  not_for=['촬영본 편집이 목적인 경우'],
+  needs=['Python 3.10 이상과 FFmpeg', '전체 기능은 numpy·scipy·skia-python 등 파이썬 패키지', 'Remotion 키트는 Node 22 이상'],
+  safety=[('ok', 'MIT 오픈소스이고 훅·MCP 서버가 없어요. AI 음성이나 유료 API 키를 쓰는 부분은 README에서 찾지 못했어요.'),
+          ('warn', '효과음·음악 목록은 각 녹음의 라이선스를 따로 따라야 해요. README도 녹음마다 라이선스와 출처 표기를 확인하라고 적었어요.')],
+  install=[('Claude Code에서', '/plugin marketplace add Leonxlnx/cinetic\n/plugin install cinetic@cinetic', ''),
+           ('터미널에서 (스킬만)', 'npx skills add Leonxlnx/cinetic --skill cinetic-studio', '')],
+  first_try='cinetic-studio로 "스킬·플러그인·MCP 차이"를 소리 없이도 이해되는 20초 설명 영상으로 만들어 줘', checked='2026-12-21', used=False),
 ]
 
 # 기존 도구 중 주성이 깔아 둔 것
