@@ -12,8 +12,8 @@
   "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "autoclip": {
-  "date": "2026-12-15",
-  "note": "12-15 README 재독, 설치 명령·MIT·서명 문구 원문 일치"
+  "date": "2026-12-22",
+  "note": "12-22 주간 재검토: README 설치 명령 대조 통과(reanimate는 README 안내대로 -a claude-code 추가) + 지난 7일 변경 확인"
  },
  "blender-anything": {
   "date": "2026-12-17",
@@ -88,8 +88,8 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "diagram-design": {
-  "date": "2026-12-15",
-  "note": "12-15 README 재독, 설치 명령·MIT·서명 문구 원문 일치"
+  "date": "2026-12-22",
+  "note": "12-22 주간 재검토: README 설치 명령 대조 통과(reanimate는 README 안내대로 -a claude-code 추가) + 지난 7일 변경 확인"
  },
  "document-skills": {
   "date": "2026-12-17",
@@ -220,8 +220,8 @@
   "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "reanimate": {
-  "date": "2026-12-15",
-  "note": "12-15 신규 카드, README·LICENSE·setup.sh·package.json 원문 확인"
+  "date": "2026-12-22",
+  "note": "12-22 주간 재검토: README 설치 명령 대조 통과(reanimate는 README 안내대로 -a claude-code 추가) + 지난 7일 변경 확인"
  },
  "remotion": {
   "date": "2026-12-17",

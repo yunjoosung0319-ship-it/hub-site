@@ -50,10 +50,12 @@ INSTALLED = [
   needs=['TubeAlfred 계정·API 키 (무료 가입)', 'Claude Code'],
   safety=[('ok', 'Anthropic 플러그인 디렉터리에 등록된 도구이고, 스킬 코드는 MIT 오픈소스예요.'),
           ('warn', '영상 주소·질문이 TubeAlfred 서버로 가요. API 키는 프롬프트에 붙여 넣지 말고 환경 변수로 넣으라고 README가 안내해요.'),
+          ('warn', 'README가 자막 찾기 등 일부 기능은 공식 YouTube Data API가 아닌 비공개 유튜브 경로를 쓸 수 있다고 밝혔어요. 공식 API 데이터만 필요하면 맞지 않아요.'),
           ('warn', '크레딧이 드는 호출은 실행 전에 비용을 말하고 허락을 받게 되어 있어요. 그래도 유료 플랜 전환은 직접 결정하세요.')],
   install=[('Claude Code에서 (필요한 스킬만)', 'npx skills add tubealfred/youtube-skills --skill youtube-transcript -g -y', 'youtube-transcript 자리에 youtube-video, youtube-comments 같은 다른 스킬 이름을 넣으면 돼요.')],
   first_try='이 영상 타임스탬프 붙여서 요약해 줘: (유튜브 주소)', checked=D, used=False,
-  readme='tubealfred/youtube-skills/main/README.md'),
+  readme='tubealfred/youtube-skills/main/README.md',
+  changes=[('2026-12-22', 'README에 일부 기능이 비공식 유튜브 경로를 쓸 수 있다는 설명과, Claude 디렉터리 패키지는 OAuth 로그인 전용이라는 안내가 추가됐어요. 카드 주의 문구 추가.')]),
 
  dict(slug='telegram', cat='알림·연결', aud=['builder', 'starter'], mine=True,
   tags=['텔레그램', '휴대폰으로 지시', '알림', '메신저', '채널', '봇', '원격', '공식'],

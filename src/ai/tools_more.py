@@ -382,8 +382,9 @@ MORE = [
   needs=['Node.js', 'Claude Code'],
   safety=[('ok', 'Microsoft 공식 저장소예요.'),
           ('warn', '로그인이 필요한 사이트를 자동화할 때 실제 계정 정보를 넘기지 않도록 테스트 계정을 쓰세요.')],
-  install=[('설치', 'npm install -g @playwright/cli@latest', ''), ('Claude Code용 스킬 넣기', 'playwright-cli install --skills', '프로젝트의 .claude/skills 에 들어가요. --global 을 붙이면 모든 프로젝트에 적용돼요.')],
-  first_try='playwright 스킬로 내 사이트 열어서 깨진 링크 찾아 줘', checked=D, used=False),
+  install=[('설치', 'npm install -g @playwright/cli@latest', ''), ('Claude Code용 스킬 넣기', 'playwright-cli install --skills=claude', '프로젝트의 .claude/skills 에 들어가요. =claude 를 빼면 이제 .agents/skills 에 깔려서 Claude Code가 못 찾을 수 있어요.')],
+  first_try='playwright 스킬로 내 사이트 열어서 깨진 링크 찾아 줘', checked=D, used=False,
+  changes=[('2026-12-22', '스킬 설치 기본 위치가 .claude/skills → .agents/skills 로 바뀌었어요. Claude Code용은 --skills=claude 로 설치하도록 카드 명령을 고쳤어요.')]),
 
  dict(slug='chrome-devtools-mcp', cat='브라우저 자동화', aud=['builder'], tags=['크롬', 'Chrome', '개발자 도구', '속도 측정', '성능', '디버깅', '구글'],
   name='Chrome DevTools MCP', kind='MCP 서버 · 플러그인', verdict='try',
