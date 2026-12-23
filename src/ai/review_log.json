@@ -56,8 +56,8 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "cli-anything": {
-  "date": "2026-12-16",
-  "note": "12-16 README·LICENSE 재확인, 설치 명령 유효(마켓 이름 cli-anything)"
+  "date": "2026-12-23",
+  "note": "12-23 주간 재검토: README 설치 명령 대조 통과(cli-anything은 마켓 이름 cli-anything으로 @ 표기 유효) + 지난 7일 변경 확인"
  },
  "clipy-watch": {
   "date": "2026-12-17",
@@ -248,8 +248,8 @@
   "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
  },
  "stack-diagram": {
-  "date": "2026-12-16",
-  "note": "12-16 신규 카드, README·LICENSE 원문 확인"
+  "date": "2026-12-23",
+  "note": "12-23 주간 재검토: README 설치 명령 대조 통과(cli-anything은 마켓 이름 cli-anything으로 @ 표기 유효) + 지난 7일 변경 확인"
  },
  "supabase": {
   "date": "2026-12-17",
