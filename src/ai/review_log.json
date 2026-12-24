@@ -1,7 +1,7 @@
 {
  "adobe-for-creativity": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "anatomy": {
   "date": "2026-12-18",
@@ -16,12 +16,12 @@
   "note": "12-22 주간 재검토: README 설치 명령 대조 통과(reanimate는 README 안내대로 -a claude-code 추가) + 지난 7일 변경 확인"
  },
  "blender-anything": {
-  "date": "2026-12-17",
-  "note": "12-17 신규 카드, README·LICENSE·plugin.json·requirements 원문 확인"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "blender-mcp": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "blender-skills": {
   "date": "2026-12-20",
@@ -32,68 +32,68 @@
   "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "canva": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "chrome-devtools-mcp": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "cinetic": {
   "date": "2026-12-21",
   "note": "12-21 신규 카드, README·LICENSE·plugin.json·setup.md 원문 확인"
  },
  "claude-code-setup": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "claude-md-management": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "claudex-loop": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "cli-anything": {
   "date": "2026-12-23",
   "note": "12-23 주간 재검토: README 설치 명령 대조 통과(cli-anything은 마켓 이름 cli-anything으로 @ 표기 유효) + 지난 7일 변경 확인"
  },
  "clipy-watch": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "cloudflare": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "code-lsp": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "code-review": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "code-simplifier": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "commit-commands": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "context7": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "diagram-design": {
   "date": "2026-12-22",
   "note": "12-22 주간 재검토: README 설치 명령 대조 통과(reanimate는 README 안내대로 -a claude-code 추가) + 지난 7일 변경 확인"
  },
  "document-skills": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "earshot": {
   "date": "2026-12-18",
@@ -104,40 +104,40 @@
   "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "feature-dev": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "figma": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "frontend-design": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "gamedev-craft": {
   "date": "2026-12-19",
   "note": "12-19 신규 카드, README·LICENSE 원문 확인"
  },
  "github": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "godot-mcp": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "hookify": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "humanizer": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "hyperframes": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "ibelick-skills": {
   "date": "2026-12-20",
@@ -148,20 +148,20 @@
   "note": "12-19 주간 재검토: 현재 README에 카드 설치 명령 자동 대조 통과 + 지난 7일 변경 없음"
  },
  "impeccable": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "kwp-design": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "last30days": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "learning-output-style": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "lemo-opuscar": {
   "date": "2026-12-18",
@@ -172,12 +172,12 @@
   "note": "12-19 주간 재검토: 현재 README에 카드 설치 명령 자동 대조 통과 + 지난 7일 변경 없음"
  },
  "marketing": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "notion": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "pixelcore": {
   "date": "2026-12-19",
@@ -188,32 +188,32 @@
   "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "playground": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "playwright-cli": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "playwright-mcp": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "plugin-dev": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "pr-review-toolkit": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "productivity": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "ralph-loop": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "rea-video": {
   "date": "2026-12-18",
@@ -224,68 +224,68 @@
   "note": "12-22 주간 재검토: README 설치 명령 대조 통과(reanimate는 README 안내대로 -a claude-code 추가) + 지난 7일 변경 확인"
  },
  "remotion": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "runway-api": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "security-guidance": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "session-report": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "skill-creator": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "sprite-stacking": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "stack-diagram": {
   "date": "2026-12-23",
   "note": "12-23 주간 재검토: README 설치 명령 대조 통과(cli-anything은 마켓 이름 cli-anything으로 @ 표기 유효) + 지난 7일 변경 확인"
  },
  "supabase": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "superpowers": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "telegram": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "tubealfred-youtube": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "ui-ux-pro-max": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "unity": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "unreal-engine": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "unslop": {
   "date": "2026-12-18",
   "note": "12-18 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 변경 확인. auto-editor는 PyPI, earshot은 README 추가 기능 표로 확인. explainer-video 설치 안내 갱신"
  },
  "vercel": {
-  "date": "2026-12-17",
-  "note": "12-17 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 바뀐 것은 Council 주소·AutoClip·Explainer Video만 카드 반영"
+  "date": "2026-12-24",
+  "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "watch": {
   "date": "2026-12-18",
