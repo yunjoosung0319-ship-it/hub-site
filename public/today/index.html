@@ -426,6 +426,18 @@ async function loadWeather(lat, lon, placeHint){
       const hic = (WMO[w.hourly.weather_code[i]] || ["·"])[0];
       hours += `<div>${i===start?"지금":hh+"시"}<b>${hic}</b>${Math.round(w.hourly.temperature_2m[i])}°<br><span class="tiny muted">${w.hourly.precipitation_probability[i] ?? 0}%</span></div>`;
     }
+    // 앞으로 12시간 안에 비·눈이 시작되는 시각
+    let rainAt = "";
+    const wet = c => (c >= 51 && c <= 67) || (c >= 71 && c <= 86) || c >= 95;
+    if (!wet(cur.weather_code)) {
+      for (let i = start + 1; i < Math.min(start + 12, w.hourly.time.length); i++){
+        if ((w.hourly.precipitation_probability[i] ?? 0) >= 60 && wet(w.hourly.weather_code[i])){
+          const hh = +w.hourly.time[i].slice(11,13), snow = w.hourly.weather_code[i] >= 71 && w.hourly.weather_code[i] <= 86;
+          rainAt = `<div class="tiny" style="margin-top:6px">${snow ? "🌨️" : "☔"} ${hh < 12 ? "오전" : "오후"} ${hh % 12 || 12}시쯤부터 ${snow ? "눈" : "비"} 소식이 있어요 (확률 ${w.hourly.precipitation_probability[i]}%).</div>`;
+          break;
+        }
+      }
+    }
     // 어제 이맘때와 비교
     let vsY = "";
     const yT = start >= 24 ? w.hourly.temperature_2m[start-24] : null;
@@ -446,7 +458,7 @@ async function loadWeather(lat, lon, placeHint){
         <div><b class="${l25[1]}">${l25[0]}</b><span>초미세 ${pm25!=null?Math.round(pm25):"-"}</span></div>
       </div>
       <div class="hours">${hours}</div>
-      <div class="tip">${wxTip(cur, dl, pm25)}</div>
+      <div class="tip">${wxTip(cur, dl, pm25)}${rainAt}</div>
       <div class="tiny" style="margin-top:8px">🌅 일출 ${(dl.sunrise[0]||"").slice(11,16)} · 🌇 일몰 ${(dl.sunset[0]||"").slice(11,16)} · 자외선 ${uvLabel(dl.uv_index_max[0])}</div>
       <div class="tiny muted" style="margin-top:8px">내일 ${Math.round(dl.temperature_2m_max[1])}° / ${Math.round(dl.temperature_2m_min[1])}° · 강수 ${dl.precipitation_probability_max[1] ?? 0}% · 미세먼지는 위성·모델 추정값이라 에어코리아 측정값과 다를 수 있어요.</div>`;
     const saveWx = () => store.set("wxLast", { h: body.innerHTML, t: Date.now() });
