@@ -39,6 +39,10 @@
   "date": "2026-12-24",
   "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
+ "cinematic-scroll": {
+  "date": "2026-12-26",
+  "note": "12-26 새 카드: README·LICENSE·파일 목록·외부 주소·marketplace.json·scrub.js 확인"
+ },
  "cinetic": {
   "date": "2026-12-21",
   "note": "12-21 신규 카드, README·LICENSE·plugin.json·setup.md 원문 확인"
@@ -120,8 +124,8 @@
   "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "gamedev-craft": {
-  "date": "2026-12-19",
-  "note": "12-19 신규 카드, README·LICENSE 원문 확인"
+  "date": "2026-12-26",
+  "note": "12-26 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "github": {
   "date": "2026-12-24",
@@ -148,8 +152,8 @@
   "note": "12-20 주간 재검토: 설치 명령·스킬 수(15개·28개/도구 45개) README 원문 대조 일치"
  },
  "icon-design": {
-  "date": "2026-12-19",
-  "note": "12-19 주간 재검토: 현재 README에 카드 설치 명령 자동 대조 통과 + 지난 7일 변경 없음"
+  "date": "2026-12-26",
+  "note": "12-26 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "impeccable": {
   "date": "2026-12-24",
@@ -172,8 +176,8 @@
   "note": "12-25 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. explainer-video 플러그인 설치는 README에서 빠졌지만 저장소 marketplace.json(kaomei-explainer-video)으로 확인, 카드에 이미 표기. 모두 통과"
  },
  "make-the-film": {
-  "date": "2026-12-19",
-  "note": "12-19 주간 재검토: 현재 README에 카드 설치 명령 자동 대조 통과 + 지난 7일 변경 없음"
+  "date": "2026-12-26",
+  "note": "12-26 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "marketing": {
   "date": "2026-12-24",
@@ -184,8 +188,8 @@
   "note": "12-24 주간 재검토: 현재 README(공식 플러그인은 공식 마켓 목록 316개)에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "pixelcore": {
-  "date": "2026-12-19",
-  "note": "12-19 주간 재검토: 현재 README에 카드 설치 명령 자동 대조 통과 + 지난 7일 변경 없음"
+  "date": "2026-12-26",
+  "note": "12-26 주간 재검토: 현재 README에 카드 설치 명령이 있는지 자동 대조 + 지난 7일 README 변경 diff 확인. 모두 통과"
  },
  "pixelfx": {
   "date": "2026-12-25",

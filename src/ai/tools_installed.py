@@ -618,6 +618,22 @@ INSTALLED = [
           ('warn', '배경음은 들어 있지 않아요. 권리가 있는 소리만 넣어야 해요.')],
   install=[('터미널에서', 'npx skills add atharvamhaske/viral-hook-launch', '')],
   first_try='https://yoonjoosung.com 으로 viral hook launch 영상 만들어 줘', checked='2026-12-25', used=False),
+ dict(slug='cinematic-scroll', cat='디자인', aud=['design'],
+  tags=['스크롤 애니메이션', '랜딩 페이지', '사이트 디자인', '스크롤 스토리'],
+  name='Cinematic Scroll Websites', kind='스킬 · 플러그인', verdict='cond',
+  maker='MotionSites (웹 디자인 템플릿 서비스 motionsites.ai)', repo='Motionsites-AI/cinematic-scroll', site='https://github.com/Motionsites-AI/cinematic-scroll', license='MIT', cost='스킬 무료 (영상 장면을 AI로 만들면 그 도구 비용 별도)',
+  one='스크롤하면 영상이 앞뒤로 재생되는 "스크롤 스토리" 사이트를 만들어 주는 스킬. 버거가 층층이 벌어지는 디자인 등 예제 10개가 들어 있어요.',
+  what=['내 가게 종류에 가장 가까운 예제를 고르고, 그 예제의 스크롤 움직임·타이밍·배치를 따라 내 이야기와 색·글꼴로 페이지를 만들어요. 데스크톱·폰 화면을 점검한 뒤 지어낸 내용 목록을 알려 준다고 README에 적혀 있어요.',
+        '영상 장면은 그림·영상 생성 도구나 내 촬영본이 있어야 제대로 나와요. 없으면 코드로 그린 장면으로 만들고, 만들어야 할 그림·영상 목록을 넘겨줘요.'],
+  for_whom=['인테리어·음악 사이트처럼 첫 화면에서 눈길을 끄는 소개 페이지가 필요한 사람', '가게·제품 이야기를 한 페이지로 보여 주고 싶은 사람'],
+  not_for=['AI 영상 생성 비용을 쓰기 싫고 촬영본도 없는 경우(코드 장면만으로는 예제만큼 화려하지 않을 수 있음)', '글 위주의 정보 사이트'],
+  needs=['영상 장면용 그림·영상 생성 도구 또는 직접 찍은 영상(선택)', '웹 용량을 줄일 ffmpeg(선택)'],
+  safety=[('ok', 'MIT 오픈소스이고 훅·MCP 서버가 없어요. 스크롤 엔진 scrub.js는 98줄이고 페이지 안의 영상 파일만 불러와요.'),
+          ('warn', '만든 페이지는 구글 폰트·jsdelivr·unpkg 같은 외부 CDN을 불러와요.'),
+          ('warn', 'README에 MotionSites 유료 템플릿 사이트로 가는 홍보 링크가 많아요. 스킬 자체는 무료예요.')],
+  install=[('Claude Code에서', '/plugin marketplace add Motionsites-AI/cinematic-scroll\n/plugin install cinematic-scroll-websites@cinematic-scroll-websites-skill', ''),
+           ('직접 복사', 'plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites 폴더를 ~/.claude/skills/ 에 복사', 'README 안내')],
+  first_try='우리 인테리어 사이트 첫 화면을 스크롤하면 빈 방에 가구가 하나씩 놓이는 시네마틱 스크롤로 만들어 줘. 영상 없이 코드 장면으로', checked='2026-12-26', used=False),
 ]
 
 # 기존 도구 중 주성이 깔아 둔 것
