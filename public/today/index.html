@@ -184,7 +184,7 @@ details summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:.85
 <footer>
   <p>날씨·미세먼지: Open-Meteo · 위치 이름: BigDataCloud · 뉴스: Google 뉴스 RSS(제목과 원문 링크만) · 로또: 동행복권 발표 결과를 옮겨 적음(최신 회차가 늦게 반영될 수 있어요).</p>
   <p>문학 속 한마디는 저작권 보호기간이 끝난 작품에서 골랐고, 외국 작품은 직접 우리말로 옮겼어요.</p>
-  <p>© 2026 <a href="https://yoonjoosung.com/">윤주성</a> · <a href="https://yoonjoosung.com/privacy/">개인정보처리방침</a> · <button class="link-btn" id="reset" type="button">내 정보 지우기</button></p>
+  <p>© <span id="cy">2026</span> <a href="https://yoonjoosung.com/">윤주성</a> · <a href="https://yoonjoosung.com/privacy/">개인정보처리방침</a> · <button class="link-btn" id="reset" type="button">내 정보 지우기</button></p>
 </footer>
 </div>
 
@@ -358,6 +358,8 @@ const QUOTES = [
 /* ---------- 상단 ---------- */
 const WD = ["일","월","화","수","목","금","토"];
 const todayP = dayPillar(Y,M,D);
+$("#cy").textContent = Y;
+$("#birth").max = `${Y}-${String(M).padStart(2,"0")}-${String(D).padStart(2,"0")}`;
 $("#today-date").textContent = `${Y}년 ${M}월 ${D}일 ${WD[NOW.getDay()]}요일`;
 $("#ilji").textContent = `오늘은 ${STEM[todayP.s]}${BR[todayP.b]}일 (${STEM_HJ[todayP.s]}${BR_HJ[todayP.b]}日)`;
 function greet(name){
