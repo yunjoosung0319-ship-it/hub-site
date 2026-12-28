@@ -635,6 +635,23 @@ INSTALLED = [
   install=[('Claude Code에서', '/plugin marketplace add Motionsites-AI/cinematic-scroll\n/plugin install cinematic-scroll-websites@cinematic-scroll-websites-skill', ''),
            ('직접 복사', 'plugins/cinematic-scroll-websites/skills/cinematic-scroll-websites 폴더를 ~/.claude/skills/ 에 복사', 'README 안내')],
   first_try='우리 인테리어 사이트 첫 화면을 스크롤하면 빈 방에 가구가 하나씩 놓이는 시네마틱 스크롤로 만들어 줘. 영상 없이 코드 장면으로', checked='2026-12-26', used=False),
+ dict(slug='claude-animation-skills', cat='영상 제작', aud=['video'],
+  tags=['쇼츠', '릴스', '애니메이션', '세로 영상', 'HyperFrames', '코드로 영상'],
+  name='Claude Animation Skills', kind='스킬 모음 · 플러그인', verdict='cond',
+  maker='Artem Novitckii (개인 개발자)', repo='artemnovitckii/claude-animation-skills', site='https://github.com/artemnovitckii/claude-animation-skills', license='MIT', cost='무료',
+  one='"/graph 9개월 만에 팔로워 0→10만"처럼 한 줄 쓰면 촬영 없이 세로 애니메이션(1080×1920 MP4)을 내 컴퓨터에서 만들어 주는 스킬 15개 모음.',
+  what=['그래프 숫자 올라가기, 3D 지도 위 경로 그리기, 폰 분해 라벨, 미니멀 그래픽, 졸라맨 설명 영상 등 15가지 스타일이 있어요. 빠른 스킬은 2D가 약 10초, 3D가 약 1.5~2.5분이면 렌더된다고 README에 적혀 있어요.',
+        '렌더는 HyperFrames로 하고, 인스타 안전 영역을 표시한 미리보기 시트도 같이 줘요. 기본 결과물은 소리가 없어요.'],
+  for_whom=['주성AI 쇼츠에 숫자·지도·단계 설명 그래픽을 빠르게 넣고 싶은 사람', '얼굴 없이 짧은 설명 릴스를 만드는 사람'],
+  not_for=['윈도우 위주로 쓰는 경우(대부분 맥·리눅스에서만 시험)', '유명 게임·채널 화풍을 그대로 따라 한 영상을 공개하려는 경우'],
+  needs=['맥 또는 리눅스', 'ffmpeg, Node.js 18 이상, Python 3.9 이상', '설치 때 크로미움 브라우저 자동 다운로드'],
+  safety=[('ok', 'MIT 오픈소스이고 훅·MCP 서버가 없어요. install.sh는 스킬 폴더를 ~/.claude/skills에 연결하고 npm 패키지·크로미움을 받는 일만 해요.'),
+          ('warn', 'PS2·심즈·로블록스·마인크래프트·Kurzgesagt처럼 특정 게임·채널 이름과 화풍을 딴 스킬이 많아요. README도 그 회사들과 관계없다고 적었어요. 공개 영상에는 그래프·지도·분해도 같은 일반 스타일을 쓰는 게 안전해요.'),
+          ('warn', '졸라맨·3D 설명 영상 스킬은 Kokoro AI 음성(내 컴퓨터에서 실행)을 써요. 주성AI 영상에는 AI 음성을 쓰지 않으니 그 두 개는 빼고 쓰세요.'),
+          ('warn', 'HyperFrames로 렌더하니 HYPERFRAMES_NO_TELEMETRY=1로 사용 통계 전송을 꺼 두는 게 좋아요.')],
+  install=[('Claude Code에서', '/plugin marketplace add artemnovitckii/claude-animation-skills\n/plugin install animation-skills@claude-animation-skills', '명령 앞에 animation-skills: 가 붙어요'),
+           ('터미널에서 (README 기본)', 'git clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills\ncd ~/claude-animation-skills && ./install.sh', '')],
+  first_try='/graph 주성AI 구독자 0에서 첫 1,000명까지', checked='2026-12-28', used=False),
 ]
 
 # 기존 도구 중 주성이 깔아 둔 것

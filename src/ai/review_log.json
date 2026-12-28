@@ -44,8 +44,12 @@
   "note": "12-26 새 카드: README·LICENSE·파일 목록·외부 주소·marketplace.json·scrub.js 확인"
  },
  "cinetic": {
-  "date": "2026-12-21",
-  "note": "12-21 신규 카드, README·LICENSE·plugin.json·setup.md 원문 확인"
+  "date": "2026-12-28",
+  "note": "12-28 주간 재검토: 현재 README에 카드 설치 명령 있음(자동 대조), 3.1 변경은 12-27 카드 반영. 통과"
+ },
+ "claude-animation-skills": {
+  "date": "2026-12-28",
+  "note": "12-28 새 카드: README·LICENSE·install.sh·kit/setup.sh·marketplace.json 확인"
  },
  "claude-code-setup": {
   "date": "2026-12-24",
